@@ -1,0 +1,805 @@
+.contactless-experience {
+  background: #111610;
+  color: var(--paper);
+  padding: 110px 7% 70px;
+  overflow: hidden;
+}
+.contactless-heading-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  gap: 45px;
+  max-width: 1480px;
+  margin: 0 auto 50px;
+}
+.contactless-kicker {
+  display: flex;
+  align-items: center;
+  gap: 17px;
+  flex-wrap: wrap;
+}
+.contactless-kicker .eyebrow {
+  color: #b0b8a6;
+  font-size: 11px;
+}
+.contactless-beta {
+  display: inline-flex;
+  border: 1px solid #8f6b49;
+  color: #ffc093;
+  padding: 5px 8px;
+  font-family: "IBM Plex Mono", monospace;
+  font-size: 10px;
+  white-space: nowrap;
+}
+.contactless-heading-row h2 {
+  font-size: clamp(45px, 5.3vw, 82px);
+  font-weight: 500;
+  line-height: 1.03;
+  letter-spacing: -0.065em;
+  white-space: pre-line;
+  margin: 24px 0 0;
+}
+.contactless-heading-row > p {
+  max-width: 350px;
+  font-size: 16px;
+  color: #abb4a2;
+  line-height: 1.85;
+}
+.contactless-story {
+  max-width: 1480px;
+  margin: 0 auto;
+}
+.contactless-scene {
+  height: clamp(470px, 36vw, 570px);
+  position: relative;
+  isolation: isolate;
+  margin: 0 -2%;
+  overflow: hidden;
+  background: radial-gradient(ellipse at 50% 58%, #333a29 0, transparent 65%);
+}
+.contactless-artwork {
+  position: relative;
+  height: calc(100% - 100px);
+}
+.contactless-scene::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: 50%;
+  width: 1px;
+  background: linear-gradient(transparent, #ffffff18, transparent);
+  z-index: -1;
+}
+.contactless-scene-top {
+  position: absolute;
+  top: 2%;
+  left: 3%;
+  right: 3%;
+  display: flex;
+  justify-content: space-between;
+  font-family: "IBM Plex Mono", monospace;
+  font-size: 9px;
+  color: #a4af95;
+  letter-spacing: 0.055em;
+}
+.contactless-orbit {
+  width: 65%;
+  height: 75%;
+  position: absolute;
+  left: 17.5%;
+  top: 15%;
+  border: 1px solid #c5d4b613;
+  border-radius: 50%;
+  z-index: -1;
+}
+.orbit-one {
+  transform: rotate(-21deg);
+}
+.orbit-two {
+  transform: rotate(21deg);
+}
+.contactless-large-number {
+  position: absolute;
+  left: 7%;
+  top: 3%;
+  color: #ff8651;
+  font-size: clamp(240px, 28vw, 420px);
+  font-weight: 400;
+  letter-spacing: -0.11em;
+  line-height: 1.3;
+  z-index: -1;
+  user-select: none;
+}
+.contactless-source {
+  position: absolute;
+  left: 37%;
+  top: 7%;
+  width: 28%;
+  height: 84%;
+  padding: 13px;
+  background: #eff0e8;
+  color: #182015;
+  box-shadow: 0 35px 70px #00000055;
+  overflow: hidden;
+}
+.contactless-source-header {
+  height: 25px;
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  font-family: "IBM Plex Mono", monospace;
+  font-size: 9px;
+}
+.contactless-source-header > span:last-child {
+  margin-left: auto;
+}
+.contactless-source > svg {
+  display: block;
+  width: 100%;
+  height: calc(100% - 45px);
+}
+.contactless-source-footer {
+  font-family: "IBM Plex Mono", monospace;
+  font-size: 8px;
+  display: block;
+  margin-top: 7px;
+}
+.phase-1 .contactless-source {
+  left: 46%;
+  top: 77%;
+  width: 8%;
+  height: 20%;
+  padding: 5px;
+}
+.phase-2 .contactless-source {
+  left: 88%;
+  top: 78%;
+  width: 8%;
+  height: 20%;
+  padding: 5px;
+}
+.phase-1 .contactless-source-header,
+.phase-2 .contactless-source-header,
+.phase-1 .contactless-source-footer,
+.phase-2 .contactless-source-footer {
+  display: none;
+}
+.phase-1 .contactless-source > svg,
+.phase-2 .contactless-source > svg {
+  height: 100%;
+}
+.contactless-finger-card {
+  position: absolute;
+  left: var(--source-x);
+  top: var(--source-y);
+  width: 7%;
+  height: 17%;
+  margin: 0;
+  padding: 11px;
+  border: 1px solid #f2f3e5;
+  border-radius: 2px;
+  background: #eceee4;
+  color: #182015;
+  box-shadow: 0 24px 48px #00000042;
+  text-align: left;
+  overflow: hidden;
+}
+.contactless-finger-card:disabled {
+  pointer-events: none;
+}
+.finger-card-top {
+  display: flex;
+  height: 30px;
+  align-items: center;
+  justify-content: space-between;
+  font-family: "IBM Plex Mono", monospace;
+  font-size: 15px;
+}
+.finger-card-top > svg {
+  color: #945333;
+}
+.finger-card-image {
+  display: block;
+  height: calc(100% - 57px);
+  overflow: hidden;
+  background: #9c7c61;
+}
+.finger-card-image > svg {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+.finger-card-bottom {
+  display: flex;
+  justify-content: space-between;
+  padding-top: 10px;
+  font-family: "IBM Plex Mono", monospace;
+  font-size: 10px;
+  white-space: nowrap;
+}
+.finger-card-bottom > span {
+  color: #a34b23;
+}
+.phase-1 .contactless-finger-card {
+  width: 19%;
+  height: 56%;
+  top: 15%;
+  left: calc(8% + var(--finger-index) * 22%);
+}
+.phase-1 .contactless-finger-card:hover {
+  border-color: #ff8651;
+  background: #fff8e9;
+}
+.phase-2 .contactless-finger-card {
+  width: 11%;
+  height: 30%;
+  top: 10%;
+  left: calc(56% + var(--review-position) * 13%);
+  padding: 7px;
+}
+.phase-2 .contactless-finger-card .finger-card-top {
+  height: 22px;
+  font-size: 11px;
+}
+.phase-2 .contactless-finger-card .finger-card-top svg {
+  width: 12px;
+}
+.phase-2 .contactless-finger-card .finger-card-image {
+  height: calc(100% - 40px);
+}
+.phase-2 .contactless-finger-card .finger-card-bottom {
+  font-size: 8px;
+  padding-top: 5px;
+}
+.phase-2 .contactless-finger-card.is-selected {
+  left: 11%;
+  top: 7%;
+  width: 32%;
+  height: 82%;
+  padding: 15px;
+  border-color: #ff9865;
+  background: #f7f2e5;
+}
+.phase-2 .contactless-finger-card.is-selected .finger-card-top {
+  height: 37px;
+  font-size: 18px;
+}
+.phase-2 .contactless-finger-card.is-selected .finger-card-image {
+  height: calc(100% - 65px);
+}
+.phase-2 .contactless-finger-card.is-selected .finger-card-bottom {
+  padding-top: 10px;
+  font-size: 11px;
+}
+.contactless-frame-note {
+  position: absolute;
+  right: 5%;
+  top: 35%;
+  width: 23%;
+}
+.contactless-frame-note > span:not(.frame-note-line) {
+  font-family: "IBM Plex Mono", monospace;
+  font-size: 13px;
+  color: #ffb086;
+}
+.contactless-frame-note p {
+  margin-top: 13px;
+  font-size: clamp(22px, 2.2vw, 34px);
+  line-height: 1.25;
+  letter-spacing: -0.035em;
+  max-width: 225px;
+}
+.frame-note-line {
+  position: absolute;
+  top: 10px;
+  right: calc(100% + 20px);
+  width: 48px;
+  height: 1px;
+  background: #ff9d7277;
+}
+.frame-note-line::before {
+  content: "";
+  position: absolute;
+  left: -4px;
+  top: -3px;
+  width: 6px;
+  height: 6px;
+  border: 1px solid #ff9d72;
+  border-radius: 50%;
+}
+.contactless-choice-hint {
+  position: absolute;
+  left: 5%;
+  bottom: 7%;
+  color: #bcc7af;
+  font-size: 12px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  max-width: 31%;
+}
+.contactless-review-note {
+  position: absolute;
+  right: 9%;
+  top: 48%;
+  width: 35%;
+}
+.contactless-review-note .eyebrow {
+  color: #fbb58d;
+  font-size: 10px;
+}
+.contactless-review-note h3 {
+  font-size: clamp(24px, 2.65vw, 40px);
+  line-height: 1.2;
+  font-weight: 500;
+  letter-spacing: -0.045em;
+  max-width: 340px;
+  margin-top: 18px;
+}
+.contactless-review-note > p {
+  font-size: 13px;
+  line-height: 1.8;
+  color: #a7b19d;
+  margin-top: 19px;
+  max-width: 240px;
+}
+.contactless-controls {
+  padding: 20px 0 28px;
+  border-bottom: 1px solid #c8d3bb30;
+}
+.contactless-action-row {
+  display: flex;
+  align-items: center;
+  gap: 25px;
+  flex-wrap: wrap;
+  position: absolute;
+  bottom: 18px;
+  left: 4%;
+  right: 4%;
+}
+.contactless-main-action {
+  display: inline-flex;
+  gap: 19px;
+  align-items: center;
+  background: transparent;
+  border: 0;
+  color: var(--paper);
+  padding: 0;
+  font-size: 16px;
+  text-align: left;
+}
+.contactless-action-icon {
+  width: 67px;
+  height: 67px;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  background: #ff8651;
+  color: #151b10;
+  box-shadow: 0 0 0 7px #ff865114;
+  flex-shrink: 0;
+  transition:
+    transform 0.3s,
+    box-shadow 0.3s;
+}
+.contactless-main-action:hover .contactless-action-icon {
+  transform: rotate(-10deg) scale(1.06);
+  box-shadow: 0 0 0 10px #ff86511a;
+}
+.contactless-back {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  border: 0;
+  background: transparent;
+  color: #b8c2ad;
+  font-size: 12px;
+  padding: 10px 0;
+}
+.contactless-back:hover {
+  color: white;
+}
+.contactless-current-stage .eyebrow {
+  font-size: 10px;
+  color: #ffb48f;
+}
+.contactless-current-stage > p {
+  font-size: 15px;
+  line-height: 1.75;
+  color: #c0c9b8;
+  margin-top: 10px;
+  max-width: 530px;
+  min-height: 53px;
+}
+.contactless-stage-track {
+  list-style: none;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  padding: 0;
+  margin: 0;
+}
+.contactless-stage-track > li {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 22px 0 17px;
+  border-top: 2px solid transparent;
+  margin-top: -1px;
+  font-size: 13px;
+  color: #99a88c;
+  transition:
+    border-color 0.3s,
+    color 0.3s;
+}
+.contactless-stage-track > li > span {
+  font-family: "IBM Plex Mono", monospace;
+  font-size: 11px;
+}
+.contactless-stage-track > li[aria-current="step"] {
+  color: #ffc09e;
+  border-color: #ff8651;
+}
+.contactless-presentation-note {
+  font-size: 10px;
+  line-height: 1.7;
+  color: #99a78c;
+  margin-top: 7px;
+}
+.contactless-sequence {
+  display: grid;
+  grid-template-columns: 1fr 2fr;
+  gap: 6%;
+  align-items: center;
+  max-width: 1480px;
+  margin: 80px auto 0;
+  padding: 38px 0;
+  border-top: 1px solid #c8d3bb30;
+  border-bottom: 1px solid #c8d3bb30;
+}
+.contactless-sequence-heading .eyebrow {
+  font-size: 10px;
+  color: #aab79d;
+}
+.contactless-sequence-heading > p {
+  white-space: pre-line;
+  font-size: 25px;
+  line-height: 1.25;
+  letter-spacing: -0.035em;
+  margin-top: 14px;
+}
+.contactless-sequence ol {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+.contactless-sequence li {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+  color: #b8c3ab;
+  font-size: 11px;
+}
+.contactless-sequence .sequence-count {
+  font-size: 51px;
+  line-height: 1.1;
+  letter-spacing: -0.045em;
+  color: var(--paper);
+}
+.contactless-sequence li > svg {
+  position: absolute;
+  right: 10%;
+  top: 20px;
+  color: #bd8060;
+}
+.contactless-section-footer {
+  max-width: 1480px;
+  display: flex;
+  justify-content: space-between;
+  gap: 30px;
+  align-items: center;
+  margin: 28px auto 0;
+}
+.contactless-section-footer > p {
+  font-size: 12px;
+  line-height: 1.7;
+  color: #a7b29b;
+}
+.contactless-section-footer .underlined-link {
+  font-size: 14px;
+}
+@media (max-width: 1000px) {
+  .contactless-heading-row {
+    gap: 30px;
+  }
+  .contactless-heading-row h2 {
+    font-size: 58px;
+  }
+  .contactless-heading-row > p {
+    max-width: 280px;
+    font-size: 15px;
+  }
+  .contactless-source {
+    width: 34%;
+    left: 34%;
+  }
+  .phase-1 .contactless-finger-card {
+    padding: 8px;
+    width: 21%;
+    left: calc(5% + var(--finger-index) * 23%);
+    height: 55%;
+  }
+  .contactless-frame-note {
+    right: 1%;
+    width: 24%;
+  }
+  .contactless-review-note > p {
+    max-width: 185px;
+  }
+  .contactless-review-note h3 {
+    font-size: 29px;
+  }
+  .phase-2 .contactless-finger-card {
+    width: 13%;
+    left: calc(53% + var(--review-position) * 15%);
+  }
+  .contactless-review-note {
+    right: 7%;
+    width: 39%;
+  }
+  .contactless-action-row {
+    gap: 16px;
+  }
+  .contactless-action-icon {
+    width: 58px;
+    height: 58px;
+  }
+  .contactless-controls {
+    gap: 6%;
+  }
+  .contactless-main-action {
+    font-size: 14px;
+    gap: 14px;
+  }
+  .contactless-sequence {
+    grid-template-columns: 1fr 2fr;
+  }
+  .contactless-sequence li > svg {
+    right: 0;
+    width: 13px;
+  }
+}
+@media (max-width: 700px) {
+  .contactless-experience {
+    padding: 75px 6% 48px;
+  }
+  .contactless-heading-row {
+    display: block;
+    margin-bottom: 35px;
+  }
+  .contactless-heading-row h2 {
+    font-size: clamp(46px, 9.5vw, 64px);
+    margin-top: 23px;
+  }
+  .contactless-heading-row > p {
+    font-size: 16px;
+    max-width: 490px;
+    margin-top: 25px;
+  }
+  .contactless-kicker {
+    gap: 12px;
+  }
+  .contactless-kicker .eyebrow {
+    font-size: 9px;
+  }
+  .contactless-beta {
+    font-size: 9px;
+  }
+  .contactless-scene {
+    height: 590px;
+    margin-left: -3%;
+    margin-right: -3%;
+  }
+  .contactless-artwork {
+    height: calc(100% - 150px);
+  }
+  .contactless-large-number {
+    left: -3%;
+    top: 2%;
+    font-size: clamp(210px, 54vw, 300px);
+  }
+  .contactless-scene-top {
+    font-size: 8px;
+  }
+  .contactless-source {
+    left: 23%;
+    width: 57%;
+    height: 69%;
+    top: 11%;
+    padding: 10px;
+  }
+  .contactless-frame-note {
+    left: 11%;
+    top: auto;
+    bottom: 4%;
+    width: 82%;
+    display: flex;
+    align-items: center;
+    gap: 15px;
+  }
+  .contactless-frame-note > p {
+    margin: 0;
+    font-size: 22px;
+    max-width: none;
+  }
+  .frame-note-line {
+    display: none;
+  }
+  .contactless-frame-note > span:not(.frame-note-line) {
+    font-size: 11px;
+    flex-shrink: 0;
+  }
+  .contactless-finger-card {
+    left: calc(var(--source-x) - 7%);
+  }
+  .phase-1 .contactless-finger-card {
+    width: 39%;
+    height: 36%;
+    top: calc(7% + var(--finger-row) * 40%);
+    left: calc(8% + var(--finger-column) * 46%);
+    padding: 8px;
+  }
+  .phase-1 .contactless-source {
+    width: 11%;
+    height: 12%;
+    top: 87%;
+    left: 45%;
+  }
+  .phase-1 .finger-card-top {
+    height: 23px;
+    font-size: 12px;
+  }
+  .phase-1 .finger-card-image {
+    height: calc(100% - 43px);
+  }
+  .phase-1 .finger-card-bottom {
+    padding-top: 6px;
+    font-size: 9px;
+  }
+  .contactless-choice-hint {
+    left: 4%;
+    bottom: 2%;
+    max-width: 36%;
+    font-size: 10px;
+    gap: 6px;
+  }
+  .contactless-choice-hint svg {
+    width: 12px;
+  }
+  .phase-2 .contactless-finger-card {
+    width: 27%;
+    height: 22%;
+    left: 66%;
+    top: calc(6% + var(--review-position) * 25%);
+    padding: 6px;
+  }
+  .phase-2 .contactless-finger-card.is-selected {
+    left: 4%;
+    top: 9%;
+    width: 54%;
+    height: 70%;
+    padding: 10px;
+  }
+  .phase-2 .contactless-finger-card.is-selected .finger-card-top {
+    font-size: 16px;
+    height: 29px;
+  }
+  .phase-2 .contactless-finger-card.is-selected .finger-card-image {
+    height: calc(100% - 52px);
+  }
+  .phase-2 .contactless-finger-card.is-selected .finger-card-bottom {
+    font-size: 9px;
+  }
+  .phase-2 .contactless-source {
+    width: 11%;
+    height: 12%;
+    top: 86%;
+    left: 78%;
+  }
+  .contactless-review-note {
+    left: 5%;
+    top: 84%;
+    width: 67%;
+  }
+  .contactless-review-note h3 {
+    font-size: 19px;
+    margin-top: 10px;
+  }
+  .contactless-review-note .eyebrow {
+    font-size: 8px;
+  }
+  .contactless-review-note > p {
+    display: none;
+  }
+  .contactless-controls {
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 24px;
+    padding-top: 23px;
+  }
+  .contactless-current-stage > p {
+    font-size: 14px;
+    max-width: none;
+    min-height: 74px;
+  }
+  .contactless-main-action {
+    font-size: 15px;
+  }
+  .contactless-action-icon {
+    width: 56px;
+    height: 56px;
+  }
+  .contactless-back {
+    font-size: 11px;
+  }
+  .contactless-stage-track > li {
+    font-size: 12px;
+    gap: 8px;
+  }
+  .contactless-stage-track > li > span {
+    font-size: 9px;
+  }
+  .contactless-sequence {
+    display: block;
+    margin-top: 50px;
+    padding: 27px 0;
+  }
+  .contactless-sequence-heading > p {
+    white-space: normal;
+    font-size: 23px;
+  }
+  .contactless-sequence ol {
+    gap: 16px;
+    margin-top: 26px;
+  }
+  .contactless-sequence li {
+    font-size: 10px;
+    gap: 8px;
+  }
+  .contactless-sequence .sequence-count {
+    font-size: 43px;
+  }
+  .contactless-sequence li > svg {
+    right: -5px;
+    width: 12px;
+    top: 15px;
+  }
+  .contactless-section-footer {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 23px;
+  }
+}
+@media (max-width: 390px) {
+  .contactless-scene {
+    height: 550px;
+  }
+  .contactless-frame-note p {
+    font-size: 19px;
+  }
+  .contactless-stage-track > li {
+    font-size: 11px;
+    gap: 6px;
+  }
+  .contactless-action-row {
+    gap: 21px;
+  }
+  .contactless-review-note h3 {
+    font-size: 17px;
+  }
+}

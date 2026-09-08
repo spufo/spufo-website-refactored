@@ -422,5 +422,65 @@
     "role": "Chef de l’informatique à l’Institut médico-légal de Zurich",
     "quote": "« L’application assure une efficacité nettement supérieure et, surtout, plus de traces soumises. »",
     "context": "« L’exemple de SPUFO montre l’importance des nouvelles technologies pour la science médico-légale. »"
+  },
+  "contactlessExperience": {
+    "eyebrow": "QUATRE ENSEMBLE. CHACUN EXAMINÉ.",
+    "title": "Un seul cadre.\nChaque doigt en détail.",
+    "description": "Une prise de vue guidée devient une image par doigt. Ouvrez la vue. Suivez le détail. Découvrez où intervient votre jugement.",
+    "sample": "ISSU DE LA BÊTA iOS DE SPUFO",
+    "frame": "Cadrer",
+    "separate": "Séparer",
+    "review": "Examiner",
+    "sequence": "LES ÉTAPES DE LA PRISE DE VUE GUIDÉE",
+    "groups": [
+      "Doigts de la main droite",
+      "Pouce droit",
+      "Doigts de la main gauche",
+      "Pouce gauche"
+    ],
+    "open": "Séparer la capture",
+    "replay": "Réafficher la main",
+    "back": "Revenir aux quatre doigts",
+    "choose": "Choisissez l’image d’un doigt pour l’examiner de plus près.",
+    "inspect": "Examiner l’image",
+    "detail": "Vue individuelle",
+    "image": "Image",
+    "original": "La vue d’ensemble de la main reste liée.",
+    "note": "Présentation interactive d’un exemple de capture. Aucun traitement biométrique n’est effectué sur cette page.",
+    "stages": [
+      {
+        "title": "Quatre doigts. Un seul cadre.",
+        "body": "Positionnez la main dans le guide. La capture conserve les doigts ensemble dans leur contexte."
+      },
+      {
+        "title": "Une capture. Des images individuelles.",
+        "body": "Examinez les zones proposées pour chaque doigt et ajustez-les avant que l’application prépare chaque image."
+      },
+      {
+        "title": "Chaque doigt. Votre décision.",
+        "body": "Examinez l’image et son attribution. Validez ce que vous souhaitez conserver ; reprenez la capture si un nouvel examen est nécessaire."
+      }
+    ],
+    "stepLabel": "Présentation de la prise de vue sans contact",
+    "status": "Vue actuelle",
+    "returnToFrame": "Revenir à la capture"
+  },
+  "instruments": {
+    "illustration": "Explorer les principes",
+    "reference": "Révéler la référence",
+    "hideReference": "Masquer la référence",
+    "referenceOff": "Une trace a besoin d’une référence.",
+    "referenceOn": "La règle donne à l’image un cadre de référence.",
+    "inspect": "Déplacer la loupe",
+    "inspectHint": "Faites glisser pour suivre les crêtes papillaires.",
+    "context": "Déployer le contexte",
+    "closeContext": "Réunir les couches",
+    "overview": "Vue d’ensemble",
+    "trace": "Trace",
+    "history": "Historique",
+    "contextOff": "Une trace. Toute son histoire.",
+    "contextOn": "L’image, le contexte et l’historique restent liés.",
+    "detailLink": "Explorer cette fonctionnalité",
+    "demoNote": "Illustrations interactives des principes. Aucune mesure ni analyse de qualité n’est effectuée ici."
   }
 }

@@ -1,6 +1,137 @@
 import { expect, test } from "@playwright/test";
 import AxeBuilder from "@axe-core/playwright";
 
+test("contactless capture separates into four inspectable images and replays", async ({
+  page,
+}, testInfo) => {
+  await page.goto("/#contactless");
+  const section = page.locator("#contactless");
+  await expect(section.getByRole("heading", { level: 2 })).toHaveText(
+    "One frame. Individual detail.",
+  );
+  await expect(
+    section.getByRole("button", { name: /Inspect image/ }),
+  ).toHaveCount(0);
+  await page.screenshot({ path: testInfo.outputPath("contactless-frame.png") });
+  await section.getByRole("button", { name: "Separate the capture" }).click();
+  await expect(
+    section.getByRole("button", { name: /Inspect image/ }),
+  ).toHaveCount(4);
+  await expect(
+    section.getByRole("button", { name: "Bring back the hand" }),
+  ).toBeFocused();
+  await page.keyboard.press("Tab");
+  await expect(
+    section.getByRole("button", { name: "Inspect image 01", exact: true }),
+  ).toBeFocused();
+  await section.locator(".contactless-scene").screenshot({
+    path: testInfo.outputPath("contactless-separated.png"),
+  });
+  await section
+    .getByRole("button", { name: "Inspect image 03", exact: true })
+    .click();
+  await expect(
+    section.getByRole("button", { name: "Inspect image 03", exact: true }),
+  ).toHaveAttribute("aria-pressed", "true");
+  await expect(section.locator(".contactless-review-note")).toContainText(
+    "Individual view / 03",
+  );
+  await section.locator(".contactless-scene").screenshot({
+    path: testInfo.outputPath("contactless-review.png"),
+  });
+  await section.getByRole("button", { name: "Back to all four" }).click();
+  await expect(
+    section.getByRole("button", { name: "Inspect image 03", exact: true }),
+  ).toBeFocused();
+  await section.getByRole("button", { name: "Bring back the hand" }).click();
+  await expect(
+    section.getByRole("button", { name: "Separate the capture" }),
+  ).toBeFocused();
+  await expect(
+    section.getByRole("button", { name: /Inspect image/ }),
+  ).toHaveCount(0);
+  await expect(section.locator(".sequence-count")).toHaveText([
+    "4",
+    "1",
+    "4",
+    "1",
+  ]);
+  const result = await new AxeBuilder({ page })
+    .include("#contactless")
+    .withTags(["wcag2a", "wcag2aa", "wcag21aa"])
+    .analyze();
+  expect(result.violations).toEqual([]);
+});
+
+test("details instruments reveal a reference, track a lens and unfold context", async ({
+  page,
+}, testInfo) => {
+  await page.goto("/#capabilities");
+  const section = page.locator("#capabilities");
+  const reference = section.getByRole("button", {
+    name: "Reveal the reference",
+    exact: true,
+  });
+  await reference.focus();
+  await page.keyboard.press("Enter");
+  await expect(
+    section.getByRole("button", { name: "Hide the reference", exact: true }),
+  ).toBeFocused();
+  await expect(
+    section.getByRole("button", { name: "Hide the reference", exact: true }),
+  ).toHaveAttribute("aria-pressed", "true");
+  await expect(section.locator(".reference-view")).toHaveAttribute(
+    "viewBox",
+    "162 217 391 263",
+  );
+  const lens = section.getByRole("slider", {
+    name: "Move the inspection lens",
+  });
+  await lens.focus();
+  await page.keyboard.press("ArrowRight");
+  await expect(lens).toHaveValue("51");
+  await lens.fill("80");
+  const lensX = await section.locator(".lens-rim").getAttribute("cx");
+  expect(Number(lensX)).toBeCloseTo(235.2);
+  const context = section.getByRole("button", {
+    name: "Unfold the context",
+    exact: true,
+  });
+  await context.focus();
+  await page.keyboard.press("Space");
+  await expect(
+    section.getByRole("button", {
+      name: "Bring the layers together",
+      exact: true,
+    }),
+  ).toHaveAttribute("aria-expanded", "true");
+  await expect(section.locator(".context-instrument")).toContainText(
+    "Image, context and history stay connected.",
+  );
+  await expect(lens).toHaveValue("80");
+  await section.screenshot({ path: testInfo.outputPath("details-active.png") });
+  const result = await new AxeBuilder({ page })
+    .include("#capabilities")
+    .withTags(["wcag2a", "wcag2aa", "wcag21aa"])
+    .analyze();
+  expect(result.violations).toEqual([]);
+  await section
+    .getByRole("button", { name: "Bring the layers together", exact: true })
+    .click();
+  await section
+    .getByRole("button", { name: "Hide the reference", exact: true })
+    .click();
+  await expect(reference).toHaveAttribute("aria-pressed", "false");
+  await expect(context).toHaveAttribute("aria-expanded", "false");
+  await section
+    .getByRole("link", {
+      name: /OpenLQM \+ NFIQ2: More than a sharp image/,
+    })
+    .click();
+  await expect(page).toHaveURL(/\/spufo\/quality-assessment$/);
+  await expect(page.getByRole("heading", { level: 1 })).toBeVisible();
+});
+
 test("one trace stays interactive throughout the workflow and the testimonial is restored", async ({
   page,
 }, testInfo) => {

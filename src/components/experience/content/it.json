@@ -422,5 +422,65 @@
     "role": "Responsabile IT presso l’Istituto Forense di Zurigo",
     "quote": "«L’app garantisce una maggiore efficienza e, soprattutto, più tracce presentate.»",
     "context": "«L’esempio di SPUFO dimostra quanto siano significative le nuove tecnologie per la scienza forense.»"
+  },
+  "contactlessExperience": {
+    "eyebrow": "QUATTRO INSIEME. ATTENZIONE A OGNI DITO.",
+    "title": "Un’inquadratura.\nOgni dito in dettaglio.",
+    "description": "Un’acquisizione guidata diventa un’immagine per ogni dito. Apri la vista. Segui il dettaglio. Scopri dove entra in gioco il tuo giudizio.",
+    "sample": "DALLA BETA iOS DI SPUFO",
+    "frame": "Inquadra",
+    "separate": "Separa",
+    "review": "Esamina",
+    "sequence": "LE FASI DELL’ACQUISIZIONE GUIDATA",
+    "groups": [
+      "Dita della mano destra",
+      "Pollice destro",
+      "Dita della mano sinistra",
+      "Pollice sinistro"
+    ],
+    "open": "Separa l’acquisizione",
+    "replay": "Mostra di nuovo la mano",
+    "back": "Torna alle quattro dita",
+    "choose": "Scegli l’immagine di un dito per osservarla più da vicino.",
+    "inspect": "Esamina l’immagine",
+    "detail": "Vista individuale",
+    "image": "Immagine",
+    "original": "La vista d’insieme della mano resta collegata.",
+    "note": "Presentazione interattiva di un’acquisizione di esempio. Su questa pagina non viene eseguita alcuna elaborazione biometrica.",
+    "stages": [
+      {
+        "title": "Quattro dita. Un’inquadratura.",
+        "body": "Posiziona la mano all’interno della guida. L’acquisizione mantiene le dita insieme nel loro contesto."
+      },
+      {
+        "title": "Un’acquisizione. Immagini individuali.",
+        "body": "Esamina le aree proposte per le dita e regolale prima che l’app prepari ogni immagine."
+      },
+      {
+        "title": "Ogni dito. La tua decisione.",
+        "body": "Esamina l’immagine e la sua assegnazione. Conferma ciò che vuoi conservare; ripeti l’acquisizione dove serve un altro sguardo."
+      }
+    ],
+    "stepLabel": "Presentazione dell’acquisizione senza contatto",
+    "status": "Vista attuale",
+    "returnToFrame": "Torna all’acquisizione"
+  },
+  "instruments": {
+    "illustration": "Esplora i principi",
+    "reference": "Rivela il riferimento",
+    "hideReference": "Nascondi il riferimento",
+    "referenceOff": "Una traccia ha bisogno di un riferimento.",
+    "referenceOn": "Il righello dà all’immagine un quadro di riferimento.",
+    "inspect": "Sposta la lente",
+    "inspectHint": "Scorri per seguire le creste papillari.",
+    "context": "Apri il contesto",
+    "closeContext": "Riunisci i livelli",
+    "overview": "Panoramica",
+    "trace": "Traccia",
+    "history": "Cronologia",
+    "contextOff": "Una traccia. Tutta la sua storia.",
+    "contextOn": "Immagine, contesto e cronologia restano collegati.",
+    "detailLink": "Esplora questa funzionalità",
+    "demoNote": "Illustrazioni interattive dei principi. Qui non viene eseguita alcuna misurazione o analisi della qualità."
   }
 }

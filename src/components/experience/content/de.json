@@ -422,5 +422,65 @@
     "role": "Leiter Informatik beim Forensischen Institut Zürich",
     "quote": "«Die App sorgt für deutlich mehr Effizienz und vor allem mehr eingelieferte Spuren.»",
     "context": "«Das Beispiel SPUFO zeigt auf, wie bedeutsam neue Technologien auch für die Kriminaltechnik sind.»"
+  },
+  "contactlessExperience": {
+    "eyebrow": "VIER ZUSAMMEN. JEDER EINZELN BETRACHTET.",
+    "title": "Eine Aufnahme.\nJeder Finger im Detail.",
+    "description": "Aus einer geführten Aufnahme werden einzelne Fingerbilder. Öffnen Sie die Ansicht. Folgen Sie dem Detail. Sehen Sie, wo Ihr Urteil gefragt ist.",
+    "sample": "AUS DER SPUFO iOS BETA",
+    "frame": "Ausrichten",
+    "separate": "Aufteilen",
+    "review": "Prüfen",
+    "sequence": "DER ABLAUF DER GEFÜHRTEN AUFNAHME",
+    "groups": [
+      "Finger der rechten Hand",
+      "Rechter Daumen",
+      "Finger der linken Hand",
+      "Linker Daumen"
+    ],
+    "open": "Aufnahme aufteilen",
+    "replay": "Hand wieder anzeigen",
+    "back": "Zurück zu allen vier",
+    "choose": "Wählen Sie ein Fingerbild, um genauer hinzusehen.",
+    "inspect": "Bild prüfen",
+    "detail": "Einzelansicht",
+    "image": "Bild",
+    "original": "Die Handübersicht bleibt verknüpft.",
+    "note": "Interaktive Darstellung einer Beispielaufnahme. Auf dieser Seite findet keine biometrische Verarbeitung statt.",
+    "stages": [
+      {
+        "title": "Vier Finger. Eine Aufnahme.",
+        "body": "Positionieren Sie die Hand innerhalb der Führung. Die Aufnahme hält die Finger gemeinsam in ihrem Kontext fest."
+      },
+      {
+        "title": "Eine Aufnahme. Einzelne Bilder.",
+        "body": "Prüfen Sie die vorgeschlagenen Fingerbereiche und passen Sie sie an, bevor die App jedes Bild aufbereitet."
+      },
+      {
+        "title": "Jeder Finger. Ihre Entscheidung.",
+        "body": "Prüfen Sie das Bild und seine Zuordnung. Bestätigen Sie, was Sie behalten möchten, und wiederholen Sie die Aufnahme, wo ein weiterer Blick nötig ist."
+      }
+    ],
+    "stepLabel": "Darstellung der kontaktlosen Aufnahme",
+    "status": "Aktuelle Ansicht",
+    "returnToFrame": "Zurück zur Aufnahme"
+  },
+  "instruments": {
+    "illustration": "Die Prinzipien entdecken",
+    "reference": "Referenz einblenden",
+    "hideReference": "Referenz ausblenden",
+    "referenceOff": "Eine Spur braucht eine Referenz.",
+    "referenceOn": "Der Massstab gibt dem Bild einen Bezugsrahmen.",
+    "inspect": "Lupe bewegen",
+    "inspectHint": "Verschieben und den Papillarlinien folgen.",
+    "context": "Kontext auffächern",
+    "closeContext": "Ebenen zusammenführen",
+    "overview": "Übersicht",
+    "trace": "Spur",
+    "history": "Verlauf",
+    "contextOff": "Eine Spur. Ihre ganze Geschichte.",
+    "contextOn": "Bild, Kontext und Verlauf bleiben verbunden.",
+    "detailLink": "Diese Funktion entdecken",
+    "demoNote": "Interaktive Darstellungen der Prinzipien. Hier werden keine Messungen oder Qualitätsanalysen durchgeführt."
   }
 }

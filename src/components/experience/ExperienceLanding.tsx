@@ -1,11 +1,4 @@
-import {
-  ArrowUpRight,
-  Check,
-  Fingerprint,
-  FolderOpen,
-  Plus,
-  ScanLine,
-} from "lucide-react";
+import { ArrowUpRight, Check, Plus } from "lucide-react";
 import { Link } from "react-router-dom";
 import { useExperienceCopy } from "./content";
 import { ContactInvitation } from "./ExperienceFooter";
@@ -13,13 +6,8 @@ import Workflow from "./Workflow";
 import ForensicHero from "./ForensicHero";
 import { Reveal, Parallax } from "./Motion";
 import Testimonial from "./Testimonial";
-
-const capabilityIcons = [ScanLine, Fingerprint, FolderOpen];
-const capabilityLinks = [
-  "/spufo/ruler-recognition",
-  "/spufo/quality-assessment",
-  "/spufo/export",
-];
+import ContactlessExperience from "./ContactlessExperience";
+import CapabilityInstruments from "./CapabilityInstruments";
 
 export default function ExperienceLanding() {
   const copy = useExperienceCopy();
@@ -85,42 +73,7 @@ export default function ExperienceLanding() {
       </section>
       <Workflow />
       <Testimonial />
-      <section
-        className="capabilities-section section-wrap"
-        id="capabilities"
-        aria-labelledby="capabilities-heading"
-      >
-        <Reveal className="section-heading">
-          <div>
-            <p className="eyebrow">{copy.capabilities.eyebrow}</p>
-            <h2 id="capabilities-heading">{copy.capabilities.title}</h2>
-          </div>
-          <p>{copy.capabilities.description}</p>
-        </Reveal>
-        <div className="capability-grid">
-          {copy.capabilities.cards.map((card, index) => {
-            const Icon = capabilityIcons[index];
-            return (
-              <Link
-                to={capabilityLinks[index]}
-                className={`capability-card capability-card-${index}`}
-                key={card.label}
-              >
-                <div className="card-top">
-                  <span className="eyebrow">{card.label}</span>
-                  <ArrowUpRight size={20} aria-hidden="true" />
-                </div>
-                <div className="capability-symbol" aria-hidden="true">
-                  <Icon size={68} strokeWidth={0.85} />
-                </div>
-                <h3>{card.title}</h3>
-                <p>{card.body}</p>
-                <span className="card-detail">{card.detail}</span>
-              </Link>
-            );
-          })}
-        </div>
-      </section>
+      <CapabilityInstruments />
       <section
         className="field-section"
         id="built-for-you"
@@ -161,40 +114,7 @@ export default function ExperienceLanding() {
           </Link>
         </Reveal>
       </section>
-      <section
-        className="contactless-section section-wrap"
-        id="contactless"
-        aria-labelledby="contactless-heading"
-      >
-        <Reveal className="contactless-copy">
-          <div className="contactless-label">
-            <p className="eyebrow">{copy.contactless.eyebrow}</p>
-            <span className="beta-label">{copy.contactless.badge}</span>
-          </div>
-          <h2 id="contactless-heading">{copy.contactless.title}</h2>
-          <p>{copy.contactless.body}</p>
-          <Link className="underlined-link" to="/contact?interest=contactless">
-            {copy.contactless.link}
-            <ArrowUpRight size={18} />
-          </Link>
-          <p className="beta-note">{copy.contactless.note}</p>
-        </Reveal>
-        <Parallax className="contactless-motion" distance={55}>
-          <figure className="contactless-visual">
-            <img
-              src="/assets/experience/contactless-capture.jpg"
-              alt={copy.contactless.imageAlt}
-              width="922"
-              height="1920"
-              loading="lazy"
-            />
-            <figcaption>{copy.contactless.imageCaption}</figcaption>
-            <span className="contactless-index" aria-hidden="true">
-              01—10
-            </span>
-          </figure>
-        </Parallax>
-      </section>
+      <ContactlessExperience />
       <section
         className="faq-section section-wrap"
         aria-labelledby="faq-heading"

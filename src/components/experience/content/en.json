@@ -422,5 +422,60 @@
     "role": "Head of IT at the Zurich Forensic Science Institute",
     "quote": "“The app ensures significantly more efficiency and, above all, more traces submitted.”",
     "context": "“The example of SPUFO shows how significant new technologies are for forensic science.”"
+  },
+  "contactlessExperience": {
+    "eyebrow": "FOUR TOGETHER. EACH ONE CONSIDERED.",
+    "title": "One frame.\nIndividual detail.",
+    "description": "A guided capture becomes individual finger images. Open the view. Follow the detail. See where your judgment comes in.",
+    "sample": "FROM THE SPUFO iOS BETA",
+    "frame": "Frame",
+    "separate": "Separate",
+    "review": "Review",
+    "sequence": "THE GUIDED CAPTURE SEQUENCE",
+    "groups": ["Right fingers", "Right thumb", "Left fingers", "Left thumb"],
+    "open": "Separate the capture",
+    "replay": "Bring back the hand",
+    "back": "Back to all four",
+    "choose": "Choose a finger image to look closer.",
+    "inspect": "Inspect image",
+    "detail": "Individual view",
+    "image": "Image",
+    "original": "The hand overview stays connected.",
+    "note": "Interactive presentation of a sample capture. No biometric processing takes place on this page.",
+    "stages": [
+      {
+        "title": "Four fingers. One frame.",
+        "body": "Position the hand within the guide. The capture keeps the fingers together in context."
+      },
+      {
+        "title": "One capture. Individual images.",
+        "body": "Review the proposed finger zones and adjust them before the app prepares each image."
+      },
+      {
+        "title": "Every finger. Your decision.",
+        "body": "Review the image and its assignment. Accept what you want to keep; recapture what needs another look."
+      }
+    ],
+    "stepLabel": "Contactless capture presentation",
+    "status": "Current view",
+    "returnToFrame": "Return to the capture"
+  },
+  "instruments": {
+    "illustration": "Explore the principles",
+    "reference": "Reveal the reference",
+    "hideReference": "Hide the reference",
+    "referenceOff": "A trace needs a reference.",
+    "referenceOn": "The ruler gives the image a frame of reference.",
+    "inspect": "Move the inspection lens",
+    "inspectHint": "Slide to follow the ridges.",
+    "context": "Unfold the context",
+    "closeContext": "Bring the layers together",
+    "overview": "Overview",
+    "trace": "Trace",
+    "history": "History",
+    "contextOff": "One trace. Its whole story.",
+    "contextOn": "Image, context and history stay connected.",
+    "detailLink": "Explore this capability",
+    "demoNote": "Interactive illustrations of the principles. No measurement or quality analysis is performed here."
   }
 }
