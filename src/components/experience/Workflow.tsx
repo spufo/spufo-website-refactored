@@ -1,27 +1,23 @@
 import {
   ArrowUpRight,
+  ArrowLeft,
+  ArrowRight,
   Check,
   ChevronRight,
-  Focus,
-  ScanLine,
-  SlidersHorizontal,
-  Upload,
 } from "lucide-react";
 import { useRef, useState, type KeyboardEvent } from "react";
 import { Link } from "react-router-dom";
 import { motion } from "framer-motion";
 import { usePrefersReducedMotion } from "./usePrefersReducedMotion";
 import { capabilityRoutes, useExperienceCopy } from "./content";
-
-const icons = [ScanLine, SlidersHorizontal, Focus, Upload];
+import EvidenceWorkbench from "./EvidenceWorkbench";
 
 export default function Workflow() {
-  const { workflow, platform } = useExperienceCopy();
+  const { workflow, workbench } = useExperienceCopy();
   const [active, setActive] = useState(0);
   const reducedMotion = usePrefersReducedMotion();
   const tabRefs = useRef<(HTMLButtonElement | null)[]>([]);
   const step = workflow.steps[active];
-  const Icon = icons[active];
   function handleKeys(event: KeyboardEvent<HTMLButtonElement>) {
     let next = active;
     if (event.key === "ArrowRight") next = (active + 1) % workflow.steps.length;
@@ -43,9 +39,9 @@ export default function Workflow() {
       <div className="section-heading">
         <div>
           <p className="eyebrow">{workflow.eyebrow}</p>
-          <h2 id="workflow-heading">{workflow.title}</h2>
+          <h2 id="workflow-heading">{workbench.title}</h2>
         </div>
-        <p>{workflow.description}</p>
+        <p className="workflow-heading-note">{workbench.description}</p>
       </div>
       <div
         className="workflow-tabs"
@@ -69,65 +65,73 @@ export default function Workflow() {
             <span className="tab-number">0{index + 1}</span>
             {item.label}
             <ChevronRight size={17} aria-hidden="true" />
+            {active === index && (
+              <motion.span
+                className="workflow-tab-indicator"
+                layoutId="workflow-progress"
+                transition={{
+                  duration: reducedMotion ? 0 : 0.5,
+                  ease: [0.16, 1, 0.3, 1],
+                }}
+              />
+            )}
           </button>
         ))}
       </div>
-      <motion.div
-        key={active}
-        initial={reducedMotion ? false : { opacity: 0, y: 14 }}
-        animate={{ opacity: 1, y: 0 }}
-        transition={{
-          duration: reducedMotion ? 0 : 0.45,
-          ease: [0.16, 1, 0.3, 1],
-        }}
+      <div
         className="workflow-panel"
         id="workflow-panel"
         role="tabpanel"
         tabIndex={0}
         aria-labelledby={`workflow-tab-${active}`}
       >
-        <div className={`workflow-visual workflow-visual-${active}`}>
-          <img
-            src={
-              active === 0 || active === 2
-                ? "/assets/experience/field-capture.webp"
-                : "/assets/images/MoreMockup.png"
-            }
-            alt={
-              active === 0 || active === 2
-                ? workflow.imageAlt
-                : platform.imageAlt
-            }
-            width={active === 0 || active === 2 ? 1640 : 800}
-            height={active === 0 || active === 2 ? 1093 : 800}
-            loading="lazy"
-          />
-          <div className="workflow-badge">
-            <Icon size={17} />
-            <span>{step.badge}</span>
-          </div>
-          <span className="image-index">0{active + 1} / 04</span>
-        </div>
+        <EvidenceWorkbench active={active} />
         <div className="workflow-copy">
-          <p className="eyebrow">
-            {workflow.step} 0{active + 1}
-          </p>
-          <h3>{step.title}</h3>
-          <p>{step.body}</p>
-          <ul>
-            {step.points.map((point) => (
-              <li key={point}>
-                <Check size={15} aria-hidden="true" />
-                {point}
-              </li>
-            ))}
-          </ul>
-          <Link className="underlined-link" to={capabilityRoutes[active]}>
-            {step.detail}
-            <ArrowUpRight size={17} />
-          </Link>
+          <motion.div
+            className="workflow-narrative"
+            key={active}
+            initial={reducedMotion ? false : { opacity: 0, y: 18 }}
+            animate={{ opacity: 1, y: 0 }}
+            transition={{ duration: reducedMotion ? 0 : 0.5 }}
+          >
+            <p className="eyebrow">
+              {workflow.step} 0{active + 1}
+            </p>
+            <h3>{step.title}</h3>
+            <p>{step.body}</p>
+            <ul>
+              {step.points.map((point) => (
+                <li key={point}>
+                  <Check size={15} aria-hidden="true" />
+                  {point}
+                </li>
+              ))}
+            </ul>
+            <Link className="underlined-link" to={capabilityRoutes[active]}>
+              {step.detail}
+              <ArrowUpRight size={17} />
+            </Link>
+          </motion.div>
+          <div className="workflow-step-nav">
+            {active > 0 && (
+              <button
+                type="button"
+                aria-label={workbench.back}
+                onClick={() => {
+                  if (active === 1) tabRefs.current[0]?.focus();
+                  setActive(active - 1);
+                }}
+              >
+                <ArrowLeft size={17} />
+              </button>
+            )}
+            <button type="button" onClick={() => setActive((active + 1) % 4)}>
+              {active === 3 ? workbench.reset : workbench.next}
+              <ArrowRight size={17} />
+            </button>
+          </div>
         </div>
-      </motion.div>
+      </div>
     </section>
   );
 }

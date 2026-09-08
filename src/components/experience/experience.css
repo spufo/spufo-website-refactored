@@ -500,140 +500,6 @@
   color: var(--quiet);
   max-width: 345px;
 }
-.workflow-tabs {
-  display: grid;
-  grid-template-columns: repeat(4, 1fr);
-  border-bottom: 1px solid var(--line);
-}
-.workflow-tabs button {
-  border: 0;
-  border-bottom: 2px solid transparent;
-  color: #a4aa9c;
-  background: transparent;
-  display: flex;
-  align-items: center;
-  text-align: left;
-  gap: 15px;
-  padding: 21px 12px 22px 0;
-  font-size: 17px;
-  transition:
-    color 0.2s,
-    border-color 0.2s;
-}
-.workflow-tabs button[aria-selected="true"] {
-  color: var(--paper);
-  border-bottom-color: var(--accent);
-}
-.workflow-tabs button:hover {
-  color: var(--paper);
-}
-.workflow-tabs .tab-number {
-  font-family: "IBM Plex Mono", monospace;
-  font-size: 12px;
-  color: #a5a99f;
-}
-.workflow-tabs button[aria-selected="true"] .tab-number {
-  color: var(--accent);
-}
-.workflow-tabs button svg {
-  margin-left: auto;
-  margin-right: 25px;
-}
-.workflow-panel {
-  display: grid;
-  grid-template-columns: 1.15fr 1fr;
-  min-height: 480px;
-  padding-top: 42px;
-  gap: 8%;
-}
-.workflow-visual {
-  position: relative;
-  overflow: hidden;
-  background: #e4e7df;
-  align-self: stretch;
-  min-height: 440px;
-  border-radius: 2px;
-}
-.workflow-visual > img {
-  width: 100%;
-  height: 100%;
-  position: absolute;
-  inset: 0;
-  object-fit: cover;
-}
-.workflow-visual-0 > img,
-.workflow-visual-2 > img {
-  object-position: 45% center;
-}
-.workflow-visual-1 > img,
-.workflow-visual-3 > img {
-  object-fit: contain;
-  padding: 25px;
-}
-.workflow-badge {
-  display: flex;
-  align-items: center;
-  gap: 10px;
-  position: absolute;
-  bottom: 24px;
-  left: 24px;
-  right: 24px;
-  padding: 15px;
-  background: #121411eb;
-  color: var(--paper);
-  border: 1px solid #ffffff2e;
-  font-family: "IBM Plex Mono", monospace;
-  font-size: 12px;
-}
-.workflow-badge svg {
-  color: var(--accent);
-}
-.image-index {
-  position: absolute;
-  top: 22px;
-  left: 24px;
-  background: var(--paper);
-  color: var(--ink);
-  font-family: "IBM Plex Mono", monospace;
-  font-size: 12px;
-  padding: 7px 10px;
-}
-.workflow-copy {
-  padding: 10px 0 12px;
-}
-.workflow-copy > .eyebrow {
-  color: var(--accent);
-}
-.workflow-copy h3 {
-  white-space: pre-line;
-  font-size: clamp(31px, 3vw, 44px);
-  line-height: 1.1;
-  font-weight: 500;
-  letter-spacing: -0.045em;
-  margin: 18px 0 23px;
-}
-.workflow-copy > p:not(.eyebrow) {
-  color: var(--quiet);
-  font-size: 16px;
-  line-height: 1.85;
-}
-.workflow-copy ul {
-  list-style: none;
-  padding: 0;
-  margin: 24px 0 30px;
-  display: grid;
-  gap: 12px;
-}
-.workflow-copy li {
-  display: flex;
-  align-items: center;
-  gap: 10px;
-  font-size: 14px;
-  color: #d7dbd0;
-}
-.workflow-copy li svg {
-  color: var(--accent);
-}
 .capabilities-section {
   padding-top: 25px;
 }
@@ -1380,19 +1246,6 @@
   .device-caption {
     bottom: 6%;
   }
-  .workflow-panel {
-    gap: 6%;
-  }
-  .workflow-tabs button {
-    font-size: 16px;
-    gap: 10px;
-  }
-  .workflow-tabs button svg {
-    margin-right: 10px;
-  }
-  .workflow-visual {
-    min-height: 470px;
-  }
   .capability-card {
     padding: 23px;
   }
@@ -1662,45 +1515,6 @@
   .faq-section h2 {
     font-size: 43px;
     margin-top: 19px;
-  }
-  .workflow-tabs button {
-    flex-wrap: wrap;
-    font-size: 14px;
-    gap: 6px;
-    padding: 16px 5px 16px 0;
-    align-content: start;
-  }
-  .workflow-tabs .tab-number {
-    width: 100%;
-    font-size: 11px;
-  }
-  .workflow-tabs button svg {
-    display: none;
-  }
-  .workflow-panel {
-    grid-template-columns: 1fr;
-    gap: 27px;
-    padding-top: 28px;
-  }
-  .workflow-visual {
-    min-height: 335px;
-    aspect-ratio: 1;
-  }
-  .workflow-badge {
-    left: 17px;
-    right: 17px;
-    bottom: 17px;
-    font-size: 11px;
-    padding: 12px;
-  }
-  .workflow-copy h3 {
-    font-size: 37px;
-  }
-  .workflow-copy > p:not(.eyebrow) {
-    font-size: 16px;
-  }
-  .workflow-copy ul {
-    margin-bottom: 25px;
   }
   .capabilities-section {
     padding-top: 0;

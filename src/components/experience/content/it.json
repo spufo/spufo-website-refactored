@@ -371,5 +371,56 @@
     "title": "Torniamo\nsulla strada giusta.",
     "body": "Questa pagina non è stata trovata. C’è ancora molto da esplorare.",
     "button": "Torna a SPUFO"
+  },
+  "workbench": {
+    "title": "Una traccia. Ogni passo.",
+    "description": "Segui una traccia dalla prima acquisizione a una consegna curata. Esplora ogni passo. Osserva cosa cambia. Conserva ciò che conta.",
+    "demo": "ILLUSTRAZIONE INTERATTIVA DEL FLUSSO DI LAVORO",
+    "evidence": "TRACCIA 01",
+    "scene": "Il banco di lavoro delle tracce",
+    "original": "Originale",
+    "prepared": "Preparata",
+    "showGuides": "Mostra le guide di acquisizione",
+    "hideGuides": "Nascondi le guide di acquisizione",
+    "guides": "Mantieni la traccia e il suo riferimento nell’inquadratura.",
+    "compare": "Scorri per confrontare",
+    "compareLabel": "Confronta l’immagine originale e quella preparata",
+    "compareHint": "Regola la vista. Conserva l’originale.",
+    "inspect": "Guarda più da vicino",
+    "inspectLabel": "Ingrandimento dei dettagli",
+    "inspectHint": "Esamina i dettagli delle creste papillari. La valutazione professionale resta nelle tue mani.",
+    "zoom": "Ingrandimento",
+    "bundle": "La tua consegna",
+    "report": "Rapporto del caso",
+    "images": "Immagini preparate",
+    "originals": "Immagini originali",
+    "includeOriginals": "Includi gli originali",
+    "packageHint": "Scegli cosa accompagna il caso.",
+    "selected": "selezionati",
+    "next": "Passo successivo",
+    "back": "Passo precedente",
+    "finish": "Esplora le opzioni di esportazione",
+    "reset": "Torna all’acquisizione",
+    "preservation": "L’originale resta con te.",
+    "illustrationNote": "Immagine illustrativa. I controlli mostrano il flusso di lavoro; qui non viene eseguita alcuna analisi forense.",
+    "stageNotes": [
+      "Un riferimento nell’inquadratura.",
+      "Il dettaglio, in primo piano.",
+      "Uno sguardo più attento. Il tuo giudizio.",
+      "Le tracce con il loro contesto."
+    ],
+    "statusLabels": [
+      "Acquisizione con contesto",
+      "Originale + immagine preparata",
+      "Esame visivo",
+      "Consegna organizzata"
+    ]
+  },
+  "testimonial": {
+    "label": "Dal lavoro sul campo",
+    "author": "Dominik Hänni",
+    "role": "Responsabile IT presso l’Istituto Forense di Zurigo",
+    "quote": "«L’app garantisce una maggiore efficienza e, soprattutto, più tracce presentate.»",
+    "context": "«L’esempio di SPUFO dimostra quanto siano significative le nuove tecnologie per la scienza forense.»"
   }
 }

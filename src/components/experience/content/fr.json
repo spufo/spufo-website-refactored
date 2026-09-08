@@ -371,5 +371,56 @@
     "title": "Retrouvons\nla bonne piste.",
     "body": "Cette page est introuvable. Il reste encore beaucoup à découvrir.",
     "button": "Retour à SPUFO"
+  },
+  "workbench": {
+    "title": "Une trace. Chaque étape.",
+    "description": "Suivez une trace de la première prise de vue à une transmission soignée. Explorez chaque étape. Observez ce qui change. Préservez l’essentiel.",
+    "demo": "ILLUSTRATION INTERACTIVE DU FLUX DE TRAVAIL",
+    "evidence": "TRACE 01",
+    "scene": "L’atelier des traces",
+    "original": "Original",
+    "prepared": "Préparé",
+    "showGuides": "Afficher les guides de prise de vue",
+    "hideGuides": "Masquer les guides de prise de vue",
+    "guides": "Gardez la trace et sa référence dans le cadre.",
+    "compare": "Faites glisser pour comparer",
+    "compareLabel": "Comparer l’image originale et l’image préparée",
+    "compareHint": "Ajustez la vue. Préservez l’original.",
+    "inspect": "Regarder de plus près",
+    "inspectLabel": "Agrandissement des détails",
+    "inspectHint": "Examinez les détails des crêtes papillaires. L’évaluation professionnelle reste entre vos mains.",
+    "zoom": "Agrandissement",
+    "bundle": "Votre transmission",
+    "report": "Rapport de dossier",
+    "images": "Images préparées",
+    "originals": "Images originales",
+    "includeOriginals": "Inclure les originaux",
+    "packageHint": "Choisissez ce qui accompagne le dossier.",
+    "selected": "sélectionnés",
+    "next": "Étape suivante",
+    "back": "Étape précédente",
+    "finish": "Explorer les options d’exportation",
+    "reset": "Revenir à la prise de vue",
+    "preservation": "L’original reste avec vous.",
+    "illustrationNote": "Image illustrative. Les commandes présentent le flux de travail ; aucune analyse forensique n’est effectuée ici.",
+    "stageNotes": [
+      "Une référence dans le cadre.",
+      "Le détail mis en lumière.",
+      "Un regard plus attentif. Votre jugement.",
+      "Les traces et leur contexte."
+    ],
+    "statusLabels": [
+      "Prise de vue avec contexte",
+      "Original + image préparée",
+      "Examen visuel",
+      "Transmission organisée"
+    ]
+  },
+  "testimonial": {
+    "label": "Sur le terrain",
+    "author": "Dominik Hänni",
+    "role": "Chef de l’informatique à l’Institut médico-légal de Zurich",
+    "quote": "« L’application assure une efficacité nettement supérieure et, surtout, plus de traces soumises. »",
+    "context": "« L’exemple de SPUFO montre l’importance des nouvelles technologies pour la science médico-légale. »"
   }
 }

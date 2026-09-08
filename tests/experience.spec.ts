@@ -1,6 +1,85 @@
 import { expect, test } from "@playwright/test";
 import AxeBuilder from "@axe-core/playwright";
 
+test("one trace stays interactive throughout the workflow and the testimonial is restored", async ({
+  page,
+}, testInfo) => {
+  await page.goto("/#workflow");
+  const next = page.getByRole("button", { name: "Next step", exact: true });
+  await page.getByRole("button", { name: "Hide capture guides" }).click();
+  await expect(page.locator(".capture-guides")).toHaveCount(0);
+  await page.getByRole("button", { name: "Show capture guides" }).click();
+  await expect(page.locator(".capture-guides")).toBeVisible();
+  await page
+    .locator("#workflow")
+    .screenshot({ path: testInfo.outputPath("workbench-capture.png") });
+  await next.click();
+  await expect(next).toBeFocused();
+  const compare = page.getByRole("slider", {
+    name: "Compare original and prepared image",
+  });
+  await compare.fill("78");
+  await expect(page.locator(".compare-divider")).toHaveCSS("left", /.+px/);
+  await expect(compare).toHaveValue("78");
+  if (testInfo.project.name === "desktop") {
+    const bounds = await page.locator(".trace-window").boundingBox();
+    await page.mouse.move(
+      bounds!.x + bounds!.width * 0.78,
+      bounds!.y + bounds!.height * 0.5,
+    );
+    await page.mouse.down();
+    await page.mouse.move(
+      bounds!.x + bounds!.width * 0.3,
+      bounds!.y + bounds!.height * 0.5,
+    );
+    await page.mouse.up();
+    expect(Number(await compare.inputValue())).toBeCloseTo(30, 0);
+    await compare.fill("78");
+  }
+  await page
+    .locator("#workflow")
+    .screenshot({ path: testInfo.outputPath("workbench-compare.png") });
+  await next.click();
+  const zoom = page.getByRole("slider", { name: "Detail magnification" });
+  await zoom.fill("2.8");
+  await expect(page.locator(".zoom-control output")).toHaveText("2.8×");
+  await page
+    .locator("#workflow")
+    .screenshot({ path: testInfo.outputPath("workbench-inspect.png") });
+  await next.click();
+  await page.getByRole("checkbox", { name: "Include originals" }).uncheck();
+  await expect(page.locator(".original-file")).toHaveCount(0);
+  await expect(page.locator(".manifest-footer")).toContainText("02");
+  await page
+    .locator("#workflow")
+    .screenshot({ path: testInfo.outputPath("workbench-export.png") });
+  await page.getByRole("tab", { name: "02 Refine" }).click();
+  await expect(compare).toHaveValue("78");
+  await page
+    .getByRole("button", { name: "Previous step", exact: true })
+    .click();
+  await expect(page.getByRole("tab", { name: "01 Capture" })).toBeFocused();
+  await page.getByRole("tab", { name: "04 Export" }).click();
+  await expect(
+    page.getByRole("checkbox", { name: "Include originals" }),
+  ).not.toBeChecked();
+  for (const name of ["01 Capture", "02 Refine", "03 Assess", "04 Export"]) {
+    await page.getByRole("tab", { name }).click();
+    const result = await new AxeBuilder({ page })
+      .include("#workflow")
+      .withTags(["wcag2a", "wcag2aa", "wcag21aa"])
+      .analyze();
+    expect(result.violations).toEqual([]);
+  }
+  await expect(page.locator("#testimonial-author")).toHaveText("Dominik Hänni");
+  await expect(page.locator(".testimonial-quote")).toContainText(
+    "more efficiency",
+  );
+  await page
+    .locator(".testimonial-section")
+    .screenshot({ path: testInfo.outputPath("testimonial.png") });
+});
+
 test("motion responds to inspection and honors reduced-motion preferences", async ({
   page,
 }, testInfo) => {

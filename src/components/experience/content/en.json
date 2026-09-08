@@ -371,5 +371,56 @@
     "title": "Let’s get you\nback on track.",
     "body": "This page could not be found. There’s plenty more to explore.",
     "button": "Back to SPUFO"
+  },
+  "workbench": {
+    "title": "One trace. Every step.",
+    "description": "Follow a trace from first capture to a considered handover. Explore each step. See what changes. Keep what matters.",
+    "demo": "INTERACTIVE WORKFLOW ILLUSTRATION",
+    "evidence": "TRACE 01",
+    "scene": "The evidence workbench",
+    "original": "Original",
+    "prepared": "Prepared",
+    "showGuides": "Show capture guides",
+    "hideGuides": "Hide capture guides",
+    "guides": "Keep the trace and its reference in frame.",
+    "compare": "Slide to compare",
+    "compareLabel": "Compare original and prepared image",
+    "compareHint": "Adjust the view. Preserve the original.",
+    "inspect": "Look closer",
+    "inspectLabel": "Detail magnification",
+    "inspectHint": "Inspect the ridge detail. Professional review stays in your hands.",
+    "zoom": "Magnification",
+    "bundle": "Your handover",
+    "report": "Case report",
+    "images": "Prepared images",
+    "originals": "Original images",
+    "includeOriginals": "Include originals",
+    "packageHint": "Choose what travels with the case.",
+    "selected": "selected",
+    "next": "Next step",
+    "back": "Previous step",
+    "finish": "Explore export options",
+    "reset": "Back to capture",
+    "preservation": "The original stays with you.",
+    "illustrationNote": "Illustrative image. Controls demonstrate the workflow; no forensic analysis is performed here.",
+    "stageNotes": [
+      "A reference in the frame.",
+      "The detail, brought forward.",
+      "A closer look. Your judgment.",
+      "Evidence with its context."
+    ],
+    "statusLabels": [
+      "Capture with context",
+      "Original + prepared image",
+      "Visual inspection",
+      "Organized handover"
+    ]
+  },
+  "testimonial": {
+    "label": "From the field",
+    "author": "Dominik Hänni",
+    "role": "Head of IT at the Zurich Forensic Science Institute",
+    "quote": "“The app ensures significantly more efficiency and, above all, more traces submitted.”",
+    "context": "“The example of SPUFO shows how significant new technologies are for forensic science.”"
   }
 }

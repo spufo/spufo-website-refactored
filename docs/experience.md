@@ -8,6 +8,10 @@ The SPUFO experience owns `/`, `/spufo`, capability, contact and legal routes. T
 
 Motion respects the browser's reduced-motion preference and responds to preference changes. The opening sequence stops and reveals its content when motion is reduced. Touch interaction does not depend on hover effects. Workflow tabs support arrow keys, Home and End; the mobile menu supports Escape and focus return.
 
+The evidence workbench carries one illustrative fingerprint through four stages, using a persistent image card with animated transforms. Capture guides, a genuine browser-rendered before/after comparison, detail magnification and an original-file selection demonstrate the workflow. Controls retain their values across stages. The untouched image remains represented throughout. The workbench uses the generated conceptual hero art; no private biometric test fixtures, fabricated quality scores or simulated heatmaps are used. It performs no forensic analysis.
+
+Dominik Hänni's testimonial and role are restored from the original website's existing translations. The two original excerpts are displayed as separate attributed quotations, with the efficiency quotation given visual prominence. They are not combined into a newly invented continuous statement.
+
 ## Product claims
 
 Copy was checked against the sibling `for-prototype` documentation and plugin READMEs, especially camera, export, architecture and quality/security documentation. iOS support, Android development, supported ruler scaling, original retention, image edits, quality assessment, local storage, export formats and contactless beta status are distinguished explicitly. Quality assessment is not identification. The site makes no certification, universal resolution, immutable audit, encryption or Android parity claims.

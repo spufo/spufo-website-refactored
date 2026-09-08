@@ -12,6 +12,7 @@ import { ContactInvitation } from "./ExperienceFooter";
 import Workflow from "./Workflow";
 import ForensicHero from "./ForensicHero";
 import { Reveal, Parallax } from "./Motion";
+import Testimonial from "./Testimonial";
 
 const capabilityIcons = [ScanLine, Fingerprint, FolderOpen];
 const capabilityLinks = [
@@ -83,6 +84,7 @@ export default function ExperienceLanding() {
         </div>
       </section>
       <Workflow />
+      <Testimonial />
       <section
         className="capabilities-section section-wrap"
         id="capabilities"

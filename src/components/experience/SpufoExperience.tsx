@@ -9,6 +9,7 @@ import { useExperienceCopy } from "./content";
 import { ReadingProgress } from "./Motion";
 import { RouteReady } from "../../RouteLifecycle";
 import "./experience.css";
+import "./workbench.css";
 
 const Privacy = lazy(() => import("../general/Privacy"));
 const Impressum = lazy(() => import("../general/Impressum"));

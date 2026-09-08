@@ -371,5 +371,56 @@
     "title": "Zurück auf\ndie richtige Spur.",
     "body": "Diese Seite wurde nicht gefunden. Es gibt noch viel zu entdecken.",
     "button": "Zurück zu SPUFO"
+  },
+  "workbench": {
+    "title": "Eine Spur. Jeder Schritt.",
+    "description": "Begleiten Sie eine Spur von der ersten Aufnahme bis zur durchdachten Übergabe. Entdecken Sie jeden Schritt. Sehen Sie, was sich verändert. Bewahren Sie, was zählt.",
+    "demo": "INTERAKTIVE DARSTELLUNG DES ARBEITSABLAUFS",
+    "evidence": "SPUR 01",
+    "scene": "Der Arbeitsplatz für Ihre Spuren",
+    "original": "Original",
+    "prepared": "Aufbereitet",
+    "showGuides": "Aufnahmehilfen anzeigen",
+    "hideGuides": "Aufnahmehilfen ausblenden",
+    "guides": "Halten Sie die Spur und ihre Referenz im Bild.",
+    "compare": "Zum Vergleichen verschieben",
+    "compareLabel": "Original und aufbereitetes Bild vergleichen",
+    "compareHint": "Passen Sie die Ansicht an. Bewahren Sie das Original.",
+    "inspect": "Genauer hinsehen",
+    "inspectLabel": "Detailvergrösserung",
+    "inspectHint": "Prüfen Sie die Details der Papillarlinien. Die fachliche Beurteilung bleibt in Ihren Händen.",
+    "zoom": "Vergrösserung",
+    "bundle": "Ihre Übergabe",
+    "report": "Fallbericht",
+    "images": "Aufbereitete Bilder",
+    "originals": "Originalbilder",
+    "includeOriginals": "Originale einschliessen",
+    "packageHint": "Wählen Sie, was mit dem Fall weitergegeben wird.",
+    "selected": "ausgewählt",
+    "next": "Nächster Schritt",
+    "back": "Vorheriger Schritt",
+    "finish": "Exportmöglichkeiten entdecken",
+    "reset": "Zurück zur Aufnahme",
+    "preservation": "Das Original bleibt bei Ihnen.",
+    "illustrationNote": "Bild zur Veranschaulichung. Die Bedienelemente zeigen den Arbeitsablauf; hier wird keine forensische Analyse durchgeführt.",
+    "stageNotes": [
+      "Eine Referenz im Bild.",
+      "Das Detail, sichtbar gemacht.",
+      "Ein genauerer Blick. Ihr Urteil.",
+      "Spuren mit ihrem Kontext."
+    ],
+    "statusLabels": [
+      "Aufnahme mit Kontext",
+      "Original + aufbereitetes Bild",
+      "Visuelle Prüfung",
+      "Organisierte Übergabe"
+    ]
+  },
+  "testimonial": {
+    "label": "Aus der Praxis",
+    "author": "Dominik Hänni",
+    "role": "Leiter Informatik beim Forensischen Institut Zürich",
+    "quote": "«Die App sorgt für deutlich mehr Effizienz und vor allem mehr eingelieferte Spuren.»",
+    "context": "«Das Beispiel SPUFO zeigt auf, wie bedeutsam neue Technologien auch für die Kriminaltechnik sind.»"
   }
 }
