@@ -1,0 +1,375 @@
+{
+  "nav": {
+    "platform": "La plateforme",
+    "workflow": "Le fonctionnement",
+    "field": "Pensé pour le terrain",
+    "contact": "Parlons-en",
+    "language": "Langue",
+    "open": "Ouvrir la navigation",
+    "close": "Fermer la navigation",
+    "skip": "Aller au contenu",
+    "home": "Accueil SPUFO"
+  },
+  "hero": {
+    "eyebrow": "INGÉNIERIE SUISSE. PRÉCISION FORENSIQUE.",
+    "line1": "Chaque trace.",
+    "line2": "Un pas",
+    "accent": "de plus.",
+    "description": "Les plus petits détails ouvrent la voie. Capturez, affinez et préparez vos traces forensiques. Depuis l’appareil que vous avez en main.",
+    "cta": "Découvrir SPUFO",
+    "secondary": "Explorer le déroulement",
+    "annotation1": "LE PLUS PETIT DÉTAIL.",
+    "annotation2": "LA PLUS GRANDE DIFFÉRENCE.",
+    "bottom": "01 — UN NOUVEAU REGARD SUR LES TRACES",
+    "scroll": "Voir de plus près",
+    "swiss": "DÉVELOPPÉ EN SUISSE"
+  },
+  "partner": {
+    "label": "Développé en collaboration avec",
+    "name": "l’Institut forensique de Zurich",
+    "note1": "Pensé pour les traces réelles.",
+    "note2": "Et les personnes qui les examinent."
+  },
+  "platform": {
+    "eyebrow": "01 / VOTRE NOUVEL ÉQUIPEMENT DE TERRAIN",
+    "title": "Moins de matériel.",
+    "accent": "Plus de possibilités.",
+    "description": "Un processus forensique qui tient dans la main. Photographiez les traces à une échelle connue, préparez les images sur place et reliez chaque détail à son dossier.",
+    "link": "Explorer les fonctionnalités",
+    "imageAlt": "SPUFO sur deux iPhone, avec la capture d’une trace digitale à côté d’une réglette graduée",
+    "caption": "CONÇU POUR LA PHOTOGRAPHIE FORENSIQUE",
+    "features": [
+      {
+        "value": "1:1",
+        "title": "Capture calibrée",
+        "description": "Préparation d’images à l’échelle avec les réglettes ArUco prises en charge."
+      },
+      {
+        "value": "En local",
+        "title": "Ciblé. Local. Entre vos mains.",
+        "description": "Traitez les images des dossiers directement sur votre appareil."
+      },
+      {
+        "value": "Un parcours",
+        "title": "De la capture à la remise",
+        "description": "Images, données du dossier et exports au même endroit."
+      }
+    ]
+  },
+  "workflow": {
+    "eyebrow": "02 / DES LIEUX À L’ÉTAPE SUIVANTE",
+    "title": "Le travail suit son cours.",
+    "description": "Moins de changements d’outils. Plus d’attention aux traces. Découvrez un processus conçu autour de votre pratique.",
+    "tabLabel": "Explorer le processus forensique",
+    "step": "ÉTAPE",
+    "imageAlt": "SPUFO en situation réelle : un iPhone photographie des traces digitales latentes à côté d’une réglette ArUco",
+    "photoCaption": "SPUFO SUR LE TERRAIN / CAPTURE CALIBRÉE DES TRACES",
+    "steps": [
+      {
+        "label": "Capturer",
+        "title": "Rapprochez-vous.\nGardez l’échelle.",
+        "body": "Photographiez les traces digitales, palmaires et de semelles avec un retour en direct sur la résolution. Les réglettes à marqueurs prises en charge donnent à chaque capture une référence mesurable.",
+        "points": [
+          "Détection des réglettes et résolution en direct",
+          "Guidage adapté au type de trace",
+          "Vues d’ensemble aux côtés des images de traces"
+        ],
+        "detail": "Explorer la capture des traces",
+        "badge": "CAPTURER AVEC LE CONTEXTE"
+      },
+      {
+        "label": "Affiner",
+        "title": "Faites ressortir\nle détail.",
+        "body": "Ajustez la luminosité, le contraste et le gamma. Recadrez, pivotez, appliquez une symétrie ou inversez les valeurs. Préparez l’image tout en conservant son original et l’historique des modifications prises en charge.",
+        "points": [
+          "Réglages d’image forensiques",
+          "Images originales conservées",
+          "Numérotation des traces et historique"
+        ],
+        "detail": "Explorer la préparation des images",
+        "badge": "ORIGINAL + MODIFICATIONS DOCUMENTÉES"
+      },
+      {
+        "label": "Évaluer",
+        "title": "Observez la qualité.\nExercez votre jugement.",
+        "body": "Les indicateurs de qualité des empreintes digitales et les cartes de clarté des crêtes papillaires accompagnent votre examen. OpenLQM et NFIQ2 s’exécutent sur l’appareil. L’évaluation reste distincte de l’identification.",
+        "points": [
+          "OpenLQM et NFIQ2 sur l’appareil",
+          "Visualisation de la clarté des crêtes",
+          "Nouvelle évaluation après modification"
+        ],
+        "detail": "Explorer l’évaluation de la qualité",
+        "badge": "UN EXAMEN HUMAIN ÉCLAIRÉ"
+      },
+      {
+        "label": "Exporter",
+        "title": "Prêt pour\nle regard suivant.",
+        "body": "Transmettez un dossier organisé. Créez des rapports PDF et des archives ZIP, ou préparez des fichiers ANSI/NIST adaptés au processus destinataire et à ses exigences.",
+        "points": [
+          "Rapports de dossier et export d’images sélectionnées",
+          "JPEG, TIFF et originaux en option",
+          "Prise en charge d’ANSI/NIST, WSQ et JPEG 2000"
+        ],
+        "detail": "Explorer l’export des traces",
+        "badge": "PENSÉ POUR LA TRANSMISSION"
+      }
+    ]
+  },
+  "capabilities": {
+    "eyebrow": "03 / LES DÉTAILS QUI FONT LA DIFFÉRENCE",
+    "title": "Chaque pixel a sa raison d’être.",
+    "description": "Des outils spécialisés. Une expérience réfléchie.",
+    "link": "Voir de plus près",
+    "cards": [
+      {
+        "label": "PRÉCISION",
+        "title": "Une échelle pour votre travail.",
+        "body": "La détection des marqueurs ArUco transforme une réglette forensique prise en charge en référence pour préparer des images à l’échelle.",
+        "detail": "1:1 / IMAGERIE CALIBRÉE"
+      },
+      {
+        "label": "QUALITÉ",
+        "title": "Au-delà d’une image nette.",
+        "body": "Les scores de qualité des empreintes digitales et les cartes de clarté des crêtes papillaires accompagnent un examen approfondi, directement sur votre appareil.",
+        "detail": "OpenLQM + NFIQ2"
+      },
+      {
+        "label": "CONTINUITÉ",
+        "title": "Chaque trace a une histoire.",
+        "body": "Reliez dès le départ les données du dossier, les vues d’ensemble, les numéros de traces et l’historique des images.",
+        "detail": "CAPTURE / CONTEXTE / HISTORIQUE"
+      }
+    ]
+  },
+  "field": {
+    "eyebrow": "04 / CONÇU AUTOUR DE VOTRE RÉALITÉ",
+    "title": "Sur le terrain.",
+    "accent": "Dans votre élément.",
+    "description": "Les lieux n’attendent pas votre matériel. SPUFO réunit des outils forensiques ciblés sur l’appareil que vous emportez, avec le traitement local au cœur de son fonctionnement.",
+    "points": [
+      {
+        "title": "Votre travail reste avec vous.",
+        "body": "Les dossiers et le traitement des images restent locaux. Partagez un export lorsque votre processus le prévoit."
+      },
+      {
+        "title": "L’original reste l’original.",
+        "body": "Préparez des versions dérivées tout en conservant les images sources et en documentant les modifications prises en charge."
+      },
+      {
+        "title": "La transmission fait partie du travail.",
+        "body": "Regroupez les images et le contexte du dossier. Choisissez l’export dont votre système destinataire a besoin."
+      }
+    ],
+    "link": "Parlons de votre pratique",
+    "imageAlt": "Une personne spécialisée en science forensique photographie des traces digitales avec SPUFO et une réglette à marqueurs",
+    "caption": "DÉVELOPPÉ EN SUISSE. CONÇU POUR LE TERRAIN."
+  },
+  "contactless": {
+    "eyebrow": "UNE NOUVELLE FAÇON DE CAPTURER",
+    "badge": "BÊTA iOS",
+    "title": "Dix doigts.\nUn geste plus léger.",
+    "body": "Découvrez la capture guidée d’empreintes digitales sans contact. Photographiez quatre doigts ensemble et les pouces séparément, puis vérifiez, ajustez et attribuez chaque image avant de poursuivre.",
+    "link": "Se renseigner sur la capture sans contact",
+    "note": "Fonctionnalité bêta. L’examen par l’opérateur reste une étape du processus.",
+    "imageAlt": "Interface de capture sans contact de SPUFO avec quatre doigts dans le cadre de prise de vue",
+    "imageCaption": "CAPTURE GUIDÉE / EXAMEN INDIVIDUEL"
+  },
+  "faq": {
+    "eyebrow": "QUELQUES REPÈRES UTILES",
+    "title": "Un peu plus de clarté.",
+    "items": [
+      {
+        "question": "À qui s’adresse SPUFO ?",
+        "answer": "SPUFO est conçu pour les spécialistes en science forensique et les membres des forces de police qui documentent les traces. L’application réunit photographie calibrée, préparation des images, organisation des dossiers et export dans un processus mobile ciblé."
+      },
+      {
+        "question": "Quels appareils sont pris en charge ?",
+        "answer": "iOS est la plateforme actuellement prise en charge. L’implémentation Android et la qualification des appareils sont en cours de développement. Contactez-nous pour discuter des appareils et configurations adaptés à votre organisation."
+      },
+      {
+        "question": "SPUFO a-t-il besoin d’une connexion au cloud ?",
+        "answer": "Le stockage des dossiers et le traitement principal des images s’effectuent sur l’appareil, sans synchronisation avec un cloud SPUFO. Des services facultatifs, comme la recherche d’adresses, peuvent utiliser une connexion. Vous décidez quand transmettre les traces au moyen d’un export."
+      },
+      {
+        "question": "Que puis-je exporter ?",
+        "answer": "Vous pouvez créer des rapports de dossier PDF, des archives ZIP et des images traitées en JPEG et TIFF, avec les originaux en option. L’export ANSI/NIST prend en charge certains processus relatifs aux empreintes de personnes et aux traces latentes, avec des données d’image en WSQ et JPEG 2000. Les exigences du système destinataire doivent être vérifiées pour votre déploiement."
+      },
+      {
+        "question": "L’évaluation de la qualité identifie-t-elle une personne ?",
+        "answer": "Non. OpenLQM et NFIQ2 accompagnent l’évaluation de la qualité des images d’empreintes digitales. Ils n’identifient pas les personnes et ne remplacent pas le jugement d’un spécialiste en science forensique."
+      },
+      {
+        "question": "Comment commencer ?",
+        "answer": "Présentez-nous votre organisation, votre processus actuel et vos appareils. Nous organiserons un échange sur SPUFO pour convenir d’une démonstration adaptée et des prochaines étapes."
+      }
+    ]
+  },
+  "cta": {
+    "eyebrow": "VOTRE PROCHAINE ÉTAPE COMMENCE ICI",
+    "title": "Découvrez ce qu’un regard\nattentif peut apporter.",
+    "body": "Présentez-nous votre pratique. Nous vous montrerons où SPUFO trouve sa place.",
+    "button": "Engageons la conversation",
+    "note": "POUR LES ÉQUIPES FORENSIQUES. DÉVELOPPÉ PAR TWOJO EN SUISSE."
+  },
+  "footer": {
+    "tagline": "Un regard attentif change tout.",
+    "product": "Explorer",
+    "company": "Échanger",
+    "platform": "La plateforme",
+    "workflow": "Le processus",
+    "contactless": "Capture sans contact",
+    "about": "À propos de Twojo",
+    "contact": "Nous contacter",
+    "privacy": "Confidentialité",
+    "appPrivacy": "Confidentialité de l’app",
+    "legal": "Mentions légales",
+    "rights": "Twojo Software GmbH",
+    "swiss": "CONCEPTION SUISSE. LE SENS DU DÉTAIL."
+  },
+  "detail": {
+    "back": "Retour à la plateforme",
+    "eyebrow": "LA PLATEFORME SPUFO",
+    "next": "Découvrir la fonctionnalité suivante",
+    "capture": {
+      "title": "Un départ clair.\nUne capture calibrée.",
+      "intro": "D’une trace digitale latente à une trace de semelle, placez une image calibrée et son contexte au centre de votre examen.",
+      "sections": [
+        {
+          "title": "Commencer par une référence.",
+          "body": "Les réglettes à marqueurs ArUco prises en charge fournissent une échelle connue. Le retour en direct sur la résolution aide à positionner l’appareil, tandis que les contrôles de capture dépendent du mode de trace et des paramètres de l’organisation."
+        },
+        {
+          "title": "Garder le lien avec les lieux.",
+          "body": "Créez un dossier, prenez des vues d’ensemble et attribuez les images de traces. Consignez les détails et les notes ensemble pour que l’image reste liée à son origine."
+        },
+        {
+          "title": "Composer le bon équipement.",
+          "body": "SPUFO utilise des appareils iOS pris en charge, avec un comportement de caméra propre à chaque mode. Le choix de la réglette, l’éclairage et les capacités de l’appareil comptent. Nous pouvons vous accompagner dans le choix d’une configuration adaptée à votre équipe."
+        }
+      ]
+    },
+    "editing": {
+      "title": "Révéler le détail.\nConserver l’original.",
+      "intro": "Préparez une trace pour un examen approfondi grâce à des outils d’image forensiques ciblés et à un historique consultable des modifications prises en charge.",
+      "sections": [
+        {
+          "title": "Ajuster avec intention.",
+          "body": "Réglez la luminosité, le contraste et le gamma. Inversez les valeurs, appliquez une symétrie, pivotez et recadrez pour préparer la zone pertinente à l’examen."
+        },
+        {
+          "title": "Garder la source et le résultat.",
+          "body": "Les images originales sont conservées aux côtés des versions préparées. Les modifications prises en charge figurent dans l’historique de l’image, et les informations de modification sont incluses dans les copies exportées."
+        },
+        {
+          "title": "Identifier la trace dans le dossier.",
+          "body": "Placez un numéro de trace directement sur l’image et maintenez son lien avec le dossier. Examinez l’image préparée avant de la sélectionner pour l’export."
+        }
+      ]
+    },
+    "quality": {
+      "title": "Un regard attentif\nsur la qualité d’image.",
+      "intro": "Enrichissez l’examen professionnel grâce à l’évaluation locale de la qualité des empreintes digitales et à la visualisation de la clarté des crêtes papillaires.",
+      "sections": [
+        {
+          "title": "Des outils de qualité spécialisés.",
+          "body": "SPUFO intègre OpenLQM pour les informations de qualité des traces latentes et NFIQ2 pour les images d’empreintes digitales préparées qui s’y prêtent. Il s’agit d’évaluations de la qualité, et non de recherches d’identité."
+        },
+        {
+          "title": "Voir au-delà d’un score.",
+          "body": "Examinez les cartes de clarté des crêtes papillaires aux côtés de l’image. Utilisez ces informations pour étayer votre propre jugement sur la capture et la préparation."
+        },
+        {
+          "title": "Évaluer l’image dans son état actuel.",
+          "body": "Les modifications peuvent faire évoluer la qualité. Réévaluez les images modifiées et tenez compte du signalement des cartes obsolètes pour relier l’examen au résultat actuel."
+        }
+      ]
+    },
+    "ruler": {
+      "title": "Petits marqueurs.\nUne précision qui compte.",
+      "intro": "Une réglette forensique prise en charge apporte à la photographie un élément essentiel : une référence physique connue.",
+      "sections": [
+        {
+          "title": "Marqueurs connus. Échelle connue.",
+          "body": "La détection des marqueurs ArUco mesure la réglette dans l’image et permet le calcul de la résolution ainsi que la préparation à l’échelle. SPUFO nécessite des réglettes à marqueurs prises en charge pour ce processus."
+        },
+        {
+          "title": "Un retour pendant le cadrage.",
+          "body": "La résolution et les indications propres au mode vous aident à positionner l’appareil avant la capture. Des contrôles en pleine résolution évaluent ensuite l’image obtenue."
+        },
+        {
+          "title": "La bonne cible pour chaque trace.",
+          "body": "Les modes pour traces digitales, palmaires et de semelles répondent à des besoins différents. Les résolutions cibles et les contrôles d’acceptation dépendent du mode, de l’appareil et de la configuration de l’organisation."
+        }
+      ]
+    },
+    "export": {
+      "title": "L’étape suivante.\nDéjà prévue.",
+      "intro": "Préparez une transmission utile avec les images, le contexte et les formats nécessaires à la suite de votre travail.",
+      "sections": [
+        {
+          "title": "Un dossier rassemblé.",
+          "body": "Créez un rapport de dossier PDF et une archive ZIP, ou exportez des images sélectionnées. Incluez les images traitées en JPEG ou TIFF et les originaux en option, avec l’historique des modifications dans les métadonnées d’export."
+        },
+        {
+          "title": "Des formats d’échange forensiques.",
+          "body": "Les exports ANSI/NIST prennent en charge certains processus d’empreintes digitales de personnes et de traces latentes digitales ou palmaires. Les profils incluent Standard, Suisse et Interpol, avec des données d’image WSQ à 500 ppi ou JPEG 2000 à 1000 ppi selon le cas."
+        },
+        {
+          "title": "Préparé localement. Partagé à votre initiative.",
+          "body": "Les archives d’export sont créées sur votre appareil et transmises par la fonction native de partage. Confirmez les exigences de profil et de format du système destinataire pour votre déploiement."
+        }
+      ]
+    },
+    "field": {
+      "title": "Conçu pour\nla pratique forensique.",
+      "intro": "Développé en collaboration avec l’Institut forensique de Zurich, SPUFO intègre la photographie forensique dans un processus mobile ciblé.",
+      "sections": [
+        {
+          "title": "Au plus près des utilisateurs.",
+          "body": "Le produit réunit capture calibrée, conservation des originaux, préparation ciblée des images et transmission organisée : des outils ancrés dans la pratique des spécialistes en science forensique."
+        },
+        {
+          "title": "Un processus mobile réfléchi.",
+          "body": "Gardez les images liées aux dossiers et aux vues d’ensemble. Examinez la trace, préparez une version dérivée, puis sélectionnez les images et le contexte adaptés à l’étape suivante."
+        },
+        {
+          "title": "Discuter de votre déploiement.",
+          "body": "Les capacités des appareils, les paramètres de l’organisation et les systèmes destinataires comptent. Parlons des besoins de votre équipe et d’une démonstration du processus."
+        }
+      ]
+    }
+  },
+  "contact": {
+    "eyebrow": "REGARDONS DE PLUS PRÈS",
+    "title": "Tout commence\npar une conversation.",
+    "body": "Parlez-nous de votre équipe et de votre pratique. Nous vous aiderons à explorer ce que SPUFO pourrait vous apporter.",
+    "emailLabel": "ÉCRIVEZ-NOUS",
+    "locationLabel": "RETROUVEZ-NOUS",
+    "location": "Rotkreuz, Suisse",
+    "formTitle": "Découvrez votre prochain équipement de terrain.",
+    "name": "Votre nom",
+    "email": "E-mail professionnel",
+    "organization": "Organisation",
+    "message": "Que souhaitez-vous découvrir ?",
+    "namePlaceholder": "Alex Martin",
+    "emailPlaceholder": "alex@organisation.ch",
+    "organizationPlaceholder": "Votre équipe ou votre organisation",
+    "messagePlaceholder": "Parlez-nous de votre pratique, de vos appareils ou de vos questions…",
+    "submit": "Envoyer votre demande",
+    "sending": "Envoi en cours…",
+    "privacy": "Vos coordonnées sont utilisées pour répondre à votre demande.",
+    "privacyLink": "Lire notre notice de confidentialité",
+    "successTitle": "Votre demande est bien arrivée.",
+    "successBody": "Nous avons reçu votre demande. Nous vous contacterons pour discuter de votre pratique.",
+    "again": "Envoyer une autre demande",
+    "error": "Votre message n’a pas pu être envoyé. Réessayez ou écrivez à contact@spufo.ch.",
+    "back": "Découvrir SPUFO",
+    "required": "Champs obligatoires"
+  },
+  "notFound": {
+    "eyebrow": "404 / AUCUNE TRACE ICI",
+    "title": "Retrouvons\nla bonne piste.",
+    "body": "Cette page est introuvable. Il reste encore beaucoup à découvrir.",
+    "button": "Retour à SPUFO"
+  }
+}

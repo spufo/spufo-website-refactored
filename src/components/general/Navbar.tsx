@@ -1,4 +1,4 @@
-import React, { useState, useEffect, useRef } from 'react';
+import { useState, useEffect, useRef } from 'react';
 import { useTranslation } from 'react-i18next';
 import ScrollLink from './ScrollLink';
 import twojoLogoSpufo from '/assets/images/Final_Twojo_Logo_White_SPUFO.png';
@@ -132,11 +132,11 @@ const Navbar = ({ activePath, twojo }: NavbarProps) => {
           >
             <span className="flex items-center">
               <img 
-                src={getFlagUrl(languages.find(lang => lang.code === i18n.language)?.flag || 'de')}
+                src={getFlagUrl(languages.find(lang => lang.code === i18n.resolvedLanguage?.split("-")[0])?.flag || 'de')}
                 alt=""
                 className="w-6 h-4 mr-2"
               />
-              {languages.find(lang => lang.code === i18n.language)?.name}
+              {languages.find(lang => lang.code === i18n.resolvedLanguage?.split("-")[0])?.name}
             </span>
             <svg className="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
               <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M19 9l-7 7-7-7" />
@@ -239,7 +239,7 @@ const Navbar = ({ activePath, twojo }: NavbarProps) => {
                     handleMobileMenuClick();
                   }}
                   className={`px-3 py-2 rounded-lg text-sm font-medium transition-colors duration-200 flex items-center justify-center
-                    ${i18n.language === lang.code 
+                    ${i18n.resolvedLanguage?.split("-")[0] === lang.code
                       ? `${buttonBgColor} text-white` 
                       : `bg-gray-700 text-white hover:${buttonBgColor}`}`}
                 >

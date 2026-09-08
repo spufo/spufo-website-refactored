@@ -1,0 +1,375 @@
+{
+  "nav": {
+    "platform": "The platform",
+    "workflow": "How it works",
+    "field": "Built for the field",
+    "contact": "Let’s talk",
+    "language": "Language",
+    "open": "Open navigation",
+    "close": "Close navigation",
+    "skip": "Skip to content",
+    "home": "SPUFO home"
+  },
+  "hero": {
+    "eyebrow": "SWISS ENGINEERING. FORENSIC PRECISION.",
+    "line1": "Every trace.",
+    "line2": "A step",
+    "accent": "closer.",
+    "description": "Turn the smallest details into the next step. Capture, refine and prepare forensic evidence. All from the device in your hand.",
+    "cta": "Discover SPUFO",
+    "secondary": "Explore the workflow",
+    "annotation1": "THE SMALLEST DETAIL.",
+    "annotation2": "THE BIGGEST DIFFERENCE.",
+    "bottom": "01 — A NEW PERSPECTIVE ON EVIDENCE",
+    "scroll": "A closer look",
+    "swiss": "DEVELOPED IN SWITZERLAND"
+  },
+  "partner": {
+    "label": "Developed in collaboration with",
+    "name": "Zurich Forensic Science Institute",
+    "note1": "Built around real evidence.",
+    "note2": "And the people who work with it."
+  },
+  "platform": {
+    "eyebrow": "01 / MEET YOUR NEW FIELD KIT",
+    "title": "Less equipment.",
+    "accent": "More possibility.",
+    "description": "A forensic workflow that fits in your hand. Capture traces at a known scale, prepare images on the spot, and keep every detail connected to its case.",
+    "link": "Explore the capabilities",
+    "imageAlt": "SPUFO running on two iPhones, showing forensic fingerprint capture with a scale ruler",
+    "caption": "PURPOSE-BUILT FOR FORENSIC PHOTOGRAPHY",
+    "features": [
+      {
+        "value": "1:1",
+        "title": "Calibrated capture",
+        "description": "True-to-scale imaging with supported ArUco rulers."
+      },
+      {
+        "value": "On-device",
+        "title": "Focused. Local. Yours.",
+        "description": "Process case images directly on your device."
+      },
+      {
+        "value": "One flow",
+        "title": "Capture to handover",
+        "description": "Images, case details and exports in one place."
+      }
+    ]
+  },
+  "workflow": {
+    "eyebrow": "02 / FROM THE SCENE TO THE NEXT STEP",
+    "title": "Good work flows.",
+    "description": "Less switching tools. More attention to the evidence. Explore a workflow built around the way you work.",
+    "tabLabel": "Explore the forensic workflow",
+    "step": "STEP",
+    "imageAlt": "Real SPUFO photograph of an iPhone capturing latent fingerprints beside an ArUco ruler",
+    "photoCaption": "SPUFO IN THE FIELD / CALIBRATED TRACE CAPTURE",
+    "steps": [
+      {
+        "label": "Capture",
+        "title": "Get closer.\nKeep your scale.",
+        "body": "Photograph fingerprints, palm prints and shoe traces with live resolution feedback. Supported marker rulers give each capture a measurable reference.",
+        "points": [
+          "Live ruler and resolution feedback",
+          "Guidance for trace-specific capture",
+          "Scene overviews alongside trace images"
+        ],
+        "detail": "Explore evidence capture",
+        "badge": "CAPTURE WITH CONTEXT"
+      },
+      {
+        "label": "Refine",
+        "title": "Bring the detail\ninto focus.",
+        "body": "Adjust brightness, contrast and gamma. Crop, rotate, mirror or invert. Prepare the image while keeping its original and a history of supported edits.",
+        "points": [
+          "Forensic image adjustments",
+          "Original images preserved",
+          "Trace numbering and edit history"
+        ],
+        "detail": "Explore image preparation",
+        "badge": "ORIGINAL + DOCUMENTED EDITS"
+      },
+      {
+        "label": "Assess",
+        "title": "See the quality.\nMake the call.",
+        "body": "Use fingerprint quality metrics and ridge-clarity maps to support your review. OpenLQM and NFIQ2 run on the device, with assessment kept separate from identification.",
+        "points": [
+          "On-device OpenLQM and NFIQ2",
+          "Ridge-clarity visualization",
+          "Reassess after image changes"
+        ],
+        "detail": "Explore quality assessment",
+        "badge": "INFORMED HUMAN REVIEW"
+      },
+      {
+        "label": "Export",
+        "title": "Ready for\nthe next pair of eyes.",
+        "body": "Hand over an organized case. Create PDF reports and ZIP packages, or prepare ANSI/NIST files for the receiving workflow and its requirements.",
+        "points": [
+          "Case reports and selected-image exports",
+          "JPEG, TIFF and optional originals",
+          "ANSI/NIST, WSQ and JPEG 2000 support"
+        ],
+        "detail": "Explore evidence export",
+        "badge": "BUILT FOR THE HANDOVER"
+      }
+    ]
+  },
+  "capabilities": {
+    "eyebrow": "03 / THE DETAILS THAT MAKE THE DIFFERENCE",
+    "title": "Purpose in every pixel.",
+    "description": "Specialist tools. One considered experience.",
+    "link": "Take a closer look",
+    "cards": [
+      {
+        "label": "PRECISION",
+        "title": "Scale you can work with.",
+        "body": "ArUco-marker detection turns a supported forensic ruler into a reference for true-to-scale image preparation.",
+        "detail": "1:1 / CALIBRATED IMAGING"
+      },
+      {
+        "label": "QUALITY",
+        "title": "More than a sharp image.",
+        "body": "Fingerprint quality scores and ridge-clarity maps support a closer review, directly on your device.",
+        "detail": "OpenLQM + NFIQ2"
+      },
+      {
+        "label": "CONTINUITY",
+        "title": "Every trace has a story.",
+        "body": "Keep case information, scene overviews, trace numbers and image history connected from the start.",
+        "detail": "CAPTURE / CONTEXT / HISTORY"
+      }
+    ]
+  },
+  "field": {
+    "eyebrow": "04 / DESIGNED AROUND YOUR REALITY",
+    "title": "In the field.",
+    "accent": "In your element.",
+    "description": "A scene doesn’t wait for your equipment. SPUFO brings a focused set of forensic tools to the device you carry, with local processing at its core.",
+    "points": [
+      {
+        "title": "Your work stays with you.",
+        "body": "Cases and image processing are local. Share an export when your workflow calls for it."
+      },
+      {
+        "title": "The original stays original.",
+        "body": "Prepare derivatives while retaining source images and documenting supported changes."
+      },
+      {
+        "title": "The handover is part of the job.",
+        "body": "Package images and case context together. Choose the export your receiving system needs."
+      }
+    ],
+    "link": "Talk about your workflow",
+    "imageAlt": "Forensic professional using SPUFO to photograph fingerprint traces with a marked ruler",
+    "caption": "ENGINEERED IN SWITZERLAND. DESIGNED FOR THE FIELD."
+  },
+  "contactless": {
+    "eyebrow": "A NEW WAY TO CAPTURE",
+    "badge": "iOS BETA",
+    "title": "Ten fingers.\nA lighter touch.",
+    "body": "Explore guided contactless fingerprint capture. Photograph four fingers together and thumbs separately, then review, adjust and assign each image before continuing.",
+    "link": "Ask about contactless capture",
+    "note": "Beta capability. Operator review remains part of the workflow.",
+    "imageAlt": "SPUFO contactless capture interface with four fingers framed for capture",
+    "imageCaption": "GUIDED CAPTURE / INDIVIDUAL REVIEW"
+  },
+  "faq": {
+    "eyebrow": "A FEW THINGS WORTH KNOWING",
+    "title": "A little more clarity.",
+    "items": [
+      {
+        "question": "Who is SPUFO built for?",
+        "answer": "SPUFO is designed for forensic professionals and police officers documenting trace evidence. It combines calibrated photography, image preparation, case organization and export in a focused mobile workflow."
+      },
+      {
+        "question": "Which devices are supported?",
+        "answer": "iOS is the currently supported platform. Android implementation and device qualification are in development. Contact us to discuss the devices and configurations suitable for your organization."
+      },
+      {
+        "question": "Does SPUFO need a cloud connection?",
+        "answer": "Case storage and core image processing run on the device, without SPUFO cloud synchronization. Optional services such as address search can use a connection. You control when you hand over evidence through export."
+      },
+      {
+        "question": "What can I export?",
+        "answer": "You can create PDF case reports, ZIP packages, processed JPEG and TIFF images, and optionally include originals. ANSI/NIST export supports specific person and latent-print workflows, including WSQ and JPEG 2000 image payloads. Receiving-system requirements should be checked for your deployment."
+      },
+      {
+        "question": "Does quality assessment identify a person?",
+        "answer": "No. OpenLQM and NFIQ2 support the assessment of fingerprint image quality. They do not identify people or replace a forensic professional’s judgment."
+      },
+      {
+        "question": "How do we get started?",
+        "answer": "Tell us about your organization, current workflow and devices. We’ll arrange a conversation about SPUFO and discuss an appropriate demonstration and next steps."
+      }
+    ]
+  },
+  "cta": {
+    "eyebrow": "YOUR NEXT STEP STARTS HERE",
+    "title": "See what a closer\nlook can do.",
+    "body": "Bring us your workflow. We’ll show you where SPUFO fits.",
+    "button": "Let’s start a conversation",
+    "note": "FOR FORENSIC TEAMS. BUILT BY TWOJO IN SWITZERLAND."
+  },
+  "footer": {
+    "tagline": "A closer look changes everything.",
+    "product": "Explore",
+    "company": "Connect",
+    "platform": "The platform",
+    "workflow": "The workflow",
+    "contactless": "Contactless capture",
+    "about": "About Twojo",
+    "contact": "Get in touch",
+    "privacy": "Privacy",
+    "appPrivacy": "App privacy",
+    "legal": "Legal notice",
+    "rights": "Twojo Software GmbH",
+    "swiss": "SWISS MADE. DETAIL DRIVEN."
+  },
+  "detail": {
+    "back": "Back to the platform",
+    "eyebrow": "THE SPUFO PLATFORM",
+    "next": "Explore the next capability",
+    "capture": {
+      "title": "A clear start.\nA measured capture.",
+      "intro": "From a latent fingerprint to a shoe trace, put a calibrated image and its context at the center of your investigation.",
+      "sections": [
+        {
+          "title": "Start with a reference.",
+          "body": "Supported ArUco-marker rulers provide a known scale. Live resolution feedback helps the operator position the device, while capture checks depend on the trace mode and organizational settings."
+        },
+        {
+          "title": "Keep the scene connected.",
+          "body": "Create a case, capture scene overviews and assign trace images. Record details and notes together, so the image remains connected to where it came from."
+        },
+        {
+          "title": "Build the right field kit.",
+          "body": "SPUFO uses supported iOS devices with mode-specific camera behavior. Ruler choice, lighting and device capability matter. We can help you discuss a suitable setup for your team."
+        }
+      ]
+    },
+    "editing": {
+      "title": "Reveal the detail.\nRetain the original.",
+      "intro": "Prepare a trace for closer examination with focused forensic image tools and a visible record of supported changes.",
+      "sections": [
+        {
+          "title": "Adjust with intention.",
+          "body": "Control brightness, contrast and gamma. Invert, mirror, rotate and crop to prepare the relevant image area for review."
+        },
+        {
+          "title": "Keep source and result.",
+          "body": "Original images are retained alongside prepared versions. Supported edits are recorded in the image history, with change information included in export copies."
+        },
+        {
+          "title": "Make the trace recognizable.",
+          "body": "Place a trace number directly on the image and maintain its connection to the case. Review the prepared image before selecting it for export."
+        }
+      ]
+    },
+    "quality": {
+      "title": "A closer look\nat image quality.",
+      "intro": "Give professional review more context with local fingerprint quality assessment and ridge-clarity visualization.",
+      "sections": [
+        {
+          "title": "Specialist quality tools.",
+          "body": "SPUFO includes OpenLQM for latent-print quality information and NFIQ2 for suitable prepared fingerprint images. These are quality assessments, not identity searches."
+        },
+        {
+          "title": "Look beyond a single score.",
+          "body": "Inspect ridge-clarity maps alongside the image. Use this information to support your own judgment about the capture and preparation."
+        },
+        {
+          "title": "Assess the image you have now.",
+          "body": "Image edits can change quality. Reassess changed images and use the app’s indication of outdated maps to keep the review tied to the current result."
+        }
+      ]
+    },
+    "ruler": {
+      "title": "Small markers.\nMeaningful precision.",
+      "intro": "A supported forensic ruler gives a photograph something essential: a known physical reference.",
+      "sections": [
+        {
+          "title": "Known markers. Known scale.",
+          "body": "ArUco-marker detection measures the ruler in the image and supports resolution calculation and true-to-scale preparation. SPUFO requires supported marker rulers for this workflow."
+        },
+        {
+          "title": "Feedback while you frame.",
+          "body": "Resolution and mode-specific guidance help you position the device before capture. Full-resolution checks then evaluate the captured image."
+        },
+        {
+          "title": "The right target for the trace.",
+          "body": "Fingerprint, palm and shoe-trace modes have different needs. Resolution targets and acceptance checks depend on the mode, device and organizational configuration."
+        }
+      ]
+    },
+    "export": {
+      "title": "The next step.\nAlready considered.",
+      "intro": "Prepare a useful handover with images, context and the formats your next workflow requires.",
+      "sections": [
+        {
+          "title": "A case, brought together.",
+          "body": "Create a PDF case report and ZIP package, or export selected images. Include processed JPEG or TIFF images and optional originals, with image-change history in export metadata."
+        },
+        {
+          "title": "Forensic interchange formats.",
+          "body": "ANSI/NIST exports support selected person-finger and latent finger or palm workflows. Profiles include Standard, Swiss and Interpol, with 500-ppi WSQ or 1000-ppi JPEG 2000 payloads where applicable."
+        },
+        {
+          "title": "Prepared locally. Shared deliberately.",
+          "body": "Export packages are created on your device and handed off through the native sharing workflow. Confirm the receiving system’s profile and format requirements for your deployment."
+        }
+      ]
+    },
+    "field": {
+      "title": "Built around\nreal forensic work.",
+      "intro": "Developed in collaboration with the Zurich Forensic Science Institute, SPUFO brings forensic photography into a focused mobile workflow.",
+      "sections": [
+        {
+          "title": "Close to the people using it.",
+          "body": "The product brings together calibrated capture, original preservation, focused image preparation and organized handover—tools grounded in how forensic professionals work."
+        },
+        {
+          "title": "A considered mobile workflow.",
+          "body": "Keep images connected to cases and scene overviews. Review the trace, prepare a derivative, and select the right images and context for the next step."
+        },
+        {
+          "title": "Discuss your own deployment.",
+          "body": "Device capabilities, organizational settings and receiving systems matter. Start a conversation about your team’s requirements and a demonstration of the workflow."
+        }
+      ]
+    }
+  },
+  "contact": {
+    "eyebrow": "LET’S TAKE A CLOSER LOOK",
+    "title": "Good things start\nwith a conversation.",
+    "body": "Tell us about your team and your workflow. We’ll help you explore what SPUFO could make possible.",
+    "emailLabel": "EMAIL US",
+    "locationLabel": "FIND US",
+    "location": "Rotkreuz, Switzerland",
+    "formTitle": "Let’s meet your next field kit.",
+    "name": "Your name",
+    "email": "Work email",
+    "organization": "Organization",
+    "message": "What would you like to explore?",
+    "namePlaceholder": "Alex Smith",
+    "emailPlaceholder": "alex@organization.ch",
+    "organizationPlaceholder": "Your team or organization",
+    "messagePlaceholder": "Tell us a little about your workflow, devices, or questions…",
+    "submit": "Send your enquiry",
+    "sending": "Sending…",
+    "privacy": "Your details are used to respond to your enquiry.",
+    "privacyLink": "Read our privacy notice",
+    "successTitle": "You’re on our radar.",
+    "successBody": "Your enquiry was received. We’ll be in touch to discuss your workflow.",
+    "again": "Send another enquiry",
+    "error": "Your message could not be sent. Please try again or email contact@spufo.ch.",
+    "back": "Explore SPUFO",
+    "required": "Required fields"
+  },
+  "notFound": {
+    "eyebrow": "404 / NO TRACE HERE",
+    "title": "Let’s get you\nback on track.",
+    "body": "This page could not be found. There’s plenty more to explore.",
+    "button": "Back to SPUFO"
+  }
+}

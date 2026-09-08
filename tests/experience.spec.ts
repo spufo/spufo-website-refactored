@@ -1,0 +1,215 @@
+import { expect, test } from "@playwright/test";
+import AxeBuilder from "@axe-core/playwright";
+
+test("motion responds to inspection and honors reduced-motion preferences", async ({
+  page,
+}, testInfo) => {
+  await page.emulateMedia({ reducedMotion: "no-preference" });
+  await page.goto("/");
+  await expect(page.locator(".hero-line").first()).toBeVisible();
+  if (testInfo.project.name === "desktop") {
+    const bounds = await page.locator(".hero").boundingBox();
+    await page.mouse.move(
+      bounds!.width * 0.73,
+      bounds!.y + bounds!.height * 0.45,
+    );
+    await expect
+      .poll(() =>
+        page
+          .locator(".lens-reticle")
+          .evaluate((element) => Number(getComputedStyle(element).opacity)),
+      )
+      .toBeGreaterThan(0.9);
+  }
+  await page.emulateMedia({ reducedMotion: "reduce" });
+  await expect(page.locator(".hero-lens")).toHaveCount(0);
+  await expect(page.locator(".hero-line > span").first()).toHaveCSS(
+    "transform",
+    "none",
+  );
+  await expect(page.getByRole("heading", { level: 1 })).toBeVisible();
+  await page.screenshot({ path: testInfo.outputPath("hero.png") });
+  await page.locator("#workflow").scrollIntoViewIfNeeded();
+  await page.screenshot({ path: testInfo.outputPath("workflow.png") });
+  await page.goto("/contact");
+  await page.screenshot({ path: testInfo.outputPath("contact.png") });
+});
+
+test("hero fills tall viewports and the page has no horizontal overflow", async ({
+  page,
+}, testInfo) => {
+  await page.goto("/");
+  await expect(page.getByRole("heading", { level: 1 })).toContainText(
+    "Every trace.",
+  );
+  for (const height of [900, 1400]) {
+    await page.setViewportSize({
+      width: testInfo.project.name === "mobile" ? 390 : 1440,
+      height,
+    });
+    const hero = await page.locator(".hero").boundingBox();
+    expect(hero).not.toBeNull();
+    expect(hero!.y + hero!.height).toBeGreaterThanOrEqual(height - 2);
+    expect(
+      await page.evaluate(
+        () => document.documentElement.scrollWidth <= window.innerWidth,
+      ),
+    ).toBe(true);
+  }
+});
+
+test("workflow supports keyboard navigation, direct routes and repeated anchors", async ({
+  page,
+}) => {
+  await page.goto("/#workflow");
+  const firstTab = page.getByRole("tab", { name: "01 Capture" });
+  await firstTab.focus();
+  await firstTab.press("ArrowRight");
+  await expect(page.getByRole("tab", { name: "02 Refine" })).toBeFocused();
+  await expect(page.getByRole("tabpanel")).toContainText("Bring the detail");
+  await page.getByRole("tab", { name: "02 Refine" }).press("End");
+  await expect(page.getByRole("tabpanel")).toContainText("Ready for");
+  await page.getByRole("link", { name: "Explore evidence export" }).click();
+  await expect(page).toHaveURL(/\/spufo\/export$/);
+  await expect(page.getByRole("main")).toBeFocused();
+  await expect(page.getByRole("heading", { level: 1 })).toContainText(
+    "The next step.",
+  );
+  await page.goBack();
+  await expect(page).toHaveURL(/#workflow$/);
+  await page.evaluate(() => window.scrollTo(0, 0));
+  const toggle = page.getByRole("button", { name: "Open navigation" });
+  if (await toggle.isVisible()) await toggle.click();
+  await page
+    .getByRole("navigation")
+    .filter({ visible: true })
+    .getByRole("link", { name: "How it works", exact: true })
+    .click();
+  await expect
+    .poll(() => page.evaluate(() => window.scrollY))
+    .toBeGreaterThan(900);
+});
+
+test("all supported languages stay readable at narrow widths", async ({
+  page,
+}) => {
+  await page.goto("/");
+  for (const language of ["de", "fr", "it", "en"]) {
+    await page.locator(".language-control select").selectOption(language);
+    await expect(page.locator("html")).toHaveAttribute("lang", language);
+    await page.setViewportSize({ width: 360, height: 850 });
+    expect(
+      await page.evaluate(
+        () => document.documentElement.scrollWidth <= window.innerWidth,
+      ),
+    ).toBe(true);
+    await expect(page.locator("h1")).not.toBeEmpty();
+    await page.reload();
+    await expect(page.locator(".language-control select")).toHaveValue(
+      language,
+    );
+  }
+});
+
+test("mobile menu closes with Escape and returns focus", async ({ page }) => {
+  await page.setViewportSize({ width: 390, height: 844 });
+  await page.goto("/");
+  const toggle = page.getByRole("button", { name: "Open navigation" });
+  await toggle.click();
+  await expect(page.locator("#mobile-navigation")).toBeVisible();
+  await page.keyboard.press("Escape");
+  await expect(page.locator("#mobile-navigation")).toHaveCount(0);
+  await expect(toggle).toBeFocused();
+});
+
+test("FAQs and primary pages have no serious accessibility violations", async ({
+  page,
+}) => {
+  for (const path of ["/", "/contact", "/spufo/quality-assessment"]) {
+    await page.goto(path);
+    await expect(page.getByRole("heading", { level: 1 })).toBeVisible();
+    const result = await new AxeBuilder({ page })
+      .withTags(["wcag2a", "wcag2aa", "wcag21aa"])
+      .analyze();
+    expect(result.violations).toEqual([]);
+  }
+  await page.goto("/");
+  await page.getByText("Which devices are supported?", { exact: true }).click();
+  await expect(page.locator("details[open]")).toContainText(
+    "Android implementation and device qualification are in development.",
+  );
+});
+
+test("enquiry failure preserves values and a retry succeeds without sending email", async ({
+  page,
+}) => {
+  let requests = 0;
+  await page.route("https://api.web3forms.com/submit", async (route) => {
+    requests++;
+    await route.fulfill({
+      status: 200,
+      contentType: "application/json",
+      body: JSON.stringify({ success: requests > 1 }),
+    });
+  });
+  await page.goto("/contact");
+  await page.getByLabel("Your name").fill("QA Test");
+  await page.getByLabel("Work email").fill("qa@example.com");
+  await page
+    .getByLabel("What would you like to explore?")
+    .fill("Local intercepted test.");
+  await page.getByRole("button", { name: "Send your enquiry" }).click();
+  await expect(page.getByRole("alert")).toContainText("could not be sent");
+  await expect(page.getByLabel("Your name")).toHaveValue("QA Test");
+  await page.getByRole("button", { name: "Send your enquiry" }).click();
+  await expect(page.getByRole("status")).toContainText(
+    "Your enquiry was received.",
+  );
+  expect(requests).toBe(2);
+});
+
+test("enquiry cannot be edited or submitted twice while pending", async ({
+  page,
+}) => {
+  let complete!: () => void;
+  const pending = new Promise<void>((resolve) => {
+    complete = resolve;
+  });
+  await page.route("https://api.web3forms.com/submit", async (route) => {
+    await pending;
+    await route.fulfill({
+      status: 200,
+      contentType: "application/json",
+      body: '{"success":true}',
+    });
+  });
+  await page.goto("/contact?interest=contactless");
+  await page.getByLabel("Your name").fill("QA Test");
+  await page.getByLabel("Work email").fill("qa@example.com");
+  await page
+    .getByLabel("What would you like to explore?")
+    .fill("Local intercepted test.");
+  await page.getByRole("button", { name: "Send your enquiry" }).click();
+  await expect(page.getByLabel("Your name")).toBeDisabled();
+  await expect(page.getByRole("button", { name: "Sending…" })).toBeDisabled();
+  complete();
+  await expect(page.getByRole("status")).toBeVisible();
+});
+
+test("retained company routes and missing pages navigate correctly", async ({
+  page,
+}) => {
+  await page.goto("/");
+  await page.getByRole("link", { name: "About Twojo", exact: true }).click();
+  await expect(page).toHaveURL(/\/twojo$/);
+  await expect(page.getByRole("main")).toBeFocused();
+  await expect.poll(() => page.evaluate(() => window.scrollY)).toBeLessThan(20);
+  await page.goto("/not-a-page");
+  await expect(page.getByRole("heading", { level: 1 })).toContainText(
+    "back on track",
+  );
+  await page.getByRole("link", { name: "Back to SPUFO" }).click();
+  await expect(page.getByRole("heading", { level: 1 })).toContainText(
+    "Every trace.",
+  );
+});

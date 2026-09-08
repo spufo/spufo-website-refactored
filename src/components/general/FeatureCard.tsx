@@ -1,4 +1,3 @@
-import React from 'react';
 import { LucideIcon } from 'lucide-react';
 import { useTranslation } from 'react-i18next';
 import ScrollLink from './ScrollLink';

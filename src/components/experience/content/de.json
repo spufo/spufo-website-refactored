@@ -1,0 +1,375 @@
+{
+  "nav": {
+    "platform": "Die Plattform",
+    "workflow": "So funktioniert’s",
+    "field": "Für den Einsatz",
+    "contact": "Kontakt aufnehmen",
+    "language": "Sprache",
+    "open": "Navigation öffnen",
+    "close": "Navigation schliessen",
+    "skip": "Zum Inhalt springen",
+    "home": "SPUFO Startseite"
+  },
+  "hero": {
+    "eyebrow": "SCHWEIZER ENTWICKLUNG. FORENSISCHE PRÄZISION.",
+    "line1": "Jede Spur.",
+    "line2": "Ein Stück",
+    "accent": "weiter.",
+    "description": "Kleinste Details bringen Sie weiter. Erfassen, bearbeiten und bereiten Sie forensische Spuren auf. Direkt mit dem Gerät in Ihrer Hand.",
+    "cta": "SPUFO entdecken",
+    "secondary": "Den Ablauf kennenlernen",
+    "annotation1": "DAS KLEINSTE DETAIL.",
+    "annotation2": "DER ENTSCHEIDENDE UNTERSCHIED.",
+    "bottom": "01 — EIN NEUER BLICK AUF SPUREN",
+    "scroll": "Genauer hinsehen",
+    "swiss": "IN DER SCHWEIZ ENTWICKELT"
+  },
+  "partner": {
+    "label": "Entwickelt in Zusammenarbeit mit dem",
+    "name": "Forensischen Institut Zürich",
+    "note1": "Entwickelt für echte Spuren.",
+    "note2": "Und die Menschen, die damit arbeiten."
+  },
+  "platform": {
+    "eyebrow": "01 / IHRE NEUE AUSRÜSTUNG FÜR DEN EINSATZ",
+    "title": "Weniger Ausrüstung.",
+    "accent": "Mehr Möglichkeiten.",
+    "description": "Ein forensischer Arbeitsablauf, der in Ihre Hand passt. Erfassen Sie Spuren mit bekanntem Massstab, bereiten Sie Bilder vor Ort auf und halten Sie jedes Detail mit seinem Fall verbunden.",
+    "link": "Funktionen entdecken",
+    "imageAlt": "SPUFO auf zwei iPhones mit der Aufnahme einer Fingerspur neben einem Massstabslineal",
+    "caption": "GEZIELT FÜR DIE FORENSISCHE FOTOGRAFIE ENTWICKELT",
+    "features": [
+      {
+        "value": "1:1",
+        "title": "Kalibrierte Aufnahme",
+        "description": "Massstabsgetreue Bildaufbereitung mit unterstützten ArUco-Linealen."
+      },
+      {
+        "value": "Lokal",
+        "title": "Fokussiert. Lokal. Bei Ihnen.",
+        "description": "Verarbeiten Sie Fallbilder direkt auf Ihrem Gerät."
+      },
+      {
+        "value": "Ein Ablauf",
+        "title": "Aufnahme bis Übergabe",
+        "description": "Bilder, Falldaten und Exporte an einem Ort."
+      }
+    ]
+  },
+  "workflow": {
+    "eyebrow": "02 / VOM EREIGNISORT ZUM NÄCHSTEN SCHRITT",
+    "title": "Gute Arbeit hat ihren Ablauf.",
+    "description": "Weniger Werkzeugwechsel. Mehr Aufmerksamkeit für die Spuren. Lernen Sie einen Ablauf kennen, der sich an Ihrer Arbeit orientiert.",
+    "tabLabel": "Den forensischen Arbeitsablauf erkunden",
+    "step": "SCHRITT",
+    "imageAlt": "SPUFO im Einsatz: Ein iPhone fotografiert latente Fingerspuren neben einem ArUco-Lineal",
+    "photoCaption": "SPUFO IM EINSATZ / KALIBRIERTE SPURENAUFNAHME",
+    "steps": [
+      {
+        "label": "Erfassen",
+        "title": "Näher heran.\nDen Massstab behalten.",
+        "body": "Fotografieren Sie Finger-, Handflächen- und Schuhspuren mit laufender Rückmeldung zur Auflösung. Unterstützte Markerlineale geben jeder Aufnahme eine messbare Referenz.",
+        "points": [
+          "Live-Anzeige von Lineal und Auflösung",
+          "Hinweise passend zur Spurenart",
+          "Übersichtsaufnahmen neben Spurenbildern"
+        ],
+        "detail": "Spurenerfassung entdecken",
+        "badge": "SPUREN IM ZUSAMMENHANG ERFASSEN"
+      },
+      {
+        "label": "Aufbereiten",
+        "title": "Das Detail\nsichtbar machen.",
+        "body": "Passen Sie Helligkeit, Kontrast und Gamma an. Schneiden, drehen, spiegeln oder invertieren Sie das Bild. Bereiten Sie es auf, während das Original und eine Historie der unterstützten Bearbeitungen erhalten bleiben.",
+        "points": [
+          "Forensische Bildbearbeitung",
+          "Originalbilder bleiben erhalten",
+          "Spurnummerierung und Bearbeitungshistorie"
+        ],
+        "detail": "Bildaufbereitung entdecken",
+        "badge": "ORIGINAL + DOKUMENTIERTE BEARBEITUNGEN"
+      },
+      {
+        "label": "Beurteilen",
+        "title": "Qualität sehen.\nSelbst entscheiden.",
+        "body": "Qualitätskennzahlen und Klarheitskarten der Papillarlinien unterstützen Ihre Beurteilung von Fingerabdruckbildern. OpenLQM und NFIQ2 laufen auf dem Gerät. Die Qualitätsbewertung bleibt von der Identifizierung getrennt.",
+        "points": [
+          "OpenLQM und NFIQ2 auf dem Gerät",
+          "Klarheit der Papillarlinien visualisieren",
+          "Nach Bildänderungen erneut bewerten"
+        ],
+        "detail": "Qualitätsbewertung entdecken",
+        "badge": "FUNDIERTE FACHLICHE BEURTEILUNG"
+      },
+      {
+        "label": "Exportieren",
+        "title": "Bereit für\nden nächsten Blick.",
+        "body": "Übergeben Sie einen geordneten Fall. Erstellen Sie PDF-Berichte und ZIP-Pakete oder bereiten Sie ANSI/NIST-Dateien für den nachfolgenden Arbeitsablauf und dessen Anforderungen vor.",
+        "points": [
+          "Fallberichte und Export ausgewählter Bilder",
+          "JPEG, TIFF und optionale Originale",
+          "Unterstützung für ANSI/NIST, WSQ und JPEG 2000"
+        ],
+        "detail": "Spurenexport entdecken",
+        "badge": "FÜR DIE ÜBERGABE ENTWICKELT"
+      }
+    ]
+  },
+  "capabilities": {
+    "eyebrow": "03 / DETAILS, DIE DEN UNTERSCHIED MACHEN",
+    "title": "Jeder Pixel hat seinen Zweck.",
+    "description": "Spezialisierte Werkzeuge. Ein durchdachter Ablauf.",
+    "link": "Genauer hinsehen",
+    "cards": [
+      {
+        "label": "PRÄZISION",
+        "title": "Ein Massstab für Ihre Arbeit.",
+        "body": "Die ArUco-Markererkennung macht ein unterstütztes forensisches Lineal zur Referenz für die massstabsgetreue Bildaufbereitung.",
+        "detail": "1:1 / KALIBRIERTE BILDER"
+      },
+      {
+        "label": "QUALITÄT",
+        "title": "Mehr als ein scharfes Bild.",
+        "body": "Qualitätswerte für Fingerabdruckbilder und Klarheitskarten der Papillarlinien unterstützen die genaue Beurteilung direkt auf Ihrem Gerät.",
+        "detail": "OpenLQM + NFIQ2"
+      },
+      {
+        "label": "ZUSAMMENHANG",
+        "title": "Jede Spur hat eine Geschichte.",
+        "body": "Halten Sie Falldaten, Übersichtsaufnahmen, Spurnummern und Bildhistorie von Anfang an zusammen.",
+        "detail": "AUFNAHME / KONTEXT / HISTORIE"
+      }
+    ]
+  },
+  "field": {
+    "eyebrow": "04 / FÜR IHREN ARBEITSALLTAG ENTWICKELT",
+    "title": "Im Einsatz.",
+    "accent": "In Ihrem Element.",
+    "description": "Ein Ereignisort wartet nicht auf Ihre Ausrüstung. SPUFO bringt gezielte forensische Werkzeuge auf das Gerät, das Sie dabeihaben. Die lokale Verarbeitung steht dabei im Mittelpunkt.",
+    "points": [
+      {
+        "title": "Ihre Arbeit bleibt bei Ihnen.",
+        "body": "Fälle und Bildverarbeitung bleiben lokal. Geben Sie einen Export weiter, wenn Ihr Arbeitsablauf es vorsieht."
+      },
+      {
+        "title": "Das Original bleibt original.",
+        "body": "Bereiten Sie Bildvarianten auf, während die Quelldateien erhalten und unterstützte Änderungen dokumentiert bleiben."
+      },
+      {
+        "title": "Die Übergabe gehört dazu.",
+        "body": "Fassen Sie Bilder und Falldaten zusammen. Wählen Sie den Export, den Ihr empfangendes System benötigt."
+      }
+    ],
+    "link": "Über Ihren Ablauf sprechen",
+    "imageAlt": "Eine forensische Fachperson fotografiert mit SPUFO Fingerspuren neben einem Markerlineal",
+    "caption": "IN DER SCHWEIZ ENTWICKELT. FÜR DEN EINSATZ GESTALTET."
+  },
+  "contactless": {
+    "eyebrow": "EINE NEUE ART DER ERFASSUNG",
+    "badge": "iOS BETA",
+    "title": "Zehn Finger.\nWeniger Berührung.",
+    "body": "Entdecken Sie die geführte kontaktlose Fingerabdruckerfassung. Fotografieren Sie vier Finger gemeinsam und die Daumen einzeln. Prüfen, korrigieren und ordnen Sie jedes Bild zu, bevor es weitergeht.",
+    "link": "Kontaktlose Erfassung anfragen",
+    "note": "Beta-Funktion. Die Prüfung durch die erfassende Person bleibt Teil des Ablaufs.",
+    "imageAlt": "SPUFO-Oberfläche zur kontaktlosen Erfassung mit vier Fingern im Aufnahmerahmen",
+    "imageCaption": "GEFÜHRTE ERFASSUNG / EINZELNE PRÜFUNG"
+  },
+  "faq": {
+    "eyebrow": "WAS SIE NOCH WISSEN SOLLTEN",
+    "title": "Ein wenig mehr Klarheit.",
+    "items": [
+      {
+        "question": "Für wen ist SPUFO entwickelt?",
+        "answer": "SPUFO richtet sich an forensische Fachpersonen und Polizeiangehörige, die Spuren dokumentieren. Die App verbindet kalibrierte Fotografie, Bildaufbereitung, Fallorganisation und Export in einem gezielten mobilen Arbeitsablauf."
+      },
+      {
+        "question": "Welche Geräte werden unterstützt?",
+        "answer": "iOS ist die derzeit unterstützte Plattform. Die Android-Implementierung und die Gerätequalifizierung sind in Entwicklung. Kontaktieren Sie uns, um geeignete Geräte und Konfigurationen für Ihre Organisation zu besprechen."
+      },
+      {
+        "question": "Benötigt SPUFO eine Cloud-Verbindung?",
+        "answer": "Die Fallspeicherung und die zentrale Bildverarbeitung laufen auf dem Gerät, ohne SPUFO-Cloud-Synchronisierung. Optionale Dienste wie die Adresssuche können eine Verbindung nutzen. Sie entscheiden, wann Sie Spuren über den Export weitergeben."
+      },
+      {
+        "question": "Was kann ich exportieren?",
+        "answer": "Sie können PDF-Fallberichte, ZIP-Pakete sowie aufbereitete JPEG- und TIFF-Bilder erstellen und optional Originale einschliessen. Der ANSI/NIST-Export unterstützt bestimmte Abläufe für Personenabdrücke und latente Spuren, einschliesslich Bilddaten in WSQ und JPEG 2000. Die Anforderungen des empfangenden Systems sollten für Ihren Einsatz geprüft werden."
+      },
+      {
+        "question": "Identifiziert die Qualitätsbewertung eine Person?",
+        "answer": "Nein. OpenLQM und NFIQ2 unterstützen die Beurteilung der Bildqualität von Fingerabdrücken. Sie identifizieren keine Personen und ersetzen nicht das Urteil einer forensischen Fachperson."
+      },
+      {
+        "question": "Wie beginnen wir?",
+        "answer": "Erzählen Sie uns von Ihrer Organisation, Ihrem bisherigen Ablauf und Ihren Geräten. Wir vereinbaren ein Gespräch über SPUFO und besprechen eine passende Vorführung sowie die nächsten Schritte."
+      }
+    ]
+  },
+  "cta": {
+    "eyebrow": "IHR NÄCHSTER SCHRITT BEGINNT HIER",
+    "title": "Entdecken Sie, was\nein genauer Blick bewirkt.",
+    "body": "Zeigen Sie uns Ihren Arbeitsablauf. Wir zeigen Ihnen, wo SPUFO hineinpasst.",
+    "button": "Lassen Sie uns ins Gespräch kommen",
+    "note": "FÜR FORENSISCHE TEAMS. VON TWOJO IN DER SCHWEIZ ENTWICKELT."
+  },
+  "footer": {
+    "tagline": "Ein genauer Blick verändert alles.",
+    "product": "Entdecken",
+    "company": "Kontakt",
+    "platform": "Die Plattform",
+    "workflow": "Der Arbeitsablauf",
+    "contactless": "Kontaktlose Erfassung",
+    "about": "Über Twojo",
+    "contact": "Kontakt aufnehmen",
+    "privacy": "Datenschutz",
+    "appPrivacy": "App-Datenschutz",
+    "legal": "Impressum",
+    "rights": "Twojo Software GmbH",
+    "swiss": "SCHWEIZER ENTWICKLUNG. DAS DETAIL IM FOKUS."
+  },
+  "detail": {
+    "back": "Zurück zur Plattform",
+    "eyebrow": "DIE SPUFO-PLATTFORM",
+    "next": "Die nächste Funktion entdecken",
+    "capture": {
+      "title": "Ein klarer Anfang.\nEine kalibrierte Aufnahme.",
+      "intro": "Von der latenten Fingerspur bis zur Schuhspur: Stellen Sie ein kalibriertes Bild und seinen Kontext ins Zentrum Ihrer Untersuchung.",
+      "sections": [
+        {
+          "title": "Mit einer Referenz beginnen.",
+          "body": "Unterstützte ArUco-Markerlineale liefern einen bekannten Massstab. Die laufende Rückmeldung zur Auflösung hilft bei der Positionierung des Geräts. Die Aufnahmeprüfungen richten sich nach Spurenmodus und Organisationseinstellungen."
+        },
+        {
+          "title": "Den Ereignisort im Zusammenhang sehen.",
+          "body": "Legen Sie einen Fall an, erstellen Sie Übersichtsaufnahmen und ordnen Sie Spurenbilder zu. Erfassen Sie Details und Notizen gemeinsam, damit das Bild mit seiner Herkunft verbunden bleibt."
+        },
+        {
+          "title": "Die passende Ausrüstung zusammenstellen.",
+          "body": "SPUFO nutzt unterstützte iOS-Geräte mit modusspezifischem Kameraverhalten. Linealwahl, Beleuchtung und Gerätefähigkeiten spielen eine Rolle. Gemeinsam können wir eine passende Ausstattung für Ihr Team besprechen."
+        }
+      ]
+    },
+    "editing": {
+      "title": "Details sichtbar machen.\nDas Original bewahren.",
+      "intro": "Bereiten Sie eine Spur mit gezielten forensischen Bildwerkzeugen und einer einsehbaren Historie unterstützter Änderungen für die nähere Untersuchung auf.",
+      "sections": [
+        {
+          "title": "Gezielt anpassen.",
+          "body": "Steuern Sie Helligkeit, Kontrast und Gamma. Invertieren, spiegeln, drehen und beschneiden Sie das Bild, um den relevanten Bereich für die Beurteilung aufzubereiten."
+        },
+        {
+          "title": "Quelle und Ergebnis behalten.",
+          "body": "Originalbilder bleiben neben den aufbereiteten Versionen erhalten. Unterstützte Bearbeitungen werden in der Bildhistorie erfasst; die Änderungsinformationen sind in den Exportkopien enthalten."
+        },
+        {
+          "title": "Die Spur zuordnen können.",
+          "body": "Platzieren Sie eine Spurnummer direkt im Bild und erhalten Sie die Verbindung zum Fall. Prüfen Sie das aufbereitete Bild, bevor Sie es für den Export auswählen."
+        }
+      ]
+    },
+    "quality": {
+      "title": "Ein genauer Blick\nauf die Bildqualität.",
+      "intro": "Ergänzen Sie die fachliche Beurteilung mit lokaler Qualitätsbewertung von Fingerabdruckbildern und einer Visualisierung der Papillarlinienklarheit.",
+      "sections": [
+        {
+          "title": "Spezialisierte Qualitätswerkzeuge.",
+          "body": "SPUFO enthält OpenLQM für Qualitätsinformationen zu latenten Spuren und NFIQ2 für geeignete aufbereitete Fingerabdruckbilder. Diese Werkzeuge beurteilen die Qualität und führen keine Identitätssuche durch."
+        },
+        {
+          "title": "Über den einzelnen Wert hinausblicken.",
+          "body": "Betrachten Sie Klarheitskarten der Papillarlinien neben dem Bild. Nutzen Sie diese Informationen zur Unterstützung Ihres eigenen Urteils über Aufnahme und Aufbereitung."
+        },
+        {
+          "title": "Den aktuellen Bildstand beurteilen.",
+          "body": "Bearbeitungen können die Qualität verändern. Bewerten Sie geänderte Bilder erneut und beachten Sie den Hinweis der App auf veraltete Karten, damit sich die Prüfung auf das aktuelle Ergebnis bezieht."
+        }
+      ]
+    },
+    "ruler": {
+      "title": "Kleine Marker.\nPräzision, die zählt.",
+      "intro": "Ein unterstütztes forensisches Lineal gibt einem Foto eine wesentliche Grundlage: eine bekannte physische Referenz.",
+      "sections": [
+        {
+          "title": "Bekannte Marker. Bekannter Massstab.",
+          "body": "Die ArUco-Markererkennung vermisst das Lineal im Bild und unterstützt die Berechnung der Auflösung sowie die massstabsgetreue Aufbereitung. Für diesen Ablauf benötigt SPUFO unterstützte Markerlineale."
+        },
+        {
+          "title": "Rückmeldung beim Ausrichten.",
+          "body": "Auflösung und modusspezifische Hinweise helfen Ihnen, das Gerät vor der Aufnahme zu positionieren. Anschliessend wird das aufgenommene Bild in voller Auflösung geprüft."
+        },
+        {
+          "title": "Das passende Ziel für die Spur.",
+          "body": "Finger-, Handflächen- und Schuhspurmodi haben unterschiedliche Anforderungen. Auflösungsziele und Annahmeprüfungen hängen von Modus, Gerät und Organisationskonfiguration ab."
+        }
+      ]
+    },
+    "export": {
+      "title": "Der nächste Schritt.\nBereits mitgedacht.",
+      "intro": "Bereiten Sie eine hilfreiche Übergabe vor: mit Bildern, Kontext und den Formaten, die Ihr nächster Arbeitsablauf benötigt.",
+      "sections": [
+        {
+          "title": "Ein Fall, zusammengeführt.",
+          "body": "Erstellen Sie einen PDF-Fallbericht und ein ZIP-Paket oder exportieren Sie ausgewählte Bilder. Nehmen Sie aufbereitete JPEG- oder TIFF-Bilder und optionale Originale auf, mit der Bildänderungshistorie in den Exportmetadaten."
+        },
+        {
+          "title": "Forensische Austauschformate.",
+          "body": "ANSI/NIST-Exporte unterstützen ausgewählte Abläufe für Personenfingerabdrücke sowie latente Finger- oder Handflächenspuren. Die Profile umfassen Standard, Schweiz und Interpol, gegebenenfalls mit WSQ-Bilddaten bei 500 ppi oder JPEG 2000 bei 1000 ppi."
+        },
+        {
+          "title": "Lokal vorbereitet. Bewusst weitergegeben.",
+          "body": "Exportpakete werden auf Ihrem Gerät erstellt und über die native Teilen-Funktion übergeben. Klären Sie die Profil- und Formatanforderungen des empfangenden Systems für Ihren Einsatz."
+        }
+      ]
+    },
+    "field": {
+      "title": "Entwickelt für\ndie forensische Praxis.",
+      "intro": "SPUFO wurde in Zusammenarbeit mit dem Forensischen Institut Zürich entwickelt und verbindet forensische Fotografie mit einem gezielten mobilen Arbeitsablauf.",
+      "sections": [
+        {
+          "title": "Nah an den Menschen im Einsatz.",
+          "body": "Das Produkt verbindet kalibrierte Aufnahme, Originalerhalt, gezielte Bildaufbereitung und geordnete Übergabe. Die Werkzeuge orientieren sich an der Arbeit forensischer Fachpersonen."
+        },
+        {
+          "title": "Ein durchdachter mobiler Ablauf.",
+          "body": "Halten Sie Bilder mit Fällen und Übersichtsaufnahmen verbunden. Prüfen Sie die Spur, bereiten Sie eine Bildvariante auf und wählen Sie die passenden Bilder und Kontextinformationen für den nächsten Schritt."
+        },
+        {
+          "title": "Ihren eigenen Einsatz besprechen.",
+          "body": "Gerätefähigkeiten, Organisationseinstellungen und empfangende Systeme spielen eine Rolle. Sprechen Sie mit uns über die Anforderungen Ihres Teams und eine Vorführung des Arbeitsablaufs."
+        }
+      ]
+    }
+  },
+  "contact": {
+    "eyebrow": "LASSEN SIE UNS GENAUER HINSEHEN",
+    "title": "Gute Dinge beginnen\nmit einem Gespräch.",
+    "body": "Erzählen Sie uns von Ihrem Team und Ihrem Arbeitsablauf. Gemeinsam erkunden wir, was SPUFO ermöglichen könnte.",
+    "emailLabel": "SCHREIBEN SIE UNS",
+    "locationLabel": "HIER FINDEN SIE UNS",
+    "location": "Rotkreuz, Schweiz",
+    "formTitle": "Lernen Sie Ihre nächste Ausrüstung kennen.",
+    "name": "Ihr Name",
+    "email": "Geschäftliche E-Mail",
+    "organization": "Organisation",
+    "message": "Was möchten Sie kennenlernen?",
+    "namePlaceholder": "Alex Muster",
+    "emailPlaceholder": "alex@organisation.ch",
+    "organizationPlaceholder": "Ihr Team oder Ihre Organisation",
+    "messagePlaceholder": "Erzählen Sie uns etwas über Ihren Ablauf, Ihre Geräte oder Ihre Fragen…",
+    "submit": "Anfrage senden",
+    "sending": "Wird gesendet…",
+    "privacy": "Wir verwenden Ihre Angaben, um Ihre Anfrage zu beantworten.",
+    "privacyLink": "Unsere Datenschutzhinweise lesen",
+    "successTitle": "Ihre Anfrage ist angekommen.",
+    "successBody": "Wir haben Ihre Anfrage erhalten und melden uns, um Ihren Arbeitsablauf zu besprechen.",
+    "again": "Eine weitere Anfrage senden",
+    "error": "Ihre Nachricht konnte nicht gesendet werden. Versuchen Sie es erneut oder schreiben Sie an contact@spufo.ch.",
+    "back": "SPUFO entdecken",
+    "required": "Pflichtfelder"
+  },
+  "notFound": {
+    "eyebrow": "404 / HIER FEHLT DIE SPUR",
+    "title": "Zurück auf\ndie richtige Spur.",
+    "body": "Diese Seite wurde nicht gefunden. Es gibt noch viel zu entdecken.",
+    "button": "Zurück zu SPUFO"
+  }
+}

@@ -1,6 +1,6 @@
-import React from 'react';
-import { motion } from 'framer-motion';
-import ScrollLink from '../../general/ScrollLink';
+import React from "react";
+import { motion } from "framer-motion";
+import ScrollLink from "../../general/ScrollLink";
 
 interface ArticleCardProps {
   image: string;
@@ -13,6 +13,27 @@ interface ArticleCardProps {
   delay: number;
 }
 
+function ArticleLink({
+  to,
+  children,
+  className,
+}: React.PropsWithChildren<{ to: string; className?: string }>) {
+  return to.startsWith("/") ? (
+    <ScrollLink to={to} className={className}>
+      {children}
+    </ScrollLink>
+  ) : (
+    <a
+      href={to}
+      className={className}
+      target="_blank"
+      rel="noopener noreferrer"
+    >
+      {children}
+    </a>
+  );
+}
+
 const ArticleCard: React.FC<ArticleCardProps> = ({
   image,
   tag,
@@ -23,16 +44,6 @@ const ArticleCard: React.FC<ArticleCardProps> = ({
   credit,
   delay,
 }) => {
-  const isExternalLink = !link.startsWith('/');
-  const LinkComponent = isExternalLink ? 'a' as any : ScrollLink;
-  const linkProps = isExternalLink ? {
-    href: link,
-    target: "_blank",
-    rel: "noopener noreferrer"
-  } : {
-    to: link
-  };
-
   return (
     <motion.div
       initial={{ opacity: 0, y: 20 }}
@@ -42,36 +53,33 @@ const ArticleCard: React.FC<ArticleCardProps> = ({
     >
       <div className="rounded-3xl shadow-lg p-8 h-full bg-[#18181b] transform hover:scale-105 transition duration-300 flex flex-col">
         <div className="flex-grow">
-          <LinkComponent {...linkProps}>
-            <img 
+          <ArticleLink to={link}>
+            <img
               src={image}
-              alt={title} 
+              alt={title}
               className="w-full h-48 object-cover rounded-2xl"
             />
-          </LinkComponent>
-            {credit && (
-              <p className="text-gray-400 text-sm mt-1 text-center">
-                {credit}
-              </p>
-            )}
+          </ArticleLink>
+          {credit && (
+            <p className="text-gray-400 text-sm mt-1 text-center">{credit}</p>
+          )}
           <br></br>
           <div className="text-[--blue-color] font-medium mb-2">{tag}</div>
-          <LinkComponent {...linkProps}>
-            <h3 className="text-2xl font-bold text-white mb-4">
-              {title}
-            </h3>
-          </LinkComponent>
-          <p className="text-gray-400 leading-relaxed">
-            {content}
-          </p>
+          <ArticleLink to={link}>
+            <h3 className="text-2xl font-bold text-white mb-4">{title}</h3>
+          </ArticleLink>
+          <p className="text-gray-400 leading-relaxed">{content}</p>
         </div>
-        <LinkComponent 
-          {...linkProps}
+        <ArticleLink
+          to={link}
+
           className="inline-flex items-center group text-[--blue-color] hover:text-[--blue-selected-color] transition-colors duration-300 mt-6"
         >
           {linkText}
-          <span className="ml-2 transform group-hover:translate-x-1 transition duration-300">→</span>
-        </LinkComponent>
+          <span className="ml-2 transform group-hover:translate-x-1 transition duration-300">
+            →
+          </span>
+        </ArticleLink>
       </div>
     </motion.div>
   );
