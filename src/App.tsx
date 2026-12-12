@@ -1,76 +1,80 @@
-import { BrowserRouter as Router, Route, Routes, useLocation } from 'react-router-dom';
-import Navbar from './components/general/Navbar';
-import Contact from './components/general/Contact';
-import Footer from './components/general/Footer';
-import Impressum from './components/general/Impressum';
-import Privacy from './components/general/Privacy';
-import Spufo from './components/spufo/Spufo';
-import Twojo from './components/twojo/Twojo';
-import TwojoAbout from './components/twojo/TwojoAbout';
-import Blog from './components/twojo/Blog';
-import EvidenceCollection from './components/spufo/EvidenceCollection';
-import ForensicSuccess from './components/spufo/ForensicSuccess';
-import RulerRecognition from './components/spufo/RulerRecognition';
-import { usePageMeta } from './hooks/usePageMeta';
-import MobileDevelopment from './components/twojo/mobile/MobileDevelopment';
-import BusinessApplication from './components/twojo/applications/BusinessApplication';
-import Games from './components/twojo/games/Games';
-import ImageEditing from './components/spufo/ImageEditing';
-import AppPrivacy from './components/spufo/AppPrivacy';
+import {
+  createBrowserRouter,
+  matchPath,
+  Outlet,
+  RouterProvider,
+  useLocation,
+} from "react-router-dom";
+import { RotateCw } from "lucide-react";
+import { useExperienceCopy } from "./components/experience/content";
+import { siteLinks } from "./siteLinks";
+import SpufoExperience from "./components/experience/SpufoExperience";
+import RouteLifecycle from "./RouteLifecycle";
+import { twojoPages } from "./components/twojo/routes";
 
-function App() {
-  const location = useLocation();
+// The company domain also serves the studio at its root. Product domains
+// and local previews open SPUFO. Both brands always have explicit paths.
+const companyHost = ["twojo.ch", "www.twojo.ch"].includes(
+  window.location.hostname,
+);
+const companyRoutes = companyHost
+  ? [...twojoPages, { key: "studio" as const, path: "/" }]
+  : twojoPages;
 
-  // Check if the current path starts with "/spufo" to set twojo to false
-  const isSpufoPath = location.pathname === '/spufo' || location.pathname.startsWith('/spufo/');
-  // Use the custom hook to handle page meta
-  usePageMeta(isSpufoPath, location.pathname);
-
-  // Keep the full path for spufo routes, remove leading slash for others
-  const activePath = isSpufoPath ? location.pathname : location.pathname.replace('/', '');
-
+function RouteError() {
+  const { pathname } = useLocation();
+  const { pageError } = useExperienceCopy();
+  const theme = companyRoutes.some(({ path }) => matchPath(path, pathname))
+    ? "twojo"
+    : "spufo";
+  const site = siteLinks[theme];
   return (
-    <div className={`${isSpufoPath ? 'spufo' : 'twojo'} flex flex-col min-h-screen bg-white text-[#1E1E2E]`}>
-      <Navbar activePath={activePath} twojo={!isSpufoPath} />
-      <main className="flex-grow">
-        <Routes>
-          <Route path="/" element={<Twojo />} />
-          <Route path="/spufo/" element={<Spufo />} />
-          <Route path="/spufo/evidence-collection/" element={<EvidenceCollection />} />
-          <Route path="/spufo/forensic-success/" element={<ForensicSuccess />} />
-          <Route path="/spufo/image-editing/" element={<ImageEditing />} />
-          <Route path="/spufo/ruler-recognition/" element={<RulerRecognition />} />
-          <Route path="/spufo/datenschutz_app/" element={<AppPrivacy />} />
-          <Route path="/twojo/" element={<Twojo />} />
-          <Route path="/about/" element={<TwojoAbout />} />
-          <Route path="/mobile/" element={<MobileDevelopment />} />
-          <Route path="/application/" element={<BusinessApplication />} />
-          <Route path="/interactive/" element={<Games />} />
-          <Route path="/blog/" element={<Blog />} />
-          <Route path="/impressum/" element={<Impressum />} />
-          <Route path="/privacy/" element={<Privacy />} />
-          <Route path="/datenschutz/" element={<Privacy />} />
-          <Route
-            path="/contact/"
-            element={
-              <div className="pt-12">
-                <Contact twojo={true} />
-              </div>
-            }
-          />
-        </Routes>
-      </main>
-      <Footer twojo={!isSpufoPath} />
-    </div>
+    <main className={`experience ${theme}`}>
+      <div className="page-message section-wrap">
+        <a className="eyebrow section-label" href={site.home}>
+          {site.name}
+        </a>
+        <h1>{pageError.title}</h1>
+        <button
+          type="button"
+          className="button button-accent"
+          onClick={() => window.location.reload()}
+        >
+          {pageError.reload}
+          <RotateCw size={18} aria-hidden="true" />
+        </button>
+      </div>
+    </main>
   );
 }
 
-function AppWrapper() {
-  return (
-    <Router>
-      <App />
-    </Router>
-  );
-}
+const router = createBrowserRouter([
+  {
+    errorElement: <RouteError />,
+    element: (
+      <RouteLifecycle>
+        <Outlet />
+      </RouteLifecycle>
+    ),
+    hydrateFallbackElement: (
+      <div className="experience twojo route-loading" role="status">
+        <span>Twojo…</span>
+      </div>
+    ),
+    children: [
+      ...companyRoutes.map(({ key, path }) => ({
+        path,
+        lazy: async () => {
+          const { default: TwojoSite } =
+            await import("./components/twojo/TwojoSite");
+          return { element: <TwojoSite page={key} /> };
+        },
+      })),
+      { path: "*", element: <SpufoExperience /> },
+    ],
+  },
+]);
 
-export default AppWrapper;
+export default function App() {
+  return <RouterProvider router={router} />;
+}

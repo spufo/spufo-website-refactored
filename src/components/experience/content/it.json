@@ -1,0 +1,193 @@
+{
+  "nav": {
+    "overview": "Panoramica",
+    "field": "Funzionalità",
+    "security": "Sicurezza",
+    "integrations": "Integrazioni",
+    "partnership": "Collaborazione",
+    "faq": "FAQ",
+    "contact": "Contattaci",
+    "label": "Navigazione principale",
+    "language": "Lingua",
+    "open": "Apri la navigazione",
+    "close": "Chiudi la navigazione",
+    "skip": "Vai al contenuto",
+    "home": "Pagina iniziale di SPUFO"
+  },
+  "hero": {
+    "eyebrow": "Rilievi sul campo",
+    "line1": "Ogni traccia",
+    "line2": "conta",
+    "description": "Con SPUFO fotografi impronte digitali, palmari e di calzature e controlli gli scatti sullo smartphone prima di lasciare la scena.",
+    "cta": "Richiedi una demo",
+    "secondary": "Scopri SPUFO"
+  },
+  "gallery": {
+    "label": "Galleria delle tracce",
+    "previous": "Traccia precedente",
+    "next": "Traccia successiva",
+    "fingerprint": "Impronta digitale",
+    "footprint": "Impronta di scarpa",
+    "palm": "Impronta palmare",
+    "inspect": {
+      "center": "Ingrandisci il centro",
+      "upper": "Ingrandisci la parte superiore",
+      "lower": "Ingrandisci la parte inferiore"
+    }
+  },
+  "partner": {
+    "label": "Sviluppata in collaborazione con",
+    "name": "l’Istituto forense di Zurigo"
+  },
+  "equipment": {
+    "label": "Cosa sostituisce SPUFO",
+    "title": "Meno attrezzatura da portare",
+    "body": "Per molti rilievi fotografici, lo smartphone di servizio può sostituire la fotocamera, il flash esterno e il treppiede. Verifica gli scatti sul posto e crea il rapporto fotografico in SPUFO senza dover prima trasferire le foto sul computer."
+  },
+  "field": {
+    "title": "Una scena. Tre tracce",
+    "scene": "Caso di esempio",
+    "fingerprint": {
+      "title": "Verifica la qualità dell’impronta",
+      "body": "Il punteggio di qualità ti aiuta a decidere sul posto se scattare una seconda foto dell’impronta digitale.",
+      "quality": "Qualità della foto",
+      "location": "Sul lato interno del vetro, vicino alla maniglia"
+    },
+    "footprint": {
+      "title": "Rileva l’impronta della scarpa in scala",
+      "body": "Il primo piano mostra le dimensioni e il disegno della suola. La foto d’insieme documenta il punto in cui hai trovato la traccia.",
+      "location": "Sul pavimento, appena oltre la porta"
+    },
+    "palm": {
+      "title": "Conserva la foto originale",
+      "body": "Metti in risalto le linee più deboli dell’impronta palmare. Chi esamina la traccia può confrontare il risultato con la foto originale.",
+      "location": "Sulla scrivania, accanto ai documenti"
+    }
+  },
+  "comparison": {
+    "title": "Metti in risalto le creste",
+    "before": "Prima",
+    "after": "Dopo",
+    "hint": "Trascina per confrontare",
+    "description": "SPUFO offre numerosi strumenti per elaborare le immagini. In questo esempio, l’inversione dei toni e l’aumento del contrasto mettono in risalto le creste.",
+    "label": "Immagine di esempio"
+  },
+  "security": {
+    "title": "Proteggi i dati sul dispositivo",
+    "offline": {
+      "title": "Lavora interamente offline",
+      "body": "Anche senza rete puoi aprire un caso, fotografare le tracce, elaborare le immagini e preparare un rapporto."
+    },
+    "local": {
+      "title": "Conserva i dati sul dispositivo",
+      "body": "SPUFO salva le foto, gli appunti e gli altri dati del caso sul dispositivo. Non serve un server centrale."
+    },
+    "access": {
+      "title": "Proteggi l’accesso all’app",
+      "body": "A seconda delle impostazioni del dispositivo, puoi sbloccare SPUFO con il riconoscimento facciale, l’impronta digitale o il codice di sblocco."
+    }
+  },
+  "handover": {
+    "title": "Dalla scena al fascicolo",
+    "organize": {
+      "title": "Organizza le foto per caso",
+      "body": "Raggruppa le foto d’insieme, i primi piani e gli appunti per caso. Puoi esportare singole tracce o l’intero fascicolo."
+    },
+    "export": {
+      "title": "File NIST e rapporti PDF",
+      "body": "Esporta le impronte digitali e palmari come file .nist. Il rapporto PDF mostra le foto che hai scelto e le modifiche apportate a ciascuna."
+    },
+    "connect": {
+      "title": "Collega SPUFO ai tuoi sistemi",
+      "body": "Sviluppiamo interfacce per i sistemi di gestione dei casi e della polizia scientifica. Con il tuo reparto informatico definiamo quali dati inviare a ciascun sistema."
+    },
+    "link": "Parliamo dell’integrazione"
+  },
+  "partnership": {
+    "title": "In collaborazione con l’Istituto forense di Zurigo",
+    "link": "Il team di Twojo"
+  },
+  "faq": {
+    "title": "Domande frequenti",
+    "items": [
+      {
+        "question": "A chi si rivolge SPUFO?",
+        "answer": "SPUFO è pensata per le pattuglie di polizia e gli specialisti della polizia scientifica che rilevano le tracce sul posto e le preparano per l’analisi."
+      },
+      {
+        "question": "Quali dispositivi sono supportati?",
+        "answer": "SPUFO è disponibile per iOS. La versione per Android è in fase di sviluppo."
+      },
+      {
+        "question": "Dove salva SPUFO i dati dei casi?",
+        "answer": "SPUFO salva i dati dei casi sul dispositivo senza sincronizzarli automaticamente con il cloud. La ricerca facoltativa degli indirizzi usa Google Maps. Puoi anche inserire gli indirizzi a mano senza connessione.",
+        "privacy": true
+      },
+      {
+        "question": "Come trasferiamo le tracce ai nostri sistemi?",
+        "answer": "Puoi esportare le impronte digitali e palmari in formato NIST. Per il trasferimento diretto sviluppiamo un’interfaccia insieme al tuo reparto informatico."
+      }
+    ]
+  },
+  "cta": {
+    "label": "Demo per il tuo team",
+    "title": "Scopri SPUFO sul campo",
+    "body": "Con un caso pratico mostriamo al tuo team come fotografare un’impronta digitale, verificarne la qualità e trasmetterla alla polizia scientifica."
+  },
+  "footer": {
+    "swiss": "Sviluppata in Svizzera",
+    "top": "Torna in alto",
+    "product": "Esplora",
+    "company": "Contatti",
+    "about": "Chi è Twojo",
+    "contact": "Contattaci",
+    "privacy": "Privacy",
+    "appPrivacy": "Privacy dell’app",
+    "legal": "Note legali",
+    "rights": "Twojo Software GmbH"
+  },
+  "contact": {
+    "title": "Contattaci",
+    "body": "Hai una domanda su SPUFO o vuoi organizzare una demo per il tuo team? Scrivici.",
+    "emailLabel": "Email",
+    "locationLabel": "Sede",
+    "location": "Rotkreuz, Svizzera",
+    "formTitle": "I tuoi dati",
+    "name": "Il tuo nome",
+    "email": "Email di lavoro",
+    "organization": "Organizzazione",
+    "message": "Il tuo messaggio",
+    "namePlaceholder": "Alex Rossi",
+    "emailPlaceholder": "alex@organizzazione.ch",
+    "organizationPlaceholder": "Nome dell’organizzazione",
+    "messagePlaceholder": "Non inserire dati sui casi o informazioni personali su terzi.",
+    "submit": "Invia la richiesta",
+    "sending": "Invio in corso…",
+    "privacy": "I tuoi dati vengono usati per rispondere alla tua richiesta.",
+    "privacyLink": "Leggi l’informativa sulla privacy",
+    "successTitle": "Grazie.",
+    "successBody": "Abbiamo ricevuto la tua richiesta e ti contatteremo presto.",
+    "again": "Invia un’altra richiesta",
+    "error": "Non è stato possibile inviare il messaggio. Riprova oppure scrivi a contact@spufo.ch.",
+    "back": "Torna a SPUFO",
+    "required": "Campi obbligatori",
+    "integrationBody": "Quali sistemi usi oggi? Ti contatteremo per discutere come collegarli a SPUFO.",
+    "demoTitle": "Richiedi una demo",
+    "demoBody": "Cosa vorrebbe vedere il tuo team? Prepareremo una demo su misura e ti proporremo una data."
+  },
+  "testimonial": {
+    "author": "Dominik Hänni",
+    "role": "Responsabile IT presso l’Istituto Forense di Zurigo",
+    "quote": "«L’app garantisce una maggiore efficienza e, soprattutto, più tracce presentate.»"
+  },
+  "pageError": {
+    "title": "Impossibile caricare la pagina.",
+    "reload": "Ricarica la pagina"
+  },
+  "notFound": {
+    "eyebrow": "Errore 404",
+    "title": "Pagina non trovata.",
+    "body": "La pagina richiesta non è disponibile a questo indirizzo.",
+    "button": "Torna a SPUFO"
+  }
+}

@@ -1,48 +1,39 @@
-import { useEffect } from 'react';
-import { useTranslation } from 'react-i18next';
-import spufoLogo from '/assets/images/Curved_FinalSpufoLogo.svg';
-import twojoLogo from '/assets/images/twojo_logo_black.png';
+import { useEffect } from "react";
 
-export const usePageMeta = (isSpufoPath: boolean, pathname: string) => {
-  const { t } = useTranslation();
+interface PageMeta {
+  title: string;
+  description: string;
+  icon: string;
+  image: string;
+  color: string;
+}
 
+export function usePageMeta({
+  title,
+  description,
+  icon,
+  image,
+  color,
+}: PageMeta) {
   useEffect(() => {
-    let title = isSpufoPath ? 'SPUFO' : 'Twojo';
-
-    // Add subpage to title for non-root paths
-    if (!isSpufoPath && pathname !== '/') {
-      const pageTitles: { [key: string]: string } = {
-        '/about': t('about'),
-        '/blog': 'Blog',
-        '/contact': t('contact'),
-        '/impressum': t('impressum.publisher'),
-        '/privacy': t('footerPrivacyStatement'),
-        '/datenschutz': t('footerPrivacyStatement')
-      };
-
-      const subpage = pageTitles[pathname];
-      if (subpage) {
-        title = `Twojo - ${subpage}`;
-      }
-    }
-
-    // Update title
     document.title = title;
-
-    // Update favicon
-    const favicon = document.querySelector<HTMLLinkElement>('link[rel="icon"]');
-    if (!favicon) {
-      const newFavicon = document.createElement('link');
-      newFavicon.rel = 'icon';
-      newFavicon.href = isSpufoPath ? spufoLogo : twojoLogo;
-      document.head.appendChild(newFavicon);
-    } else {
-      favicon.href = isSpufoPath ? spufoLogo : twojoLogo;
-    }
-
-    // Cleanup function
-    return () => {
-      document.title = 'Twojo'; // Default title
+    const tags: Record<string, string> = {
+      title,
+      description,
+      "theme-color": color,
+      "og:title": title,
+      "og:description": description,
+      "og:image": new URL(image, document.baseURI).href,
+      "twitter:title": title,
+      "twitter:description": description,
+      "twitter:image": new URL(image, document.baseURI).href,
     };
-  }, [isSpufoPath, pathname, t]);
-};
+    for (const [key, value] of Object.entries(tags)) {
+      const kind = key.includes(":") ? "property" : "name";
+      document
+        .querySelector(`meta[${kind}="${key}"]`)
+        ?.setAttribute("content", value);
+    }
+    document.querySelector('link[rel="icon"]')?.setAttribute("href", icon);
+  }, [title, description, icon, image, color]);
+}

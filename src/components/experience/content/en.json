@@ -1,0 +1,193 @@
+{
+  "nav": {
+    "overview": "Overview",
+    "field": "Features",
+    "security": "Security",
+    "integrations": "Integrations",
+    "partnership": "Partnership",
+    "faq": "FAQ",
+    "contact": "Get in touch",
+    "label": "Main navigation",
+    "language": "Language",
+    "open": "Open navigation",
+    "close": "Close navigation",
+    "skip": "Skip to content",
+    "home": "SPUFO home"
+  },
+  "hero": {
+    "eyebrow": "Crime scene photography",
+    "line1": "Every trace",
+    "line2": "matters",
+    "description": "Capture fingerprints, shoeprints and palm prints with SPUFO. Review each photo on your phone before you leave the scene.",
+    "cta": "Request a demo",
+    "secondary": "Explore SPUFO"
+  },
+  "gallery": {
+    "label": "Trace gallery",
+    "previous": "Previous trace",
+    "next": "Next trace",
+    "fingerprint": "Fingerprint",
+    "footprint": "Shoeprint",
+    "palm": "Palm print",
+    "inspect": {
+      "center": "Enlarge the center",
+      "upper": "Enlarge the upper area",
+      "lower": "Enlarge the lower area"
+    }
+  },
+  "partner": {
+    "label": "Developed in collaboration with",
+    "name": "Zurich Forensic Science Institute"
+  },
+  "equipment": {
+    "label": "What SPUFO replaces",
+    "title": "Less equipment to carry",
+    "body": "For many crime scene photos, your work phone can take the place of a separate camera, flash and tripod. Review the images on site and create a photo report in SPUFO without first transferring the files to a computer."
+  },
+  "field": {
+    "title": "One scene. Three traces",
+    "scene": "Example case",
+    "fingerprint": {
+      "title": "Check fingerprint quality",
+      "body": "A quality score helps you decide whether to photograph the fingerprint again while you’re still at the scene.",
+      "quality": "Quality score",
+      "location": "Inside the window, beside the latch"
+    },
+    "footprint": {
+      "title": "Record a shoeprint to scale",
+      "body": "The close-up records the size and pattern of the tread. A wider shot shows exactly where you found the print.",
+      "location": "On the floor, just inside the door"
+    },
+    "palm": {
+      "title": "Keep the original photo",
+      "body": "Bring out faint ridges in a palm print. The examiner can compare your edits with the original photograph.",
+      "location": "On the desk, beside the papers"
+    }
+  },
+  "comparison": {
+    "title": "Bring out the ridge detail",
+    "before": "Before",
+    "after": "After",
+    "hint": "Drag to compare",
+    "description": "SPUFO offers a wide range of image editing tools. This example combines tone inversion and increased contrast to make the ridges easier to follow.",
+    "label": "Example image"
+  },
+  "security": {
+    "title": "Protect case data on your device",
+    "offline": {
+      "title": "Work entirely offline",
+      "body": "Open a case, photograph prints, edit images and prepare a report, even when you have no signal."
+    },
+    "local": {
+      "title": "Keep case files on your device",
+      "body": "SPUFO stores photos, notes and other case data on your device. No central server is required."
+    },
+    "access": {
+      "title": "Protect access to SPUFO",
+      "body": "Depending on your device settings, you can unlock the app with facial recognition, a fingerprint or your device passcode."
+    }
+  },
+  "handover": {
+    "title": "From scene to case file",
+    "organize": {
+      "title": "Organize photos by case",
+      "body": "Group scene photos, close-ups and notes by case. Select individual prints for export or export the entire case."
+    },
+    "export": {
+      "title": "NIST files and PDF reports",
+      "body": "Export fingerprints and palm prints as .nist files. A PDF report shows the photos you select and their recorded edits."
+    },
+    "connect": {
+      "title": "Connect to your police systems",
+      "body": "We build custom integrations for police case management and forensic systems. Together with your IT team, we decide which records go where."
+    },
+    "link": "Discuss an integration"
+  },
+  "partnership": {
+    "title": "Developed with the Zurich Forensic Science Institute",
+    "link": "Meet the team at Twojo"
+  },
+  "faq": {
+    "title": "Common questions",
+    "items": [
+      {
+        "question": "Who is SPUFO for?",
+        "answer": "Patrol officers and forensic specialists use SPUFO to document prints at the scene and prepare them for examination."
+      },
+      {
+        "question": "Which devices are supported?",
+        "answer": "SPUFO is available for iOS. Android support is in development."
+      },
+      {
+        "question": "Where does SPUFO store case data?",
+        "answer": "SPUFO stores case data on your device without automatic cloud sync. The optional address search uses Google Maps. You can also enter addresses manually offline.",
+        "privacy": true
+      },
+      {
+        "question": "How do we transfer prints to our systems?",
+        "answer": "You can export fingerprints and palm prints as NIST files. For a direct connection, we work with your IT team to build an integration for your systems."
+      }
+    ]
+  },
+  "cta": {
+    "label": "Team demo",
+    "title": "See SPUFO in action",
+    "body": "We’ll walk your team through a sample case, from photographing a fingerprint and checking its quality to handing it over for examination."
+  },
+  "footer": {
+    "swiss": "Made in Switzerland",
+    "top": "Back to top",
+    "product": "Explore",
+    "company": "Connect",
+    "about": "About Twojo",
+    "contact": "Get in touch",
+    "privacy": "Privacy",
+    "appPrivacy": "App privacy",
+    "legal": "Legal notice",
+    "rights": "Twojo Software GmbH"
+  },
+  "contact": {
+    "title": "Get in touch",
+    "body": "Ask us about SPUFO or book a demo for your team.",
+    "emailLabel": "Email",
+    "locationLabel": "Office",
+    "location": "Rotkreuz, Switzerland",
+    "formTitle": "Your details",
+    "name": "Your name",
+    "email": "Work email",
+    "organization": "Organization",
+    "message": "Your message",
+    "namePlaceholder": "Alex Smith",
+    "emailPlaceholder": "alex@organization.ch",
+    "organizationPlaceholder": "Organization name",
+    "messagePlaceholder": "Please leave out case details and personal data about others.",
+    "submit": "Send your enquiry",
+    "sending": "Sending…",
+    "privacy": "Your details are used to respond to your enquiry.",
+    "privacyLink": "Read our privacy notice",
+    "successTitle": "Thank you.",
+    "successBody": "Your enquiry was received. We’ll be in touch soon.",
+    "again": "Send another enquiry",
+    "error": "Your message could not be sent. Please try again or email contact@spufo.ch.",
+    "back": "Back to SPUFO",
+    "required": "Required fields",
+    "integrationBody": "Which systems do you use today? We’ll get in touch to discuss how to connect them to SPUFO.",
+    "demoTitle": "Request a demo",
+    "demoBody": "Tell us what your team would like to see. We’ll tailor the demo to your needs and suggest a time to meet."
+  },
+  "testimonial": {
+    "author": "Dominik Hänni",
+    "role": "Head of IT at the Zurich Forensic Science Institute",
+    "quote": "“The app ensures significantly more efficiency and, above all, more traces submitted.”"
+  },
+  "pageError": {
+    "title": "This page couldn’t be loaded.",
+    "reload": "Reload page"
+  },
+  "notFound": {
+    "eyebrow": "Error 404",
+    "title": "Page not found.",
+    "body": "The page you’re looking for isn’t available at this address.",
+    "button": "Back to SPUFO"
+  }
+}

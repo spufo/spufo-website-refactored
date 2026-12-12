@@ -1,0 +1,114 @@
+{
+  "nav": {
+    "studio": "Studio",
+    "services": "Leistungen",
+    "team": "Team",
+    "blog": "Blog"
+  },
+  "hero": {
+    "line1": "Schweizer",
+    "line2": "Software",
+    "place": "Rotkreuz, Schweiz",
+    "description": "Wir entwickeln mobile Apps, Unternehmenssoftware und interaktive Anwendungen für Firmen und öffentliche Institutionen.",
+    "cta": "Projekt anfragen",
+    "more": "Leistungen",
+    "partner": "In Zusammenarbeit mit dem"
+  },
+  "servicesTitle": "Was wir entwickeln",
+  "work": "Unser Produkt",
+  "productCta": "SPUFO entdecken",
+  "details": "Schwerpunkte",
+  "back": "Alle Leistungen",
+  "mobile": {
+    "title": "Mobile Apps",
+    "summary": "Apps für iOS und Android, vom Prototyp bis zum täglichen Einsatz.",
+    "description": "Wir entwickeln Apps für iOS und Android, von der Buchungs-App für Ihre Kundschaft bis zur Auftragsverwaltung für Ihr Team. Kamerafunktionen und Bildverarbeitung gehören zu unseren Spezialgebieten.",
+    "features": [
+      {
+        "title": "iOS und Android",
+        "body": "Wir begleiten Sie auf beiden Plattformen vom ersten Prototyp bis zur Veröffentlichung."
+      },
+      {
+        "title": "Kamera und Bildverarbeitung",
+        "body": "Wir passen die Kamera an Ihre Anwendung an und verarbeiten die Bilder direkt auf dem Smartphone."
+      },
+      {
+        "title": "Bedienung",
+        "body": "Wir testen die Bedienung mit den Menschen, die Ihre App später nutzen."
+      }
+    ]
+  },
+  "application": {
+    "title": "Software für Unternehmen",
+    "summary": "Webanwendungen, die Daten zusammenführen und Routinearbeit erleichtern.",
+    "description": "Wir entwickeln Software für die täglichen Abläufe in Ihrem Betrieb. So lässt sich ein Auftrag von der Anfrage bis zur Freigabe in einer Anwendung bearbeiten.",
+    "features": [
+      {
+        "title": "Datenverwaltung",
+        "body": "Ihr Team kann Daten an einem Ort suchen, bearbeiten und auswerten."
+      },
+      {
+        "title": "Automatisierung",
+        "body": "Wir automatisieren wiederkehrende Aufgaben wie das Verteilen von Anfragen oder das Erstellen von Berichten."
+      },
+      {
+        "title": "Betrieb",
+        "body": "Wir richten Ihre Webanwendung ein und betreuen sie auch nach dem Start."
+      }
+    ]
+  },
+  "interactive": {
+    "title": "Interaktive Erlebnisse",
+    "summary": "Spiele und Wettbewerbe für Messen, Veranstaltungen und Kampagnen.",
+    "description": "Am Messestand bleiben nur wenige Sekunden, um Interesse zu wecken. Wir entwickeln Spiele, bei denen Besucherinnen und Besucher sofort mitmachen können.",
+    "features": [
+      {
+        "title": "Spielidee",
+        "body": "Wir machen aus Ihrem Produkt oder Ihrer Idee eine spielerische Aufgabe mit einem klaren Ziel."
+      },
+      {
+        "title": "Live-Wettbewerbe",
+        "body": "Kurze Runden und Ranglisten laden zum Weiterspielen ein."
+      },
+      {
+        "title": "Gestaltung",
+        "body": "Figuren, Spielwelt und Bedienung stimmen wir auf Ihren Markenauftritt ab."
+      }
+    ]
+  },
+  "team": {
+    "title": "Das Team",
+    "description": "Wir haben uns während der Lehre an der BBBaden kennengelernt. Heute verbinden wir bei Twojo in Rotkreuz unsere Erfahrung in der Softwareentwicklung und der Cybersicherheit.",
+    "teamAlt": "Die drei Teammitglieder von Twojo Software",
+    "engineer": "Softwareentwickler",
+    "security": "Spezialist für Cybersicherheit",
+    "members": "Wer hinter Twojo steht",
+    "contact": "Kontakt aufnehmen"
+  },
+  "blog": {
+    "title": "Blog",
+    "description": "Medienberichte über Twojo und SPUFO.",
+    "watch": "Beitrag auf SRF ansehen",
+    "read": "Artikel lesen",
+    "featured": {
+      "title": "«Die Idee» – Digitale Spurensicherung",
+      "body": "Das SRF-Magazin «10 vor 10» stellt das Team hinter SPUFO vor und zeigt, wie die Kantonspolizei Zürich mit der App Fingerabdrücke fotografiert."
+    },
+    "news": {
+      "title": "Drei Studenten entwickeln eine App für die Spurensicherung",
+      "body": "20 Minuten berichtet, wie aus einer Idee von drei Schweizer Studenten die Tatort-App SPUFO wurde."
+    },
+    "campus": {
+      "title": "Neue Tatort-App sichert Fingerabdrücke für die Polizei",
+      "body": "Die Hochschule Luzern gibt Einblick in die Zusammenarbeit mit dem Forensischen Institut Zürich."
+    }
+  },
+  "project": {
+    "title": "Projekt anfragen",
+    "body": "Was möchten Sie entwickeln und wer wird es nutzen? Unser Team in Rotkreuz meldet sich bei Ihnen.",
+    "back": "Zurück zu Twojo",
+    "phone": "Telefonnummer",
+    "subjectLabel": "Betreff",
+    "placeholder": "Was soll die Software für Sie leisten?"
+  }
+}

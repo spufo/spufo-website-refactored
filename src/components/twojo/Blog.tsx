@@ -1,117 +1,79 @@
-import React from 'react';
-import { useTranslation } from 'react-i18next';
-import { motion } from 'framer-motion';
+import { ArrowUpRight, Play } from "lucide-react";
+import { useMemo } from "react";
+import { useTranslation } from "react-i18next";
+import { useTwojoCopy } from "./content";
 
-import featuredArticeImage from '/assets/images/srf.jpg';
-import olderArticle081024Image from '/assets/images/team_2.jpg';
-import olderArticle1Image from '/assets/images/team.jpg';
-import olderArticle2Image from '/assets/images/Curved_FinalSpufoLogo.svg';
-import olderArticle3Image from '/assets/images/Curved_FinalSpufoLogo.svg';
-import olderArticle4Image from '/assets/images/Curved_FinalSpufoLogo.svg';
-import FeaturedArticle from './articles/FeaturedArticle';
-import ArticleCard from './articles/ArticleCard';
+const articles = [
+  {
+    id: "featured",
+    credit: "SRF Schweizer Radio und Fernsehen",
+    date: "2025-02-14",
+    image: "srf",
+    url: "https://www.srf.ch/play/tv/10-vor-10/video/die-idee-digitale-spurensicherung?urn=urn%3Asrf%3Avideo%3Ac1ddc7ab-205d-40b5-931c-b6d1425b371d",
+  },
+  {
+    id: "news",
+    credit: "20 Minuten",
+    date: "2024-11-20",
+    image: "team_2",
+    url: "https://www.20min.ch/story/spufo-app-schweizer-innovation-in-der-spurensicherung-103223322",
+  },
+  {
+    id: "campus",
+    credit: "Hochschule Luzern",
+    date: "2024-10-08",
+    image: "team",
+    url: "https://hub.hslu.ch/informatik/neue-tatort-app-sichert-fingerabdruecke-fuer-die-polizei/",
+  },
+] as const;
 
-const Blog = () => {
-  const { t } = useTranslation();
-
-  const olderArticles = [
-    {
-      image: olderArticle081024Image,
-      tag: t('twojo.blog.olderArticles.article081024.tag'),
-      title: t('twojo.blog.olderArticles.article081024.title'),
-      content: t('twojo.blog.olderArticles.article081024.content'),
-      link: t('twojo.blog.olderArticles.article081024.url'),
-      linkText: t('twojo.blog.olderArticles.article081024.link'),
-      credit: t('twojo.blog.olderArticles.article081024.credit'),
-    },
-    {
-      image: olderArticle1Image,
-      tag: t('twojo.blog.olderArticles.article1.tag'),
-      title: t('twojo.blog.olderArticles.article1.title'),
-      content: t('twojo.blog.olderArticles.article1.content'),
-      link: 'https://hub.hslu.ch/informatik/neue-tatort-app-sichert-fingerabdruecke-fuer-die-polizei/',
-      linkText: t('twojo.blog.olderArticles.article1.link'),
-      credit: '',
-    },
-    {
-      image: olderArticle2Image,
-      tag: t('twojo.blog.olderArticles.article2.tag'),
-      title: t('twojo.blog.olderArticles.article2.title'),
-      content: t('twojo.blog.olderArticles.article2.content'),
-      link: '/contact',
-      linkText: t('twojo.blog.olderArticles.article2.link'),
-      credit: '',
-    },
-    {
-      image: olderArticle3Image,
-      tag: t('twojo.blog.olderArticles.article3.tag'),
-      title: t('twojo.blog.olderArticles.article3.title'),
-      content: t('twojo.blog.olderArticles.article3.content'),
-      link: '/contact',
-      linkText: t('twojo.blog.olderArticles.article3.link'),
-      credit: '',
-    },
-    {
-      image: olderArticle4Image,
-      tag: t('twojo.blog.olderArticles.article4.tag'),
-      title: t('twojo.blog.olderArticles.article4.title'),
-      content: t('twojo.blog.olderArticles.article4.content'),
-      link: '/contact',
-      linkText: t('twojo.blog.olderArticles.article4.link'),
-      credit: '',
-    },
-  ];
-
+export default function Blog() {
+  const { blog } = useTwojoCopy();
+  const { i18n } = useTranslation();
+  const locale = i18n.resolvedLanguage;
+  const format = useMemo(
+    () =>
+      new Intl.DateTimeFormat(locale, { dateStyle: "medium", timeZone: "UTC" }),
+    [locale],
+  );
   return (
-    <section className="relative bg-[#111] text-white min-h-screen overflow-hidden pt-20">
-      {/* Dots Background Pattern */}
-      <div 
-        className="absolute inset-0 opacity-[0.06]"
-        style={{
-          backgroundImage: 'radial-gradient(circle at 2px 2px, #ffffff 1px, transparent 0)',
-          backgroundSize: '40px 40px',
-        }}
-      />
-
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-24 pb-16 relative">
-        <motion.div 
-          initial={{ opacity: 0, y: 20 }}
-          animate={{ opacity: 1, y: 0 }}
-          transition={{ duration: 0.6 }}
-          className="text-center"
-        >
-          <h2 className="text-[--blue-color] text-4xl md:text-7xl font-semibold mb-4">
-            {t('twojo.blog.title')}
-          </h2>
-          <p className="mt-4 text-xl text-gray-400 max-w-3xl mx-auto leading-relaxed">
-            {t('twojo.blog.description')}
-          </p>
-        </motion.div>
-
-        {/* Featured Article */}
-        <FeaturedArticle 
-          image={featuredArticeImage}
-          tag={t('twojo.blog.featuredArticle.tag')}
-          title={t('twojo.blog.featuredArticle.title')}
-          content={t('twojo.blog.featuredArticle.content')}
-          link={t('twojo.blog.featuredArticle.url')}
-          linkText={t('twojo.blog.featuredArticle.link')}
-          credit={t('twojo.blog.featuredArticle.credit')}
-        />
-
-        {/* Older Articles Grid */}
-        <div className="mt-16 grid grid-cols-1 gap-8 lg:grid-cols-3">
-          {olderArticles.map((article, index) => (
-            <ArticleCard
-              key={index}
-              {...article}
-              delay={0.4 + (index * 0.2)}
-            />
-          ))}
-        </div>
+    <section className="journal section-wrap" aria-labelledby="journal-heading">
+      <div className="journal-heading">
+        <h1 id="journal-heading" className="studio-title">
+          {blog.title}
+        </h1>
+        <p>{blog.description}</p>
       </div>
+      {articles.map(({ id, url, credit, date, image }) => (
+        <article className="journal-story" key={id}>
+          <a href={url} target="_blank" rel="noopener noreferrer">
+            <img
+              src={`/assets/images/${image}.jpg`}
+              alt=""
+              loading={id === "featured" ? "eager" : "lazy"}
+            />
+            <div>
+              <p className="eyebrow section-label">
+                {credit}
+                <time dateTime={date}>{format.format(new Date(date))}</time>
+              </p>
+              <h2>{blog[id].title}</h2>
+              <p>{blog[id].body}</p>
+              <span className="underlined-link">
+                {id === "featured" ? (
+                  <>
+                    <Play size={16} />
+                    {blog.watch}
+                  </>
+                ) : (
+                  blog.read
+                )}
+                <ArrowUpRight size={17} />
+              </span>
+            </div>
+          </a>
+        </article>
+      ))}
     </section>
   );
-};
-
-export default Blog;
+}

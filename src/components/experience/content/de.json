@@ -1,0 +1,193 @@
+{
+  "nav": {
+    "overview": "Überblick",
+    "field": "Funktionen",
+    "security": "Sicherheit",
+    "integrations": "Integrationen",
+    "partnership": "Partnerschaft",
+    "faq": "FAQ",
+    "contact": "Kontakt",
+    "label": "Hauptnavigation",
+    "language": "Sprache",
+    "open": "Navigation öffnen",
+    "close": "Navigation schliessen",
+    "skip": "Zum Inhalt springen",
+    "home": "SPUFO Startseite"
+  },
+  "hero": {
+    "eyebrow": "Mobile Spurensicherung",
+    "line1": "Jede Spur",
+    "line2": "zählt",
+    "description": "Mit SPUFO fotografieren Sie Finger-, Handflächen- und Schuhabdrücke am Tatort und prüfen die Aufnahmen direkt auf dem Smartphone.",
+    "cta": "Demo anfragen",
+    "secondary": "Funktionen ansehen"
+  },
+  "gallery": {
+    "label": "Spurengalerie",
+    "previous": "Vorherige Spur",
+    "next": "Nächste Spur",
+    "fingerprint": "Fingerabdruck",
+    "footprint": "Schuhabdruck",
+    "palm": "Handflächenabdruck",
+    "inspect": {
+      "center": "Mitte vergrössern",
+      "upper": "Oberen Bereich vergrössern",
+      "lower": "Unteren Bereich vergrössern"
+    }
+  },
+  "partner": {
+    "label": "Entwickelt in Zusammenarbeit mit dem",
+    "name": "Forensischen Institut Zürich"
+  },
+  "equipment": {
+    "label": "Was SPUFO ersetzt",
+    "title": "Weniger Ausrüstung am Tatort",
+    "body": "Für viele Spuraufnahmen kann das Diensthandy die separate Kamera samt Blitzgerät und Stativ ersetzen. Sie prüfen die Bilder vor Ort und erstellen den Fotobericht direkt in SPUFO, ohne die Fotos zuerst auf einen Computer zu übertragen."
+  },
+  "field": {
+    "title": "Ein Tatort. Drei Spuren",
+    "scene": "Beispielfall",
+    "fingerprint": {
+      "title": "Fingerabdruck vor Ort prüfen",
+      "body": "Der Qualitätswert hilft Ihnen, noch am Tatort zu entscheiden, ob sich eine zweite Aufnahme des Fingerabdrucks lohnt.",
+      "quality": "Qualitätswert",
+      "location": "Innenseite der Scheibe, beim Fenstergriff"
+    },
+    "footprint": {
+      "title": "Schuhspur massstabsgetreu erfassen",
+      "body": "Die Nahaufnahme zeigt Grösse und Profil des Abdrucks. Das Übersichtsbild hält fest, wo Sie die Spur gefunden haben.",
+      "location": "Auf dem Boden, direkt hinter der Tür"
+    },
+    "palm": {
+      "title": "Das Original bewahren",
+      "body": "Heben Sie schwache Linien im Handflächenabdruck hervor. Die unveränderte Aufnahme bleibt für die Kriminaltechnik erhalten.",
+      "location": "Auf dem Schreibtisch, neben den Unterlagen"
+    }
+  },
+  "comparison": {
+    "title": "Papillarlinien sichtbar machen",
+    "before": "Vorher",
+    "after": "Nachher",
+    "hint": "Zum Vergleichen ziehen",
+    "description": "SPUFO bietet zahlreiche Werkzeuge zur Bildbearbeitung. In diesem Beispiel wurden die Tonwerte umgekehrt und der Kontrast erhöht.",
+    "label": "Bildbeispiel"
+  },
+  "security": {
+    "title": "Falldaten auf dem Gerät schützen",
+    "offline": {
+      "title": "Vollständig offline arbeiten",
+      "body": "Vom ersten Foto bis zum fertigen Bericht können Sie Ihren Fall auch ohne Internetverbindung bearbeiten."
+    },
+    "local": {
+      "title": "Lokale Speicherung",
+      "body": "SPUFO speichert Fotos, Notizen und weitere Falldaten direkt auf Ihrem Gerät. Ein zentraler Server ist dafür nicht erforderlich."
+    },
+    "access": {
+      "title": "Zugriff auf die App schützen",
+      "body": "Je nach Einrichtung Ihres Geräts entsperren Sie SPUFO per Gesichtserkennung, Fingerabdruck oder Gerätecode."
+    }
+  },
+  "handover": {
+    "title": "Vom Tatort zur Fallakte",
+    "organize": {
+      "title": "Aufnahmen nach Fall ordnen",
+      "body": "Fassen Sie Übersichtsbilder, Detailaufnahmen und Notizen pro Fall zusammen. Für den Export wählen Sie einzelne Spuren oder den gesamten Fall aus."
+    },
+    "export": {
+      "title": "NIST-Dateien und PDF-Berichte",
+      "body": "Exportieren Sie Finger- und Handflächenabdrücke als .nist-Dateien. Der PDF-Bericht enthält die ausgewählten Fotos und dokumentiert die Bearbeitungsschritte."
+    },
+    "connect": {
+      "title": "SPUFO an Ihre Systeme anbinden",
+      "body": "Wir entwickeln Schnittstellen für die Fallbearbeitung und die Kriminaltechnik. Welche Daten wohin fliessen, legen wir gemeinsam mit Ihrer IT fest."
+    },
+    "link": "Anbindung besprechen"
+  },
+  "partnership": {
+    "title": "Entwickelt mit dem Forensischen Institut Zürich",
+    "link": "Das Team von Twojo"
+  },
+  "faq": {
+    "title": "Häufige Fragen",
+    "items": [
+      {
+        "question": "Für wen ist SPUFO gedacht?",
+        "answer": "SPUFO richtet sich an Polizeipatrouillen und Fachkräfte der Kriminaltechnik, die Spuren vor Ort sichern und für die Auswertung vorbereiten."
+      },
+      {
+        "question": "Auf welchen Geräten läuft SPUFO?",
+        "answer": "SPUFO ist für iOS verfügbar. Die Android-Version ist in Entwicklung."
+      },
+      {
+        "question": "Wo speichert SPUFO die Falldaten?",
+        "answer": "SPUFO speichert Ihre Falldaten auf dem Gerät und synchronisiert sie nicht automatisch mit der Cloud. Für die optionale Adresssuche nutzt SPUFO Google Maps. Sie können Adressen auch offline von Hand eingeben.",
+        "privacy": true
+      },
+      {
+        "question": "Wie kommen die Spuren in unsere Systeme?",
+        "answer": "Finger- und Handflächenabdrücke können Sie als NIST-Dateien weitergeben. Für die direkte Übermittlung entwickeln wir mit Ihrer IT eine passende Schnittstelle."
+      }
+    ]
+  },
+  "cta": {
+    "label": "Persönliche Demo",
+    "title": "SPUFO im Einsatz erleben",
+    "body": "Wir zeigen Ihrem Team an einem Beispielfall, wie Sie einen Fingerabdruck aufnehmen, die Qualität prüfen und die Spur an die Kriminaltechnik übergeben."
+  },
+  "footer": {
+    "swiss": "In der Schweiz entwickelt",
+    "top": "Nach oben",
+    "product": "Entdecken",
+    "company": "Kontakt",
+    "about": "Über Twojo",
+    "contact": "Kontakt aufnehmen",
+    "privacy": "Datenschutz",
+    "appPrivacy": "App-Datenschutz",
+    "legal": "Impressum",
+    "rights": "Twojo Software GmbH"
+  },
+  "contact": {
+    "title": "Kontakt aufnehmen",
+    "body": "Sie haben eine Frage zu SPUFO oder möchten die App kennenlernen? Schreiben Sie uns.",
+    "emailLabel": "E-Mail",
+    "locationLabel": "Standort",
+    "location": "Rotkreuz, Schweiz",
+    "formTitle": "Ihre Angaben",
+    "name": "Ihr Name",
+    "email": "Geschäftliche E-Mail",
+    "organization": "Organisation",
+    "message": "Ihre Nachricht",
+    "namePlaceholder": "Alex Muster",
+    "emailPlaceholder": "alex@organisation.ch",
+    "organizationPlaceholder": "Name Ihrer Organisation",
+    "messagePlaceholder": "Bitte keine Falldaten oder persönlichen Angaben zu Dritten eingeben.",
+    "submit": "Anfrage senden",
+    "sending": "Wird gesendet…",
+    "privacy": "Wir verwenden Ihre Angaben, um Ihre Anfrage zu beantworten.",
+    "privacyLink": "Zum Datenschutz",
+    "successTitle": "Vielen Dank.",
+    "successBody": "Wir haben Ihre Anfrage erhalten und melden uns in Kürze.",
+    "again": "Eine weitere Anfrage senden",
+    "error": "Ihre Nachricht konnte nicht gesendet werden. Versuchen Sie es erneut oder schreiben Sie an contact@spufo.ch.",
+    "back": "Zurück zu SPUFO",
+    "required": "Pflichtfelder",
+    "integrationBody": "Mit welchen Systemen arbeiten Sie heute? Wir besprechen mit Ihnen, wie sich SPUFO anbinden lässt.",
+    "demoTitle": "Demo anfragen",
+    "demoBody": "Was möchten Sie im Einsatz sehen? Wir stimmen die Demo auf Ihr Team ab und melden uns mit einem Terminvorschlag."
+  },
+  "testimonial": {
+    "author": "Dominik Hänni",
+    "role": "Leiter Informatik beim Forensischen Institut Zürich",
+    "quote": "«Die App sorgt für deutlich mehr Effizienz und vor allem mehr eingelieferte Spuren.»"
+  },
+  "pageError": {
+    "title": "Diese Seite konnte nicht geladen werden.",
+    "reload": "Seite neu laden"
+  },
+  "notFound": {
+    "eyebrow": "Fehler 404",
+    "title": "Seite nicht gefunden.",
+    "body": "Die gewünschte Seite ist unter dieser Adresse nicht erreichbar.",
+    "button": "Zurück zu SPUFO"
+  }
+}

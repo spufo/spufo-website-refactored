@@ -1,0 +1,154 @@
+.print-review {
+  border-top: 1px solid var(--feature-line);
+  padding-block: clamp(40px, 4vw, 72px) clamp(64px, 7vw, 120px);
+}
+.comparison-heading {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 24px;
+  margin-bottom: clamp(22px, 2vw, 32px);
+}
+.print-review h3 {
+  margin-top: 16px;
+  font-size: clamp(32px, 3.5vw, 56px);
+  letter-spacing: -0.05em;
+}
+.comparison-hint {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 4px;
+  color: var(--paper);
+  font-size: 15px;
+  white-space: nowrap;
+}
+.comparison-hint svg {
+  color: var(--accent);
+}
+.print-split {
+  position: relative;
+  isolation: isolate;
+  width: 100%;
+  aspect-ratio: 2.45;
+  min-height: 280px;
+  background: var(--ink);
+  user-select: none;
+}
+.print-split img,
+.comparison-labels,
+.split-marker {
+  position: absolute;
+  inset: 0;
+}
+.print-split img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: 50% 53%;
+}
+/* Two renderings of one illustration keep the ridges aligned throughout the reveal. */
+.original-print {
+  filter: grayscale(1) invert(1) contrast(0.64) brightness(0.62);
+}
+.adjusted-print {
+  clip-path: inset(0 0 0 var(--split));
+  filter: grayscale(1) contrast(1.08) brightness(0.97);
+}
+.comparison-labels {
+  display: grid;
+  grid-template-columns: var(--split) 1fr;
+}
+.comparison-labels > div {
+  container-type: inline-size;
+  display: flex;
+  align-items: flex-start;
+}
+.comparison-labels > div:last-child {
+  justify-content: end;
+}
+.comparison-labels span {
+  margin: clamp(12px, 1.6vw, 24px);
+  font: 500 12px/1.5 var(--mono);
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  padding: 6px 12px;
+  background: var(--ink);
+  color: var(--paper);
+}
+@container (max-width: 115px) {
+  .comparison-labels span {
+    visibility: hidden;
+  }
+}
+.split-marker::before {
+  content: "";
+  position: absolute;
+  inset: 0 auto 0 var(--split);
+  width: 2px;
+  transform: translateX(-50%);
+  background: var(--accent);
+}
+.split-marker span {
+  position: absolute;
+  top: 50%;
+  left: clamp(25px, var(--split), 100% - 25px);
+  transform: translate(-50%, -50%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 50px;
+  height: 50px;
+  background: var(--accent);
+  border-radius: 50%;
+  color: var(--ink);
+  box-shadow: 0 3px 16px #0003;
+}
+.print-split input {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  margin: 0;
+  appearance: none;
+  cursor: ew-resize;
+  touch-action: pan-y pinch-zoom;
+  opacity: 0;
+}
+.print-split input::-webkit-slider-thumb {
+  appearance: none;
+  width: 1px;
+}
+.print-split input::-moz-range-thumb {
+  width: 1px;
+  border: 0;
+}
+.print-split:has(input:focus-visible) .split-marker span {
+  outline: 2px solid var(--paper);
+  box-shadow: 0 0 0 5px var(--ink);
+}
+.print-review .comparison-description {
+  margin-top: 16px;
+  max-width: 84ch;
+  text-wrap: balance;
+  color: var(--feature-body);
+  font-size: 15px;
+  letter-spacing: -0.01em;
+}
+@media (max-width: 720px) {
+  .comparison-heading {
+    display: grid;
+    gap: 12px;
+    margin-bottom: 16px;
+  }
+  .comparison-hint,
+  .print-review .comparison-description {
+    font-size: 14px;
+  }
+  .print-split {
+    aspect-ratio: 1.25;
+  }
+  .comparison-labels span {
+    font-size: 10px;
+  }
+}

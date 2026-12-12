@@ -1,0 +1,114 @@
+{
+  "nav": {
+    "studio": "Studio",
+    "services": "Servizi",
+    "team": "Team",
+    "blog": "Blog"
+  },
+  "hero": {
+    "line1": "Software",
+    "line2": "svizzero",
+    "place": "Rotkreuz, Svizzera",
+    "description": "Sviluppiamo app mobili, software aziendali ed esperienze interattive per imprese ed enti pubblici.",
+    "cta": "Proponi un progetto",
+    "more": "I servizi",
+    "partner": "In collaborazione con"
+  },
+  "servicesTitle": "Cosa sviluppiamo",
+  "work": "Il nostro prodotto",
+  "productCta": "Scopri SPUFO",
+  "details": "Le nostre competenze",
+  "back": "Tutti i servizi",
+  "mobile": {
+    "title": "App mobili",
+    "summary": "App per iOS e Android, dal prototipo all’uso quotidiano.",
+    "description": "Sviluppiamo app per iOS e Android, dalle prenotazioni dei clienti alla gestione degli ordini per il tuo team. Le funzioni della fotocamera e l’elaborazione delle immagini sono due delle nostre specialità.",
+    "features": [
+      {
+        "title": "iOS e Android",
+        "body": "Ti affianchiamo su entrambe le piattaforme, dal primo prototipo alla pubblicazione."
+      },
+      {
+        "title": "Fotocamera ed elaborazione delle immagini",
+        "body": "Quando le funzioni standard della fotocamera non bastano, adattiamo lo scatto e l’elaborazione delle immagini alla tua app."
+      },
+      {
+        "title": "Usabilità",
+        "body": "Testiamo l’interfaccia con le persone che useranno la tua app."
+      }
+    ]
+  },
+  "application": {
+    "title": "Software aziendale",
+    "summary": "Applicazioni web per riunire i dati e semplificare il lavoro quotidiano.",
+    "description": "Sviluppiamo software su misura per le attività della tua azienda. Puoi seguire una pratica dalla richiesta iniziale all’approvazione in una sola applicazione.",
+    "features": [
+      {
+        "title": "Gestione dei dati",
+        "body": "Cerca, aggiorna e analizza i dati in un unico ambiente."
+      },
+      {
+        "title": "Automazione",
+        "body": "Automatizziamo attività ricorrenti come l’assegnazione delle richieste e la stesura dei rapporti."
+      },
+      {
+        "title": "Hosting",
+        "body": "Ci occupiamo della pubblicazione e della manutenzione della tua applicazione web."
+      }
+    ]
+  },
+  "interactive": {
+    "title": "Esperienze interattive",
+    "summary": "Giochi e concorsi per fiere, eventi e campagne.",
+    "description": "In uno stand affollato bastano pochi secondi per catturare l’attenzione. Creiamo giochi che i visitatori possono provare subito.",
+    "features": [
+      {
+        "title": "Ideazione del gioco",
+        "body": "Trasformiamo il tuo prodotto o la tua idea in una sfida con un obiettivo chiaro."
+      },
+      {
+        "title": "Gare dal vivo",
+        "body": "Partite brevi e classifiche invitano i visitatori a sfidarsi per tutta la durata dell’evento."
+      },
+      {
+        "title": "Identità visiva",
+        "body": "Disegniamo personaggi, ambienti e interfacce in linea con il tuo marchio."
+      }
+    ]
+  },
+  "team": {
+    "title": "Il nostro team",
+    "description": "Ci siamo conosciuti durante l’apprendistato alla BBBaden. Oggi a Rotkreuz uniamo le nostre competenze nello sviluppo software e nella sicurezza informatica.",
+    "teamAlt": "I tre membri di Twojo Software",
+    "engineer": "Ingegnere del software",
+    "security": "Specialista in sicurezza informatica",
+    "members": "Le persone di Twojo",
+    "contact": "Contatta il team"
+  },
+  "blog": {
+    "title": "Blog",
+    "description": "Twojo e SPUFO nei media.",
+    "watch": "Guarda il servizio su SRF",
+    "read": "Leggi l’articolo",
+    "featured": {
+      "title": "«Die Idee» – Il rilievo digitale delle tracce",
+      "body": "La trasmissione «10 vor 10» di SRF presenta il team di SPUFO e mostra come la polizia cantonale di Zurigo usa l’app per fotografare le impronte digitali."
+    },
+    "news": {
+      "title": "Tre studenti svizzeri creano un’app per la polizia scientifica",
+      "body": "20 Minuten racconta come è nata SPUFO e come è arrivata sul campo."
+    },
+    "campus": {
+      "title": "Una nuova app per fotografare le impronte digitali",
+      "body": "La Scuola universitaria professionale di Lucerna racconta la collaborazione con l’Istituto forense di Zurigo."
+    }
+  },
+  "project": {
+    "title": "Proponi un progetto",
+    "body": "Che cosa vuoi sviluppare e chi lo userà? Il nostro team di Rotkreuz ti ricontatterà.",
+    "back": "Torna a Twojo",
+    "phone": "Telefono",
+    "subjectLabel": "Oggetto",
+    "placeholder": "Cosa deve permettere di fare il tuo software?"
+  }
+}

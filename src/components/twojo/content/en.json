@@ -1,0 +1,114 @@
+{
+  "nav": {
+    "studio": "Studio",
+    "services": "Services",
+    "team": "Team",
+    "blog": "Blog"
+  },
+  "hero": {
+    "line1": "Swiss",
+    "line2": "software",
+    "place": "Rotkreuz, Switzerland",
+    "description": "We build mobile apps, business software and interactive experiences for companies and public institutions.",
+    "cta": "Start a project",
+    "more": "Our services",
+    "partner": "In partnership with"
+  },
+  "servicesTitle": "What we build",
+  "work": "Our product",
+  "productCta": "Explore SPUFO",
+  "details": "What we do",
+  "back": "All services",
+  "mobile": {
+    "title": "Mobile Development",
+    "summary": "Apps for iOS and Android, from the first prototype to daily use.",
+    "description": "We build iOS and Android apps for everything from customer bookings to managing work orders. Custom camera features and image processing are two of our specialities.",
+    "features": [
+      {
+        "title": "iOS and Android",
+        "body": "We build for both platforms and take your app from the first prototype through to release."
+      },
+      {
+        "title": "Camera and imaging",
+        "body": "When the standard camera falls short, we tailor image capture and processing to your application."
+      },
+      {
+        "title": "Interface design",
+        "body": "We test the interface with the people who will use your app."
+      }
+    ]
+  },
+  "application": {
+    "title": "Business Applications",
+    "summary": "Web applications that connect data and simplify routine work.",
+    "description": "We build software around your team’s daily work. An order, a review or a report can move through one application from start to finish.",
+    "features": [
+      {
+        "title": "Data management",
+        "body": "Bring records together so your team can find, update and analyse them in one place."
+      },
+      {
+        "title": "Automation",
+        "body": "Turn recurring tasks like routing requests and preparing reports into repeatable steps."
+      },
+      {
+        "title": "Web hosting",
+        "body": "We deploy and maintain your web application as your needs change."
+      }
+    ]
+  },
+  "interactive": {
+    "title": "Interactive Experiences",
+    "summary": "Games and competitions for events, exhibitions and campaigns.",
+    "description": "We design games people can pick up in seconds at a busy stand. A short round gives them a reason to stop, play and bring a colleague back.",
+    "features": [
+      {
+        "title": "Game design",
+        "body": "We turn a product or an idea into a simple challenge with a clear goal."
+      },
+      {
+        "title": "Live competitions",
+        "body": "Short rounds and high scores let visitors compete throughout the event."
+      },
+      {
+        "title": "Visual identity",
+        "body": "We design the characters, setting and interface around your brand."
+      }
+    ]
+  },
+  "team": {
+    "title": "Meet Our Team",
+    "description": "We met during our apprenticeships at BBBaden. Today we work together in Rotkreuz, combining software engineering and cybersecurity at Twojo.",
+    "teamAlt": "The three members of Twojo Software",
+    "engineer": "Software Engineer",
+    "security": "Cybersecurity Specialist",
+    "members": "The people behind Twojo",
+    "contact": "Talk to our team"
+  },
+  "blog": {
+    "title": "Blog",
+    "description": "Twojo and SPUFO in the news.",
+    "watch": "Watch on SRF",
+    "read": "Read article",
+    "featured": {
+      "title": "«The Idea» — Digital crime scene investigation",
+      "body": "SRF’s 10 vor 10 follows the team behind SPUFO and shows how the Zurich Cantonal Police use the app to photograph fingerprints."
+    },
+    "news": {
+      "title": "Three Swiss students take forensics mobile",
+      "body": "20 Minuten tells the story of the students who built SPUFO and the work that brought it to the crime scene."
+    },
+    "campus": {
+      "title": "A new way to photograph fingerprints",
+      "body": "Lucerne University of Applied Sciences and Arts looks at the collaboration with the Zurich Forensic Science Institute."
+    }
+  },
+  "project": {
+    "title": "Start a project",
+    "body": "Tell us what you want to build and who will use it. Our team in Rotkreuz will get back to you.",
+    "back": "Back to Twojo",
+    "phone": "Phone number",
+    "subjectLabel": "Subject",
+    "placeholder": "What should your software help people do?"
+  }
+}
